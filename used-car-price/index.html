@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ディフェンダー中古車の値落ち｜年式・走行距離と価格</title>
+<style>
+:root { color-scheme: light dark; }
+.viz-root {
+  color-scheme: light;
+  --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink2: #666666;
+  --grid: #e7e7e7; --axis: #c2c2c2; --ring: rgba(11,11,11,0.10);
+  --s1: #257de0; --s2: #f47230; --band: rgba(37,125,224,0.10);
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .viz-root {
+    color-scheme: dark;
+    --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink2: #9c9c9c;
+    --grid: #303030; --axis: #474747; --ring: rgba(255,255,255,0.10);
+    --s1: #338ced; --s2: #e76624; --band: rgba(51,140,237,0.14);
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+.viz-root { background: var(--page); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Noto Sans JP", sans-serif; line-height: 1.7; min-height: 100vh; }
+main { max-width: 880px; margin: 0 auto; padding: 32px 16px 64px; }
+h1 { font-size: 1.5rem; line-height: 1.35; margin: 0 0 6px; }
+.sub { color: var(--ink2); font-size: .875rem; margin: 0 0 28px; }
+h2 { font-size: 1.125rem; margin: 40px 0 4px; }
+p.lead { margin: 0 0 12px; color: var(--ink2); font-size: .9rem; }
+.hero { background: var(--surface); border: 1px solid var(--ring); border-radius: 8px; padding: 24px; }
+.hero .num { font-size: 3.5rem; font-weight: 700; line-height: 1.1; letter-spacing: -.01em; }
+.hero .cap { color: var(--ink2); font-size: .875rem; margin-top: 4px; }
+.hero ul { margin: 16px 0 0; padding-left: 1.2em; }
+.hero li { margin: 4px 0; }
+.card { background: var(--surface); border: 1px solid var(--ring); border-radius: 8px; padding: 16px 16px 12px; }
+.chart { position: relative; width: 100%; }
+.chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.chart text { fill: var(--ink2); font-size: 12px; font-family: inherit; }
+.chart text.strong { fill: var(--ink); }
+.tip { position: absolute; pointer-events: none; background: var(--surface); border: 1px solid var(--axis); border-radius: 6px; padding: 8px 10px; font-size: .8125rem; line-height: 1.5; min-width: 170px; box-shadow: 0 2px 8px rgba(0,0,0,.12); opacity: 0; transition: opacity .08s; z-index: 5; }
+.tip.on { opacity: 1; }
+.tip .v { font-size: 1rem; font-weight: 700; color: var(--ink); }
+.tip .k { color: var(--ink2); }
+.tip .row { display: flex; align-items: center; gap: 6px; }
+.tip .key { width: 12px; height: 2px; display: inline-block; border-radius: 1px; }
+.legend { display: flex; gap: 16px; font-size: .8125rem; color: var(--ink2); margin: 0 0 4px; }
+.legend i { display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+details { margin-top: 8px; font-size: .8125rem; }
+summary { cursor: pointer; color: var(--ink2); padding: 4px 0; }
+table { border-collapse: collapse; width: 100%; margin-top: 6px; font-variant-numeric: tabular-nums; }
+th, td { text-align: right; padding: 4px 8px; border-bottom: 1px solid var(--grid); }
+th:first-child, td:first-child { text-align: left; }
+th { color: var(--ink2); font-weight: 600; }
+.note { color: var(--ink2); font-size: .8125rem; }
+.note li { margin: 4px 0; }
+.mark { cursor: default; }
+a { color: var(--s1); }
+@media (max-width: 560px) { .hero .num { font-size: 2.75rem; } main { padding-top: 20px; } }
+</style>
+</head>
+<body>
+<div class="viz-root"><main>
+<h1>ディフェンダー中古車の値落ち</h1>
+<p class="sub">ランドローバー公式の認定中古車とカーセンサーの掲載価格から集計（2026-12-04 時点・個人用の調査メモ）</p>
+
+<section class="hero" aria-label="結論">
+  <div class="num">78%</div>
+  <div class="cap">登録から2〜4年の残価率（中央値・新車の基本価格＋オプション定価に対する中古の本体価格、n=145）</div>
+  <ul><li>登録1年未満で買うと、その後2年で約11pt（約122万円）、1〜2年で買うと約7pt（約78万円）下がります。2〜3年で買った場合は約0pt（約2万円）とほぼ下がっていません（2年後側は15件と少なく、参考値です）。</li><li>同じ登録2〜3年でも、走行1万km以下は残価率80%、3万km超は74%です。</li><li>登録後2年を過ぎたあたりが、値落ちの大半が済んで価格が安定する目安です（1時点の横断集計なので、断定はできません）。</li></ul>
+</section>
+
+<h2>1. 残価率は2年を超えたところで下がり、その後は横ばい</h2>
+<p class="lead">登録からの経過年ごとの残価率。線は中央値、帯は25〜75%点（公式の認定中古車のみ）。</p>
+<div class="card"><div class="chart" id="c1"></div>
+<details><summary>表で見る</summary><div id="t1"></div></details></div>
+
+<h2>2. 購入後2年間の値下がり幅</h2>
+<p class="lead">買った時点の経過年別に、そこから2年後に残価率が何ポイント下がるか（それぞれ別の個体群の中央値の差）。</p>
+<div class="card"><div class="chart" id="c2"></div>
+<details><summary>表で見る</summary><div id="t2"></div></details></div>
+
+<h2>3. 年式別の支払総額（中央値）</h2>
+<p class="lead">2020年以降の型（L663）。カーセンサー側は公式ディーラーと重複する掲載を除いています。</p>
+<div class="card"><div class="legend" id="lg3"></div><div class="chart" id="c3"></div>
+<details><summary>表で見る</summary><div id="t3"></div></details></div>
+
+<h2>4. 走行距離でも残価率は変わる（登録2〜3年）</h2>
+<div class="card"><div id="t4"></div></div>
+
+<h2>読むときの注意</h2>
+<ul class="note">
+<li>ある1日（2026-12-04）の掲載を横断した集計です。同じ車が年数を経て値下がりした追跡データではありません。年式ごとに新車価格や仕様の違いが混ざります。</li>
+<li>残価率は公式の詳細ページにある新車の基本価格＋装着オプション定価を分母にしています。この新車価格が購入当時のものか現在の定価かは未検証です。新車価格の取得できなかった掲載は除いています。</li>
+<li>公式は認定中古車（整備・保証付き）の販売価格で、買取や下取り価格ではありません。年数帯によっては件数が少なく、ばらつきが大きくなります（表の件数を参照）。</li>
+<li>走行距離と経過年は強く相関する（相関係数 約0.8）ため、「年数の効果」と「走行距離の効果」は完全には分離できません。</li>
+<li>チューナー車・限定の特殊な個体は除外しています。個別の掲載（URL・店舗）は含めていません。</li>
+</ul>
+</main></div>
+
+<script type="application/json" id="data">{"curve": [{"age": 0.75, "n": 96, "med": 0.8832, "p25": 0.84, "p75": 0.9209, "km": 2400, "price": 998}, {"age": 1.25, "n": 67, "med": 0.8532, "p25": 0.8104, "p75": 0.9162, "km": 6000, "price": 958}, {"age": 1.75, "n": 33, "med": 0.8556, "p25": 0.8056, "p75": 0.89, "km": 8000, "price": 998}, {"age": 2.25, "n": 29, "med": 0.7707, "p25": 0.7493, "p75": 0.8404, "km": 14000, "price": 888}, {"age": 2.75, "n": 54, "med": 0.783, "p25": 0.7465, "p75": 0.825, "km": 22000, "price": 878}, {"age": 3.25, "n": 44, "med": 0.785, "p25": 0.7391, "p75": 0.8144, "km": 25500, "price": 839}, {"age": 3.75, "n": 18, "med": 0.7684, "p25": 0.7238, "p75": 0.8313, "km": 30100, "price": 844}, {"age": 4.25, "n": 6, "med": 0.7844, "p25": 0.7771, "p75": 0.7944, "km": 24500, "price": 805}, {"age": 4.75, "n": 9, "med": 0.7459, "p25": 0.7356, "p75": 0.8029, "km": 37200, "price": 728}, {"age": 5.25, "n": 9, "med": 0.7509, "p25": 0.6963, "p75": 0.7785, "km": 37000, "price": 710}], "hold": [{"label": "1年未満", "from": 0.884, "to": 0.7767, "drop_pt": 10.7, "drop_man": 122, "n_from": 99, "n_to": 83}, {"label": "1〜2年", "from": 0.8534, "to": 0.7841, "drop_pt": 6.9, "drop_man": 78, "n_from": 100, "n_to": 62}, {"label": "2〜3年", "from": 0.7767, "to": 0.7753, "drop_pt": 0.1, "drop_man": 2, "n_from": 83, "n_to": 15}], "byyear": [{"src": "carsensor", "year": 2020, "n": 11, "med": 580, "km": 3.7}, {"src": "carsensor", "year": 2021, "n": 45, "med": 679, "km": 3.8}, {"src": "carsensor", "year": 2022, "n": 39, "med": 815, "km": 3.2}, {"src": "carsensor", "year": 2023, "n": 133, "med": 868, "km": 2.2}, {"src": "carsensor", "year": 2024, "n": 91, "med": 888, "km": 2.0}, {"src": "carsensor", "year": 2025, "n": 128, "med": 1052, "km": 0.7}, {"src": "carsensor", "year": 2026, "n": 64, "med": 1102, "km": 0.0}, {"src": "landrover_approved", "year": 2021, "n": 6, "med": 748, "km": 3.4}, {"src": "landrover_approved", "year": 2022, "n": 12, "med": 715, "km": 4.2}, {"src": "landrover_approved", "year": 2023, "n": 68, "med": 854, "km": 2.9}, {"src": "landrover_approved", "year": 2024, "n": 102, "med": 908, "km": 2.1}, {"src": "landrover_approved", "year": 2025, "n": 154, "med": 984, "km": 0.6}, {"src": "landrover_approved", "year": 2026, "n": 46, "med": 1114, "km": 0.2}], "kmeff": [{"label": "〜1万km", "n": 14, "med": 0.8009}, {"label": "1〜2万km", "n": 28, "med": 0.8026}, {"label": "2〜3万km", "n": 22, "med": 0.7736}, {"label": "3万km超", "n": 19, "med": 0.7437}], "plateau": {"med": 0.7788, "n": 145}, "meta": {"date": "2026-12-04", "n_official": 368, "n_all": 899}}</script>
+<script>
+(function () {
+  const D = JSON.parse(document.getElementById('data').textContent);
+  const NS = 'http://www.w3.org/2000/svg';
+  const css = n => getComputedStyle(document.querySelector('.viz-root')).getPropertyValue(n).trim();
+  const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
+  const pct = v => (v * 100).toFixed(1) + '%';
+  const nf = new Intl.NumberFormat('ja-JP');
+
+  function tipFor(host, below) {
+    const t = document.createElement('div'); t.className = 'tip'; t.setAttribute('role', 'status'); host.appendChild(t);
+    return {
+      show(rows, x, y) {
+        t.replaceChildren();
+        rows.forEach(r => {
+          const d = document.createElement('div'); d.className = 'row';
+          if (r.key) { const k = document.createElement('span'); k.className = 'key'; k.style.background = r.key; d.appendChild(k); }
+          const a = document.createElement('span'); a.className = r.strong ? 'v' : 'k'; a.textContent = r.text; d.appendChild(a); t.appendChild(d);
+        });
+        t.classList.add('on');
+        const w = t.offsetWidth, hw = host.clientWidth;
+        t.style.left = Math.max(0, Math.min(hw - w, x + 12)) + 'px';
+        // 通常は点の上側。below=true は注釈と重ならないよう点の下側に出す
+        t.style.top = Math.max(0, below ? y + 16 : y - t.offsetHeight - 8) + 'px';
+      },
+      hide() { t.classList.remove('on'); }
+    };
+  }
+  function axes(svg, W, H, m, xs, ys, xticks, yticks, xfmt, yfmt, xtitle, ytitle) {
+    yticks.forEach(v => {
+      el('line', { x1: m.l, x2: W - m.r, y1: ys(v), y2: ys(v), stroke: css('--grid'), 'stroke-width': 1 }, svg);
+      const t = el('text', { x: m.l - 8, y: ys(v) + 4, 'text-anchor': 'end' }, svg); t.textContent = yfmt(v);
+    });
+    el('line', { x1: m.l, x2: W - m.r, y1: H - m.b, y2: H - m.b, stroke: css('--axis'), 'stroke-width': 1 }, svg);
+    xticks.forEach(v => { const t = el('text', { x: xs(v), y: H - m.b + 18, 'text-anchor': 'middle' }, svg); t.textContent = xfmt(v); });
+    if (xtitle) { const t = el('text', { x: (m.l + W - m.r) / 2, y: H - 4, 'text-anchor': 'middle' }, svg); t.textContent = xtitle; }
+    if (ytitle) { const t = el('text', { x: m.l, y: 10, 'text-anchor': 'start' }, svg); t.textContent = ytitle; }
+  }
+  function barPath(x, y, w, h, r) { // 先端だけ角丸、基線側は直角
+    r = Math.min(r, w / 2, h);
+    return `M${x},${y + h}V${y + r}Q${x},${y} ${x + r},${y}H${x + w - r}Q${x + w},${y} ${x + w},${y + r}V${y + h}Z`;
+  }
+
+  // ---- 1. 残価率カーブ ----
+  function chart1() {
+    const host = document.getElementById('c1'); host.replaceChildren();
+    const W = Math.max(320, host.clientWidth), H = W < 520 ? 300 : 340, m = { l: 48, r: 16, t: 24, b: 44 };
+    const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': '登録からの経過年と残価率の関係' }, host);
+    const xs = v => m.l + (v / 6) * (W - m.l - m.r), ys = v => m.t + (1 - (v - 0.65) / 0.35) * (H - m.t - m.b);
+    axes(svg, W, H, m, xs, ys, [0, 1, 2, 3, 4, 5, 6], [0.7, 0.8, 0.9, 1.0], v => v + '年', v => Math.round(v * 100) + '%', '登録からの経過年', '残価率（新車価格比）');
+    const C = D.curve;
+    // 横ばいゾーン（2〜4年）: 背景に薄い帯、ラベルは下端（ツールチップは点の上に出るので重ならない）
+    el('rect', { x: xs(2), y: m.t, width: xs(4) - xs(2), height: H - m.t - m.b, fill: css('--grid'), opacity: 0.45 }, svg);
+    const zl = el('text', { x: (xs(2) + xs(4)) / 2, y: ys(0.675), 'text-anchor': 'middle', class: 'strong' }, svg);
+    zl.textContent = '2〜4年: ほぼ横ばい';
+    const area = C.map((p, i) => (i ? 'L' : 'M') + xs(p.age) + ',' + ys(p.p75)).join('') + C.slice().reverse().map(p => 'L' + xs(p.age) + ',' + ys(p.p25)).join('') + 'Z';
+    el('path', { d: area, fill: css('--band') }, svg);
+    el('path', { d: C.map((p, i) => (i ? 'L' : 'M') + xs(p.age) + ',' + ys(p.med)).join(''), fill: 'none', stroke: css('--s1'), 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }, svg);
+    const cross = el('line', { y1: m.t, y2: H - m.b, stroke: css('--axis'), 'stroke-width': 1, opacity: 0 }, svg);
+    const tip = tipFor(host);
+    const pts = C.map(p => {
+      const g = el('g', { class: 'mark', tabindex: 0, role: 'img', 'aria-label': `経過${p.age}年 残価率${pct(p.med)} 件数${p.n}` }, svg);
+      el('circle', { cx: xs(p.age), cy: ys(p.med), r: 14, fill: 'transparent' }, g);
+      el('circle', { cx: xs(p.age), cy: ys(p.med), r: 4, fill: css('--s1'), stroke: css('--surface'), 'stroke-width': 2 }, g);
+      const on = () => {
+        cross.setAttribute('x1', xs(p.age)); cross.setAttribute('x2', xs(p.age)); cross.setAttribute('opacity', 1);
+        tip.show([{ text: pct(p.med), strong: true, key: css('--s1') }, { text: `経過 ${(p.age - .25).toFixed(1)}〜${(p.age + .25).toFixed(1)}年（n=${p.n}）` },
+          { text: `25〜75%点 ${pct(p.p25)}〜${pct(p.p75)}` }, { text: `走行距離 中央値 ${nf.format(p.km)}km` }, { text: `本体価格 中央値 ${nf.format(p.price)}万円` }], xs(p.age), ys(p.med));
+      };
+      g.addEventListener('pointerenter', on); g.addEventListener('focus', on);
+      g.addEventListener('pointerleave', () => { tip.hide(); cross.setAttribute('opacity', 0); }); g.addEventListener('blur', () => { tip.hide(); cross.setAttribute('opacity', 0); });
+      return g;
+    });
+    const tb = document.getElementById('t1'); tb.replaceChildren(table(['経過年', '件数', '残価率 中央値', '25%点', '75%点', '走行距離 中央値', '本体価格 中央値'],
+      C.map(p => [`${(p.age - .25).toFixed(1)}〜${(p.age + .25).toFixed(1)}年`, p.n, pct(p.med), pct(p.p25), pct(p.p75), nf.format(p.km) + 'km', nf.format(p.price) + '万円'])));
+  }
+
+  // ---- 2. 購入後2年の値下がり ----
+  function chart2() {
+    const host = document.getElementById('c2'); host.replaceChildren();
+    const H2 = D.hold, W = Math.max(320, host.clientWidth), H = 280, m = { l: 48, r: 16, t: 28, b: 56 };
+    const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': '購入時の経過年別の、2年後までの値下がり幅' }, host);
+    const ymax = 14, ys = v => m.t + (1 - v / ymax) * (H - m.t - m.b), band = (W - m.l - m.r) / H2.length;
+    axes(svg, W, H, m, v => v, ys, [], [0, 5, 10], () => '', v => v + 'pt', '', '値下がり幅（残価率ポイント）');
+    const tip = tipFor(host);
+    H2.forEach((h, i) => {
+      const bw = 24, cx = m.l + band * (i + .5), x = cx - bw / 2, y = ys(h.drop_pt), bh = ys(0) - y;
+      const g = el('g', { class: 'mark', tabindex: 0, role: 'img', 'aria-label': `${h.label}で購入: 2年後までに${h.drop_pt}ポイント低下` }, svg);
+      el('rect', { x: cx - band / 2, y: m.t, width: band, height: H - m.t - m.b, fill: 'transparent' }, g);
+      const p = el('path', { d: barPath(x, y, bw, Math.max(bh, 0.5), 4), fill: css('--s1') }, g);
+      const t = el('text', { x: cx, y: y - 6, 'text-anchor': 'middle', class: 'strong' }, svg); t.textContent = h.drop_pt.toFixed(1) + 'pt';
+      const narrow = band < 150;
+      const l = el('text', { x: cx, y: H - m.b + 18, 'text-anchor': 'middle' }, svg); l.textContent = narrow ? h.label : h.label + 'で購入';
+      const l2 = el('text', { x: cx, y: H - m.b + 34, 'text-anchor': 'middle' }, svg);
+      l2.textContent = narrow ? `${Math.round(h.from * 100)}→${Math.round(h.to * 100)}%` : `${pct(h.from)} → ${pct(h.to)}`;
+      const on = () => { p.setAttribute('opacity', .8); tip.show([{ text: `約${h.drop_pt.toFixed(1)}pt（約${h.drop_man}万円）`, strong: true }, { text: `${h.label}で購入 → 2年後` }, { text: `残価率 ${pct(h.from)}（n=${h.n_from}）→ ${pct(h.to)}（n=${h.n_to}）` }], cx + 12, m.t + 70); };
+      const off = () => { p.setAttribute('opacity', 1); tip.hide(); };
+      g.addEventListener('pointerenter', on); g.addEventListener('focus', on); g.addEventListener('pointerleave', off); g.addEventListener('blur', off);
+    });
+    document.getElementById('t2').replaceChildren(table(['購入時の経過年', '2年後', '購入時の残価率', '2年後の残価率', '値下がり幅', '概算（万円）', '件数（購入時/2年後）'],
+      H2.map(h => [h.label, `+2年`, pct(h.from), pct(h.to), h.drop_pt.toFixed(1) + 'pt', nf.format(h.drop_man), `${h.n_from} / ${h.n_to}`])));
+  }
+
+  // ---- 3. 年式別の支払総額 ----
+  function chart3() {
+    const host = document.getElementById('c3'); host.replaceChildren();
+    const SRC = [['carsensor', 'カーセンサー', '--s1'], ['landrover_approved', '公式 認定中古車', '--s2']];
+    const years = [...new Set(D.byyear.map(r => r.year))].sort();
+    const W = Math.max(320, host.clientWidth), H = 320, m = { l: 52, r: 16, t: 24, b: 44 };
+    const lg = document.getElementById('lg3'); lg.replaceChildren();
+    SRC.forEach(s => { const sp = document.createElement('span'); const i = document.createElement('i'); i.style.background = css(s[2]); sp.appendChild(i); sp.appendChild(document.createTextNode(s[1])); lg.appendChild(sp); });
+    const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': '年式別の支払総額（中央値）' }, host);
+    const ymax = 1200, ys = v => m.t + (1 - v / ymax) * (H - m.t - m.b), band = (W - m.l - m.r) / years.length;
+    axes(svg, W, H, m, v => v, ys, [], [0, 300, 600, 900, 1200], () => '', v => nf.format(v), band < 64 ? '年式' : '', '支払総額 中央値（万円）');
+    const tip = tipFor(host), bw = Math.min(24, (band - 16) / 2 - 1), gap = 2;
+    years.forEach((yr, i) => {
+      const cx = m.l + band * (i + .5);
+      const l = el('text', { x: cx, y: H - m.b + 18, 'text-anchor': 'middle' }, svg); l.textContent = band < 64 ? String(yr) : yr + '年式';
+      const g = el('g', { class: 'mark', tabindex: 0, role: 'img', 'aria-label': yr + '年式' }, svg);
+      el('rect', { x: cx - band / 2, y: m.t, width: band, height: H - m.t - m.b, fill: 'transparent' }, g);
+      const rows = [], bars = [];
+      SRC.forEach((s, j) => {
+        const r = D.byyear.find(x => x.src === s[0] && x.year === yr); if (!r) return;
+        const x = cx + (j === 0 ? -bw - gap / 2 : gap / 2), y = ys(r.med);
+        bars.push(el('path', { d: barPath(x, y, bw, ys(0) - y, 4), fill: css(s[2]) }, g));
+        rows.push({ key: css(s[2]), text: `${s[1]}: ${nf.format(r.med)}万円（n=${r.n}、走行 中央値 ${r.km}万km）`, strong: false });
+      });
+      const on = () => { bars.forEach(b => b.setAttribute('opacity', .8)); tip.show([{ text: yr + '年式', strong: true }, ...rows], cx, m.t + 40); };
+      const off = () => { bars.forEach(b => b.setAttribute('opacity', 1)); tip.hide(); };
+      g.addEventListener('pointerenter', on); g.addEventListener('focus', on); g.addEventListener('pointerleave', off); g.addEventListener('blur', off);
+    });
+    const rows = years.map(yr => { const f = s => { const r = D.byyear.find(x => x.src === s && x.year === yr); return r ? `${nf.format(r.med)}万円（n=${r.n}）` : '—'; }; return [yr + '年式', f('carsensor'), f('landrover_approved')]; });
+    document.getElementById('t3').replaceChildren(table(['年式', 'カーセンサー', '公式 認定中古車'], rows));
+  }
+
+  function table(head, rows) {
+    const t = document.createElement('table'); const th = document.createElement('thead'); const tr = document.createElement('tr');
+    head.forEach(h => { const c = document.createElement('th'); c.textContent = h; tr.appendChild(c); }); th.appendChild(tr); t.appendChild(th);
+    const tb = document.createElement('tbody');
+    rows.forEach(r => { const q = document.createElement('tr'); r.forEach(v => { const c = document.createElement('td'); c.textContent = v; q.appendChild(c); }); tb.appendChild(q); });
+    t.appendChild(tb); return t;
+  }
+  function chart4() {
+    document.getElementById('t4').replaceChildren(table(['走行距離', '件数', '残価率 中央値'], D.kmeff.map(k => [k.label, k.n, pct(k.med)])));
+  }
+  function draw() { chart1(); chart2(); chart3(); chart4(); }
+  draw();
+  let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(draw, 120); });
+})();
+</script>
+</body>
+</html>
