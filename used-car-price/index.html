@@ -4,112 +4,179 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>ディフェンダー中古車の値落ち｜年式・走行距離と価格</title>
+<title>ディフェンダー中古車の値落ちと相場</title>
 <style>
 :root { color-scheme: light dark; }
 .viz-root {
   color-scheme: light;
   --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink2: #666666;
-  --grid: #e7e7e7; --axis: #c2c2c2; --ring: rgba(11,11,11,0.10);
-  --s1: #257de0; --s2: #f47230; --band: rgba(37,125,224,0.10);
+  --grid: #e7e7e7; --axis: #c2c2c2; --ring: rgba(11,11,11,0.10); --ctx: #b4b4b4;
+  --s1: #257de0; --s2: #f47230; --s3: #00b894;
+  --band1: rgba(37,125,224,0.10);
 }
 @media (prefers-color-scheme: dark) {
   :root:where(:not([data-theme="light"])) .viz-root {
     color-scheme: dark;
     --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink2: #9c9c9c;
-    --grid: #303030; --axis: #474747; --ring: rgba(255,255,255,0.10);
-    --s1: #338ced; --s2: #e76624; --band: rgba(51,140,237,0.14);
+    --grid: #303030; --axis: #474747; --ring: rgba(255,255,255,0.10); --ctx: #5a5a5a;
+    --s1: #338ced; --s2: #e76624; --s3: #00a888;
+    --band1: rgba(51,140,237,0.14);
   }
 }
 * { box-sizing: border-box; }
 body { margin: 0; }
 .viz-root { background: var(--page); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Noto Sans JP", sans-serif; line-height: 1.7; min-height: 100vh; }
-main { max-width: 880px; margin: 0 auto; padding: 32px 16px 64px; }
+main { max-width: 900px; margin: 0 auto; padding: 32px 16px 72px; }
 h1 { font-size: 1.5rem; line-height: 1.35; margin: 0 0 6px; }
-.sub { color: var(--ink2); font-size: .875rem; margin: 0 0 28px; }
-h2 { font-size: 1.125rem; margin: 40px 0 4px; }
-p.lead { margin: 0 0 12px; color: var(--ink2); font-size: .9rem; }
+.sub { color: var(--ink2); font-size: .875rem; margin: 0 0 24px; }
+.part { margin: 48px 0 8px; padding-top: 16px; border-top: 1px solid var(--axis); }
+.part h2 { font-size: 1.25rem; margin: 0 0 4px; }
+.part p { margin: 0; color: var(--ink2); font-size: .9rem; }
+h3 { font-size: 1.05rem; margin: 32px 0 4px; }
+p.lead { margin: 0 0 12px; color: var(--ink2); font-size: .875rem; }
 .hero { background: var(--surface); border: 1px solid var(--ring); border-radius: 8px; padding: 24px; }
-.hero .num { font-size: 3.5rem; font-weight: 700; line-height: 1.1; letter-spacing: -.01em; }
+.hero .num { font-size: 3.5rem; font-weight: 700; line-height: 1.1; }
 .hero .cap { color: var(--ink2); font-size: .875rem; margin-top: 4px; }
 .hero ul { margin: 16px 0 0; padding-left: 1.2em; }
-.hero li { margin: 4px 0; }
+.hero li { margin: 6px 0; }
 .card { background: var(--surface); border: 1px solid var(--ring); border-radius: 8px; padding: 16px 16px 12px; }
 .chart { position: relative; width: 100%; }
-.chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.chart svg { display: block; width: 100%; height: auto; overflow: visible; touch-action: pan-y; }
 .chart text { fill: var(--ink2); font-size: 12px; font-family: inherit; }
-.chart text.strong { fill: var(--ink); }
-.tip { position: absolute; pointer-events: none; background: var(--surface); border: 1px solid var(--axis); border-radius: 6px; padding: 8px 10px; font-size: .8125rem; line-height: 1.5; min-width: 170px; box-shadow: 0 2px 8px rgba(0,0,0,.12); opacity: 0; transition: opacity .08s; z-index: 5; }
+.chart text.strong { fill: var(--ink); font-weight: 600; }
+.tip { position: absolute; pointer-events: none; background: var(--surface); border: 1px solid var(--axis); border-radius: 6px; padding: 8px 10px; font-size: .8125rem; line-height: 1.5; min-width: 170px; max-width: 300px; box-shadow: 0 2px 8px rgba(0,0,0,.14); opacity: 0; z-index: 5; }
 .tip.on { opacity: 1; }
 .tip .v { font-size: 1rem; font-weight: 700; color: var(--ink); }
 .tip .k { color: var(--ink2); }
 .tip .row { display: flex; align-items: center; gap: 6px; }
-.tip .key { width: 12px; height: 2px; display: inline-block; border-radius: 1px; }
-.legend { display: flex; gap: 16px; font-size: .8125rem; color: var(--ink2); margin: 0 0 4px; }
-.legend i { display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+.tip .key { width: 12px; height: 2px; flex: none; display: inline-block; border-radius: 1px; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: .8125rem; color: var(--ink2); margin: 0 0 6px; }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: 0; }
+.legend i.line { width: 14px; height: 2px; border-radius: 1px; vertical-align: 3px; }
 details { margin-top: 8px; font-size: .8125rem; }
 summary { cursor: pointer; color: var(--ink2); padding: 4px 0; }
-table { border-collapse: collapse; width: 100%; margin-top: 6px; font-variant-numeric: tabular-nums; }
-th, td { text-align: right; padding: 4px 8px; border-bottom: 1px solid var(--grid); }
+table { border-collapse: collapse; width: 100%; margin-top: 6px; font-variant-numeric: tabular-nums; font-size: .8125rem; }
+th, td { text-align: right; padding: 4px 8px; border-bottom: 1px solid var(--grid); white-space: nowrap; }
 th:first-child, td:first-child { text-align: left; }
 th { color: var(--ink2); font-weight: 600; }
-.note { color: var(--ink2); font-size: .8125rem; }
+.tablewrap { overflow-x: auto; }
+.filters { position: sticky; top: 0; z-index: 10; background: var(--page); display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: end; padding: 12px 0; border-bottom: 1px solid var(--grid); margin-bottom: 8px; }
+.filters label, .calc label { display: flex; flex-direction: column; font-size: .75rem; color: var(--ink2); gap: 2px; }
+select, input[type=range] { font: inherit; font-size: .875rem; color: var(--ink); }
+select { background: var(--surface); border: 1px solid var(--axis); border-radius: 6px; padding: 4px 8px; min-width: 120px; }
+.count { font-size: .8125rem; color: var(--ink2); margin-left: auto; }
+.calc { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px 16px; margin-bottom: 12px; }
+.calc output { font-size: .875rem; color: var(--ink); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 4px 0 12px; }
+.tile { border: 1px solid var(--grid); border-radius: 8px; padding: 10px 12px; }
+.tile .l { font-size: .75rem; color: var(--ink2); }
+.tile .val { font-size: 1.5rem; font-weight: 700; line-height: 1.3; }
+.tile .s { font-size: .75rem; color: var(--ink2); }
+.msg { color: var(--ink2); font-size: .875rem; padding: 24px 8px; text-align: center; }
+.note { color: var(--ink2); font-size: .8125rem; padding-left: 1.2em; }
 .note li { margin: 4px 0; }
-.mark { cursor: default; }
-a { color: var(--s1); }
-@media (max-width: 560px) { .hero .num { font-size: 2.75rem; } main { padding-top: 20px; } }
+.mark { cursor: default; outline: none; }
+.mark:focus-visible circle.dot, .mark:focus-visible path { stroke: var(--ink); stroke-width: 2; }
+@media (max-width: 560px) { .hero .num { font-size: 2.75rem; } main { padding-top: 20px; } select { min-width: 96px; } }
 </style>
 </head>
 <body>
 <div class="viz-root"><main>
-<h1>ディフェンダー中古車の値落ち</h1>
-<p class="sub">ランドローバー公式の認定中古車とカーセンサーの掲載価格から集計（2026-12-04 時点・個人用の調査メモ）</p>
+<h1>ディフェンダー（2020年〜）中古車の値落ちと相場</h1>
+<p class="sub" id="sub"></p>
 
 <section class="hero" aria-label="結論">
-  <div class="num">78%</div>
-  <div class="cap">登録から2〜4年の残価率（中央値・新車の基本価格＋オプション定価に対する中古の本体価格、n=145）</div>
-  <ul><li>登録1年未満で買うと、その後2年で約11pt（約122万円）、1〜2年で買うと約7pt（約78万円）下がります。2〜3年で買った場合は約0pt（約2万円）とほぼ下がっていません（2年後側は15件と少なく、参考値です）。</li><li>同じ登録2〜3年でも、走行1万km以下は残価率80%、3万km超は74%です。</li><li>登録後2年を過ぎたあたりが、値落ちの大半が済んで価格が安定する目安です（1時点の横断集計なので、断定はできません）。</li></ul>
+  <div class="num">2年</div>
+  <div class="cap">値落ちが一段落する目安（登録からの経過年）。車体・エンジン・走行距離をそろえた比較から</div>
+  <ul id="bullets"></ul>
 </section>
 
-<h2>1. 残価率は2年を超えたところで下がり、その後は横ばい</h2>
-<p class="lead">登録からの経過年ごとの残価率。線は中央値、帯は25〜75%点（公式の認定中古車のみ）。</p>
-<div class="card"><div class="chart" id="c1"></div>
-<details><summary>表で見る</summary><div id="t1"></div></details></div>
+<div class="part"><h2>A. 条件をそろえた比較</h2>
+<p>全データ（絞り込みの影響を受けません）。車体・エンジン・走行距離などを同時に回帰に入れ、ほかの条件を一定にしたときの差を出しています。</p></div>
 
-<h2>2. 購入後2年間の値下がり幅</h2>
-<p class="lead">買った時点の経過年別に、そこから2年後に残価率が何ポイント下がるか（それぞれ別の個体群の中央値の差）。</p>
-<div class="card"><div class="chart" id="c2"></div>
-<details><summary>表で見る</summary><div id="t2"></div></details></div>
+<h3>A1. 経過年ごとの残価率の差（公式の認定中古車）</h3>
+<p class="lead">1年未満を基準に、車体・エンジン・走行距離をそろえたときの残価率の差。点は推定値、線は95%信頼区間。</p>
+<div class="card"><div class="chart" id="cA1"></div>
+<details><summary>表で見る</summary><div class="tablewrap" id="tA1"></div></details></div>
 
-<h2>3. 年式別の支払総額（中央値）</h2>
-<p class="lead">2020年以降の型（L663）。カーセンサー側は公式ディーラーと重複する掲載を除いています。</p>
-<div class="card"><div class="legend" id="lg3"></div><div class="chart" id="c3"></div>
-<details><summary>表で見る</summary><div id="t3"></div></details></div>
+<h3>A2. 条件ごとの価格差（支払総額）</h3>
+<p class="lead">ほかの条件を一定にしたときの、支払総額の差（基準: 110・ディーゼル・公式の認定中古車）。点は推定値、線は95%信頼区間。</p>
+<div class="card"><div class="chart" id="cA2"></div>
+<details><summary>表で見る</summary><div class="tablewrap" id="tA2"></div></details></div>
 
-<h2>4. 走行距離でも残価率は変わる（登録2〜3年）</h2>
-<div class="card"><div id="t4"></div></div>
+<h3>A3. 価格の目安を出す</h3>
+<p class="lead">条件を選ぶと、モデルによる支払総額の目安と、近い条件の実際の掲載を示します。線は経過年ごとの目安、灰色の点は同じ車体・エンジンの実際の掲載です。</p>
+<div class="card">
+  <div class="calc">
+    <label>ボディ<select id="kBody"><option value="90">90</option><option value="110" selected>110</option><option value="130">130</option></select></label>
+    <label>パワートレイン<select id="kEng"><option value="diesel" selected>ディーゼル</option><option value="petrol">ガソリン（P300/P400）</option><option value="v8">V8</option><option value="octa">オクタ</option></select></label>
+    <label>買う場所<select id="kCh"><option value="official" selected>公式の認定中古車</option><option value="cs_dealer">カーセンサー（正規ディーラー）</option><option value="cs_general">カーセンサー（一般店）</option></select></label>
+    <label>経過年 <output id="kAgeV"></output><input type="range" id="kAge" min="0.5" max="5.5" step="0.5" value="2"></label>
+    <label>走行距離 <output id="kKmV"></output><input type="range" id="kKm" min="0" max="6" step="0.1" value="1.2"></label>
+  </div>
+  <div class="tiles" id="kTiles"></div>
+  <div class="chart" id="cA3"></div>
+</div>
 
-<h2>読むときの注意</h2>
+<div class="part"><h2>B. データを絞り込んで見る</h2>
+<p>掲載1件ずつの実データ。下の条件はこのパートのグラフと表すべてに効きます。</p></div>
+<div class="filters" role="group" aria-label="絞り込み">
+  <label>データ元<select id="fCh"><option value="all">すべて</option><option value="o">公式の認定中古車</option><option value="d">カーセンサー（正規ディーラー）</option><option value="g">カーセンサー（一般店）</option></select></label>
+  <label>ボディ<select id="fBody"><option value="all">すべて</option><option value="90">90</option><option value="110">110</option><option value="130">130</option></select></label>
+  <label>パワートレイン<select id="fEng"><option value="all">すべて</option><option value="diesel">ディーゼル</option><option value="petrol">ガソリン</option><option value="v8o">V8・オクタ</option></select></label>
+  <label>走行距離<select id="fKm"><option value="all">すべて</option><option value="1">1万km以下</option><option value="2">2万km以下</option><option value="3">3万km以下</option></select></label>
+  <span class="count" id="fCount" aria-live="polite"></span>
+</div>
+
+<h3>B1. 経過年と支払総額</h3>
+<p class="lead">1点が1件の掲載。色はボディ。カーセンサーは年式しか分からないため、年式の7月登録と仮定して経過年を置いています（縦に並ぶ点。±0.5年の誤差）。</p>
+<div class="card"><div class="legend" id="lgB1"></div><div class="chart" id="cB1"></div>
+<details><summary>表で見る（ボディ別の要約）</summary><div class="tablewrap" id="tB1"></div></details></div>
+
+<h3>B2. 残価率の推移（公式の認定中古車のみ）</h3>
+<p class="lead">新車価格（基本＋オプション定価）に対する中古の本体価格。0.5年ごとの中央値（5件以上の区間のみ）。ボディを1つに絞ると25〜75%点の帯を表示します。</p>
+<div class="card"><div class="legend" id="lgB2"></div><div class="chart" id="cB2"></div>
+<details><summary>表で見る</summary><div class="tablewrap" id="tB2"></div></details></div>
+
+<h3>B3. 経過年帯 × ボディの内訳</h3>
+<p class="lead">若い個体ほど90・130の比率が高いため、ボディを混ぜた中央値は年数の効果を正しく表しません。ボディ列は「件数 / 支払総額の中央値（万円）」、残価率は公式・全ボディの中央値です。</p>
+<div class="card"><div class="tablewrap" id="tB3"></div></div>
+
+<h3>読むときの注意</h3>
 <ul class="note">
-<li>ある1日（2026-12-04）の掲載を横断した集計です。同じ車が年数を経て値下がりした追跡データではありません。年式ごとに新車価格や仕様の違いが混ざります。</li>
-<li>残価率は公式の詳細ページにある新車の基本価格＋装着オプション定価を分母にしています。この新車価格が購入当時のものか現在の定価かは未検証です。新車価格の取得できなかった掲載は除いています。</li>
-<li>公式は認定中古車（整備・保証付き）の販売価格で、買取や下取り価格ではありません。年数帯によっては件数が少なく、ばらつきが大きくなります（表の件数を参照）。</li>
-<li>走行距離と経過年は強く相関する（相関係数 約0.8）ため、「年数の効果」と「走行距離の効果」は完全には分離できません。</li>
-<li>チューナー車・限定の特殊な個体は除外しています。個別の掲載（URL・店舗）は含めていません。</li>
+<li>ある1日（2026-12-04）の掲載を横断した集計です。同じ車が年数を経て値下がりした追跡データではありません。</li>
+<li>残価率の分母は、公式の詳細ページにある新車の基本価格＋装着オプション定価です。古い個体ほど新車価格が低く出ており、購入当時の価格と考えられますが、公式の説明では未確認です。</li>
+<li>掲載価格（売値）であり、成約価格・買取価格ではありません。公式の認定中古車は2年保証付きで、保証内容の違いは価格差に反映していません。</li>
+<li>4年を超える個体は少なく（公式24件）、その区間の推定は不確かです。経過年と走行距離は強く相関するため、両者の効果は完全には分離できません。</li>
+<li>カーセンサーの「正規ディーラー」は店名からの判定です。公式とカーセンサーの両方に載る掲載は、年式・走行・支払総額が一致するものを公式側に寄せて重複除去しています。</li>
+<li>2020年以降の型（L663）のみ。チューナー車は除外。個別の掲載（URL・店舗名）は載せていません。</li>
 </ul>
+<h3>データと方法</h3>
+<ul class="note" id="method"></ul>
 </main></div>
 
-<script type="application/json" id="data">{"curve": [{"age": 0.75, "n": 96, "med": 0.8832, "p25": 0.84, "p75": 0.9209, "km": 2400, "price": 998}, {"age": 1.25, "n": 67, "med": 0.8532, "p25": 0.8104, "p75": 0.9162, "km": 6000, "price": 958}, {"age": 1.75, "n": 33, "med": 0.8556, "p25": 0.8056, "p75": 0.89, "km": 8000, "price": 998}, {"age": 2.25, "n": 29, "med": 0.7707, "p25": 0.7493, "p75": 0.8404, "km": 14000, "price": 888}, {"age": 2.75, "n": 54, "med": 0.783, "p25": 0.7465, "p75": 0.825, "km": 22000, "price": 878}, {"age": 3.25, "n": 44, "med": 0.785, "p25": 0.7391, "p75": 0.8144, "km": 25500, "price": 839}, {"age": 3.75, "n": 18, "med": 0.7684, "p25": 0.7238, "p75": 0.8313, "km": 30100, "price": 844}, {"age": 4.25, "n": 6, "med": 0.7844, "p25": 0.7771, "p75": 0.7944, "km": 24500, "price": 805}, {"age": 4.75, "n": 9, "med": 0.7459, "p25": 0.7356, "p75": 0.8029, "km": 37200, "price": 728}, {"age": 5.25, "n": 9, "med": 0.7509, "p25": 0.6963, "p75": 0.7785, "km": 37000, "price": 710}], "hold": [{"label": "1年未満", "from": 0.884, "to": 0.7767, "drop_pt": 10.7, "drop_man": 122, "n_from": 99, "n_to": 83}, {"label": "1〜2年", "from": 0.8534, "to": 0.7841, "drop_pt": 6.9, "drop_man": 78, "n_from": 100, "n_to": 62}, {"label": "2〜3年", "from": 0.7767, "to": 0.7753, "drop_pt": 0.1, "drop_man": 2, "n_from": 83, "n_to": 15}], "byyear": [{"src": "carsensor", "year": 2020, "n": 11, "med": 580, "km": 3.7}, {"src": "carsensor", "year": 2021, "n": 45, "med": 679, "km": 3.8}, {"src": "carsensor", "year": 2022, "n": 39, "med": 815, "km": 3.2}, {"src": "carsensor", "year": 2023, "n": 133, "med": 868, "km": 2.2}, {"src": "carsensor", "year": 2024, "n": 91, "med": 888, "km": 2.0}, {"src": "carsensor", "year": 2025, "n": 128, "med": 1052, "km": 0.7}, {"src": "carsensor", "year": 2026, "n": 64, "med": 1102, "km": 0.0}, {"src": "landrover_approved", "year": 2021, "n": 6, "med": 748, "km": 3.4}, {"src": "landrover_approved", "year": 2022, "n": 12, "med": 715, "km": 4.2}, {"src": "landrover_approved", "year": 2023, "n": 68, "med": 854, "km": 2.9}, {"src": "landrover_approved", "year": 2024, "n": 102, "med": 908, "km": 2.1}, {"src": "landrover_approved", "year": 2025, "n": 154, "med": 984, "km": 0.6}, {"src": "landrover_approved", "year": 2026, "n": 46, "med": 1114, "km": 0.2}], "kmeff": [{"label": "〜1万km", "n": 14, "med": 0.8009}, {"label": "1〜2万km", "n": 28, "med": 0.8026}, {"label": "2〜3万km", "n": 22, "med": 0.7736}, {"label": "3万km超", "n": 19, "med": 0.7437}], "plateau": {"med": 0.7788, "n": 145}, "meta": {"date": "2026-12-04", "n_official": 368, "n_all": 899}}</script>
+<script type="application/json" id="data">{"rows":[["d","110","diesel",2.43,25000,757.4,740.0,null,2024],["d","110","petrol",0.43,150,1089.9,1074.0,null,2026],["d","110","diesel",1.43,1000,1124.0,1100.0,null,2025],["g","110","diesel",5.43,62000,598.9,587.0,null,2021],["g","110","diesel",5.43,69000,679.4,658.5,null,2021],["d","90","v8",1.43,3000,1349.7,1329.7,null,2025],["d","110","diesel",0.43,2000,1046.0,1028.0,null,2026],["g","110","diesel",5.43,32000,729.8,717.1,null,2021],["g","110","diesel",3.43,32000,798.8,787.2,null,2023],["d","90","petrol",2.43,44000,594.7,574.7,null,2024],["g","110","diesel",5.43,46000,717.8,710.4,null,2021],["g","110","diesel",2.43,21000,798.2,790.0,null,2024],["g","110","diesel",5.43,15000,679.0,659.0,null,2021],["d","110","diesel",2.43,12000,898.3,874.3,null,2024],["d","110","diesel",2.43,27000,934.9,919.9,null,2024],["d","90","diesel",3.43,24000,805.7,780.0,null,2023],["d","110","diesel",2.43,38000,910.2,880.0,null,2024],["g","110","diesel",2.43,15000,735.8,729.4,null,2024],["d","110","diesel",3.43,32000,849.4,833.7,null,2023],["g","110","diesel",3.43,21000,743.6,730.0,null,2023],["g","110","diesel",3.43,23000,839.7,831.0,null,2023],["g","110","diesel",3.43,29000,863.2,850.0,null,2023],["d","110","diesel",3.43,44000,764.7,744.7,null,2023],["g","110","diesel",3.43,27000,825.9,818.7,null,2023],["g","110","diesel",0.43,2000,1209.1,1200.0,null,2026],["d","110","unknown",3.43,14000,975.5,958.0,null,2023],["d","110","diesel",3.43,12000,949.9,930.0,null,2023],["d","110","petrol",0.43,1000,1169.5,1153.5,null,2026],["g","110","diesel",2.43,16000,783.7,775.0,null,2024],["d","110","diesel",3.43,28000,949.9,930.0,null,2023],["g","110","diesel",4.43,49000,829.4,816.2,null,2022],["g","110","diesel",4.43,23000,723.7,715.0,null,2022],["g","110","diesel",4.43,20000,817.7,797.8,null,2022],["d","110","v8",3.43,7000,1314.0,1288.0,null,2023],["d","110","diesel",3.43,15000,715.9,698.0,null,2023],["d","110","diesel",2.43,19000,939.9,916.8,null,2024],["d","110","diesel",3.43,11000,964.0,930.0,null,2023],["d","110","diesel",1.43,24000,779.5,764.0,null,2025],["g","110","diesel",5.43,38000,659.7,646.0,null,2021],["d","110","diesel",1.43,13000,799.5,783.6,null,2025],["d","110","diesel",3.43,13000,899.4,883.7,null,2023],["g","110","diesel",4.43,22000,930.6,918.0,null,2022],["d","110","diesel",2.43,19000,940.4,925.0,null,2024],["d","110","diesel",1.43,6000,959.5,943.4,null,2025],["g","90","petrol",4.43,45000,592.8,586.6,null,2022],["g","110","petrol",5.43,23000,679.8,673.1,null,2021],["d","110","diesel",2.43,21000,743.0,720.0,null,2024],["d","90","diesel",0.43,2000,1010.0,986.0,null,2026],["g","110","diesel",3.43,6000,958.0,938.0,null,2023],["g","110","diesel",2.43,16000,896.4,888.0,null,2024],["d","110","diesel",3.43,24000,839.5,816.4,null,2023],["d","90","v8",2.43,8000,1299.8,1280.0,null,2024],["d","110","diesel",3.43,55000,639.9,616.9,null,2023],["g","110","diesel",5.43,36000,799.8,787.1,null,2021],["d","110","petrol",2.43,9000,907.5,890.0,null,2024],["d","110","diesel",2.43,6000,779.5,764.1,null,2024],["d","110","diesel",2.43,35000,789.4,774.5,null,2024],["g","110","diesel",1.43,10000,1098.7,1090.0,null,2025],["d","110","diesel",3.43,16000,945.4,929.5,null,2023],["g","110","petrol",0.43,34,948.8,941.6,null,2026],["g","110","diesel",1.43,18000,1014.0,1005.0,null,2025],["d","110","diesel",2.43,42000,894.9,880.0,null,2024],["g","90","diesel",1.43,4000,844.7,835.0,null,2025],["d","110","diesel",1.43,8000,868.3,850.0,null,2025],["d","110","diesel",1.43,9000,911.0,888.0,null,2025],["d","110","diesel",3.43,34000,815.9,798.0,null,2023],["g","110","diesel",4.43,38000,822.8,816.2,null,2022],["d","110","diesel",3.43,32000,759.1,735.9,null,2023],["d","110","diesel",3.43,18000,899.5,876.3,null,2023],["d","110","diesel",1.43,14000,969.5,953.4,null,2025],["d","110","diesel",1.43,7000,849.5,833.4,null,2025],["g","110","diesel",1.43,7000,1108.7,1100.0,null,2025],["d","110","diesel",1.43,34000,859.0,843.3,null,2025],["d","90","diesel",1.43,5000,855.9,838.0,null,2025],["d","110","diesel",1.43,7000,859.9,843.8,null,2025],["d","110","diesel",5.43,35000,724.9,708.9,null,2021],["g","110","diesel",3.43,30000,830.0,808.0,null,2023],["d","90","diesel",1.43,6000,849.4,833.3,null,2025],["d","110","diesel",3.43,38000,725.3,709.5,null,2023],["d","90","diesel",1.43,11000,825.3,809.6,null,2025],["g","110","diesel",1.43,4000,985.8,978.6,null,2025],["g","110","v8",3.43,35000,1078.2,1059.0,null,2023],["d","110","diesel",5.43,31000,749.9,725.7,null,2021],["g","110","diesel",4.43,40000,663.0,648.8,null,2022],["d","110","diesel",1.43,9000,989.4,973.3,null,2025],["d","90","diesel",1.43,7000,869.3,855.5,null,2025],["g","90","petrol",5.43,30000,636.4,625.0,null,2021],["d","110","diesel",1.43,5000,879.3,865.5,null,2025],["g","110","diesel",1.43,17000,1049.3,1041.0,null,2025],["d","110","diesel",3.43,30000,865.4,849.6,null,2023],["d","110","diesel",1.43,6000,989.3,975.5,null,2025],["g","110","diesel",1.43,16000,789.3,781.0,null,2025],["d","110","octa",1.43,6000,2014.7,1998.0,null,2025],["g","110","diesel",4.43,66000,639.0,619.0,null,2022],["d","130","diesel",1.43,4000,1134.7,1114.7,null,2025],["g","110","unknown",3.43,31000,889.8,878.6,null,2023],["d","110","diesel",2.43,20000,779.4,764.6,null,2024],["d","110","diesel",1.43,14000,1081.7,1065.9,null,2025],["g","110","diesel",2.43,14000,799.2,786.0,null,2024],["d","110","petrol",0.43,5000,1199.9,1183.9,null,2026],["d","110","octa",1.43,4000,2094.1,2078.0,null,2025],["g","110","diesel",4.43,77000,706.4,699.8,null,2022],["g","90","diesel",2.43,9000,779.5,776.0,null,2024],["g","110","diesel",3.43,20000,850.6,837.0,null,2023],["g","110","diesel",2.43,13000,699.8,693.3,null,2024],["d","110","v8",1.43,1000,1519.1,1499.0,null,2025],["d","90","diesel",0.43,3000,889.3,873.1,null,2026],["d","90","diesel",1.43,7000,819.4,803.3,null,2025],["d","110","diesel",1.43,2000,1282.6,1258.0,null,2025],["g","110","diesel",3.43,24000,853.8,842.2,null,2023],["d","110","diesel",1.43,5000,799.9,783.8,null,2025],["g","110","petrol",4.43,66000,699.0,679.0,null,2022],["d","130","diesel",1.43,2000,1139.4,1123.1,null,2025],["g","110","petrol",6.43,37000,640.4,628.0,null,2020],["g","110","diesel",4.43,44000,802.2,788.0,null,2022],["d","110","diesel",1.43,6000,1099.4,1083.8,null,2025],["g","90","diesel",1.43,9000,848.4,839.0,null,2025],["d","110","diesel",1.43,8000,969.9,953.8,null,2025],["g","110","v8",1.43,11000,1361.6,1348.0,null,2025],["g","90","petrol",5.43,26000,509.9,498.6,null,2021],["d","90","diesel",1.43,5000,984.0,960.0,null,2025],["d","110","diesel",1.43,6000,1019.3,1005.5,null,2025],["d","110","diesel",1.43,8000,1239.3,1223.2,null,2025],["g","110","diesel",3.43,30000,823.0,808.0,null,2023],["g","90","diesel",1.43,6000,898.0,883.0,null,2025],["g","110","diesel",1.43,4000,1169.0,1150.0,null,2025],["g","130","diesel",3.43,18000,971.0,948.0,null,2023],["g","110","diesel",1.43,7000,1398.8,1388.0,null,2025],["g","110","diesel",3.43,31000,853.6,839.0,null,2023],["g","110","diesel",3.43,10000,839.8,818.4,null,2023],["g","110","unknown",3.43,45000,851.8,840.6,null,2023],["g","90","petrol",4.43,26000,555.8,549.9,null,2022],["g","110","diesel",5.43,28000,648.8,641.9,null,2021],["g","110","diesel",3.43,13000,959.0,947.0,null,2023],["g","110","petrol",6.43,83000,577.6,558.8,null,2020],["g","110","petrol",5.43,30000,649.9,638.4,null,2021],["d","90","diesel",1.43,4000,849.4,833.3,null,2025],["d","110","diesel",0.43,23,1296.6,1280.0,null,2026],["d","110","diesel",1.43,8000,1091.1,1075.0,null,2025],["d","90","diesel",0.43,1000,879.4,863.1,null,2026],["g","90","diesel",3.43,10000,751.6,738.0,null,2023],["g","110","diesel",3.43,27000,758.7,750.0,null,2023],["g","110","diesel",3.43,27000,868.8,860.0,null,2023],["g","110","petrol",4.43,52000,699.0,679.0,null,2022],["d","110","petrol",1.43,5000,1081.0,1065.0,null,2025],["g","130","diesel",2.43,24000,949.6,943.0,null,2024],["d","90","diesel",2.43,12000,1180.6,1148.0,null,2024],["d","130","diesel",1.43,2000,1569.6,1548.0,null,2025],["g","110","diesel",3.43,13000,1087.2,1068.0,null,2023],["d","90","petrol",2.43,26000,678.0,648.0,null,2024],["d","110","diesel",1.43,19000,1013.4,999.0,null,2025],["d","110","petrol",0.43,8000,1088.0,1068.0,null,2026],["d","110","diesel",3.43,55000,898.9,878.0,null,2023],["g","110","diesel",1.43,12000,938.0,930.0,null,2025],["g","110","petrol",0.43,24,1679.5,1672.0,null,2026],["d","110","diesel",3.43,35000,998.0,968.0,null,2023],["d","110","diesel",3.43,20000,1234.0,1198.0,null,2023],["d","110","diesel",5.43,29000,678.0,648.0,null,2021],["d","110","diesel",2.43,20000,740.0,715.7,null,2024],["d","110","diesel",1.43,13000,924.1,899.9,null,2025],["d","110","petrol",2.43,13000,909.0,888.0,null,2024],["d","110","petrol",1.43,900,1028.3,998.0,null,2025],["d","110","diesel",2.43,11000,924.5,908.0,null,2024],["d","110","diesel",3.43,22000,898.4,879.9,null,2023],["g","90","diesel",2.43,16000,648.8,639.8,null,2024],["d","110","diesel",3.43,20000,917.0,889.9,null,2023],["d","130","v8",2.43,16000,1354.8,1329.9,null,2024],["d","110","diesel",5.43,13000,826.4,799.9,null,2021],["d","110","diesel",3.43,26000,928.8,899.9,null,2023],["d","110","diesel",3.43,12000,863.2,838.0,null,2023],["d","110","diesel",2.43,23000,717.0,688.0,null,2024],["g","110","diesel",3.43,8000,795.2,779.9,null,2023],["d","110","diesel",1.43,9000,1094.2,1079.9,null,2025],["d","110","diesel",2.43,28000,884.5,868.0,null,2024],["d","110","diesel",1.43,1000,1214.3,1199.9,null,2025],["g","110","diesel",4.43,17000,882.8,868.0,null,2022],["d","110","diesel",5.43,51000,800.0,778.0,null,2021],["d","110","diesel",3.43,13000,897.8,869.9,null,2023],["g","110","diesel",1.43,14000,749.8,740.7,null,2025],["g","110","diesel",2.43,18000,718.8,710.5,null,2024],["g","90","petrol",5.43,24000,527.8,514.9,null,2021],["g","110","petrol",5.43,23000,605.8,592.0,null,2021],["d","110","v8",3.43,28000,1143.7,1109.9,null,2023],["d","110","diesel",3.43,38000,910.6,879.9,null,2023],["d","110","diesel",2.43,7000,908.0,878.0,null,2024],["g","110","diesel",3.43,30000,699.8,686.3,null,2023],["d","110","diesel",4.43,20000,708.0,678.0,null,2022],["g","110","diesel",2.43,16000,773.8,764.4,null,2024],["g","110","diesel",4.43,65000,625.8,616.3,null,2022],["d","110","diesel",2.43,11000,1004.5,988.0,null,2024],["g","110","diesel",3.43,34000,716.8,703.6,null,2023],["d","110","v8",3.43,21000,1177.0,1149.9,null,2023],["g","110","diesel",4.43,39000,685.8,670.8,null,2022],["d","110","petrol",5.43,70000,578.0,556.0,null,2021],["g","110","diesel",2.43,14000,887.5,878.0,null,2024],["g","110","diesel",2.43,38000,702.8,689.2,null,2024],["d","110","diesel",0.43,45,1021.0,998.0,null,2026],["d","110","petrol",1.43,26000,874.6,858.0,null,2025],["g","110","diesel",3.43,43000,744.8,731.2,null,2023],["g","110","diesel",5.43,30000,840.0,828.0,null,2021],["g","110","diesel",5.43,38000,630.8,616.6,null,2021],["d","110","diesel",1.43,5000,1094.0,1079.9,null,2025],["d","110","petrol",2.43,11000,799.4,778.0,null,2024],["g","110","diesel",5.43,49000,637.8,624.0,null,2021],["g","90","diesel",3.43,29000,733.2,718.0,null,2023],["d","110","diesel",3.43,45000,755.0,728.0,null,2023],["g","110","diesel",1.43,14000,868.7,858.0,null,2025],["d","110","diesel",2.43,25000,854.5,828.0,null,2024],["d","110","petrol",1.43,11000,1047.0,1018.0,null,2025],["d","110","v8",3.43,23000,1119.5,1098.0,null,2023],["g","110","diesel",2.43,29000,786.9,778.0,null,2024],["g","110","diesel",3.43,42000,716.8,708.1,null,2023],["d","110","diesel",1.43,6000,1094.0,1078.0,null,2025],["d","110","v8",2.43,22000,1280.0,1259.9,null,2024],["d","110","diesel",0.43,56,1044.4,1018.0,null,2026],["d","110","diesel",0.43,48,1064.4,1038.0,null,2026],["d","90","diesel",1.43,5000,853.0,818.0,null,2025],["g","110","diesel",2.43,36000,678.8,670.5,null,2024],["d","90","diesel",2.43,37000,784.5,758.0,null,2024],["d","130","diesel",1.43,1000,1213.7,1199.9,null,2025],["g","110","diesel",4.43,39000,673.8,665.1,null,2022],["d","110","diesel",1.43,6000,814.8,798.0,null,2025],["g","110","petrol",0.43,2000,1112.6,1098.0,null,2026],["g","110","diesel",1.43,13000,1055.8,1043.0,null,2025],["d","130","diesel",0.43,150,1226.3,1198.0,null,2026],["d","110","diesel",2.43,26000,890.2,868.0,null,2024],["g","110","v8",3.43,42000,1013.7,998.0,null,2023],["g","110","petrol",0.43,40,1099.6,1084.9,null,2026],["d","110","diesel",1.43,4000,1124.0,1098.0,null,2025],["g","110","diesel",1.43,10000,930.0,923.4,null,2025],["g","110","diesel",1.43,8000,940.0,928.0,null,2025],["d","90","diesel",0.43,80,877.0,848.0,null,2026],["d","110","diesel",4.43,32000,814.9,799.9,null,2022],["d","110","diesel",1.43,2000,1123.5,1099.9,null,2025],["g","110","diesel",3.43,6000,878.0,848.0,null,2023],["g","110","petrol",0.43,83,1109.4,1100.0,null,2026],["d","110","diesel",1.43,1000,1274.5,1248.0,null,2025],["g","110","diesel",3.43,12000,911.8,899.0,null,2023],["g","110","diesel",4.43,27000,915.0,898.0,null,2022],["g","110","diesel",3.43,19000,848.0,828.0,null,2023],["d","90","diesel",1.43,5000,842.5,828.0,null,2025],["g","110","diesel",2.43,37000,676.8,658.0,null,2024],["d","110","diesel",1.43,7000,850.0,825.1,null,2025],["g","110","petrol",0.43,60,1150.0,1140.0,null,2026],["d","110","diesel",0.43,3000,1091.0,1068.0,null,2026],["d","110","petrol",3.43,15000,994.1,836.0,null,2023],["g","90","petrol",5.43,61000,508.0,498.0,null,2021],["g","110","diesel",2.43,40000,859.6,848.0,null,2024],["d","90","diesel",0.43,100,1045.0,1018.0,null,2026],["d","90","diesel",1.43,9000,872.0,848.0,null,2025],["g","90","petrol",5.43,30000,559.0,549.9,null,2021],["g","110","diesel",5.43,28000,809.0,788.0,null,2021],["d","110","diesel",3.43,49000,745.2,718.0,null,2023],["d","110","diesel",1.43,467,1224.4,1198.0,null,2025],["d","110","diesel",4.43,37000,824.5,798.0,null,2022],["d","110","diesel",3.43,13000,880.0,855.0,null,2023],["d","110","diesel",3.43,26000,844.9,828.0,null,2023],["g","110","diesel",2.43,20000,888.0,878.0,null,2024],["g","110","diesel",2.43,30000,720.0,699.0,null,2024],["d","110","diesel",0.43,40,1381.0,1358.0,null,2026],["g","110","diesel",3.43,20000,869.0,848.0,null,2023],["d","110","diesel",2.43,38000,910.2,888.0,null,2024],["g","110","diesel",4.43,20000,832.5,819.0,null,2022],["g","130","diesel",3.43,37000,884.0,868.0,null,2023],["g","110","petrol",6.43,52000,539.0,531.0,null,2020],["g","110","diesel",4.43,25000,839.1,824.8,null,2022],["d","110","diesel",4.43,12000,963.3,948.0,null,2022],["g","110","diesel",1.43,7000,1038.8,1018.0,null,2025],["g","110","diesel",5.43,61000,768.0,748.0,null,2021],["g","110","petrol",4.43,29000,645.0,628.0,null,2022],["g","110","petrol",0.43,105,1030.0,1020.0,null,2026],["d","90","petrol",3.43,39000,583.0,563.0,null,2023],["g","110","diesel",3.43,18000,818.8,808.8,null,2023],["g","110","diesel",2.43,40000,942.0,927.8,null,2024],["g","110","diesel",3.43,25000,868.0,850.0,null,2023],["g","110","diesel",4.43,27000,967.0,955.0,null,2022],["g","110","v8",2.43,24000,1149.0,1128.0,null,2024],["g","110","petrol",0.43,8000,1040.0,1027.0,null,2026],["d","110","diesel",2.43,29000,861.0,838.0,null,2024],["d","110","diesel",0.43,3000,1111.2,1098.0,null,2026],["g","110","diesel",5.43,34000,776.8,760.0,null,2021],["d","110","diesel",1.43,9000,1152.0,1128.0,null,2025],["g","110","petrol",0.43,60,1047.4,1038.0,null,2026],["g","90","unknown",3.43,18000,814.7,799.9,null,2023],["g","110","diesel",3.43,33000,679.8,670.1,null,2023],["g","110","diesel",5.43,13000,700.0,690.0,null,2021],["d","110","diesel",1.43,13000,877.0,848.0,null,2025],["g","90","v8",3.43,32000,1100.0,1085.6,null,2023],["g","110","diesel",1.43,11000,770.6,758.0,null,2025],["g","110","petrol",5.43,59000,538.0,518.0,null,2021],["g","110","petrol",0.43,19,1090.0,1080.0,null,2026],["g","110","petrol",0.43,60,1390.0,1380.0,null,2026],["d","130","diesel",0.43,24,1185.0,1158.0,null,2026],["d","110","petrol",0.43,7000,1084.9,1068.0,null,2026],["g","110","diesel",4.43,15000,899.0,877.0,null,2022],["g","90","diesel",2.43,7000,825.0,808.0,null,2024],["g","110","diesel",3.43,18000,827.0,798.0,null,2023],["d","110","diesel",0.43,900,1144.5,1128.0,null,2026],["d","130","diesel",0.43,2000,1175.0,1158.0,null,2026],["d","110","diesel",4.43,2000,1113.2,1099.8,null,2022],["d","90","diesel",1.43,14000,850.0,825.2,null,2025],["g","110","diesel",3.43,10000,865.0,838.0,null,2023],["g","110","diesel",2.43,10000,950.1,938.0,null,2024],["g","110","petrol",0.43,42,1243.7,1230.0,null,2026],["g","110","diesel",2.43,21000,938.0,915.0,null,2024],["g","110","diesel",2.43,18000,887.0,877.0,null,2024],["d","90","diesel",0.43,5000,923.3,909.8,null,2026],["g","90","petrol",3.43,16000,568.4,548.0,null,2023],["g","110","petrol",6.43,36000,548.0,535.0,null,2020],["d","110","petrol",3.43,71000,647.0,618.0,null,2023],["d","110","diesel",0.43,110,984.1,968.0,null,2026],["g","110","diesel",2.43,41000,650.0,648.0,null,2024],["g","130","diesel",1.43,26000,868.0,849.0,null,2025],["g","110","diesel",3.43,47000,712.0,698.0,null,2023],["d","110","petrol",3.43,50000,824.0,798.0,null,2023],["d","130","diesel",1.43,3000,1260.0,1235.0,null,2025],["g","110","diesel",3.43,11000,948.0,937.6,null,2023],["g","110","petrol",0.43,58,1228.0,1208.0,null,2026],["g","110","petrol",1.43,5000,1098.0,1078.0,null,2025],["d","110","diesel",1.43,104,971.0,948.0,null,2025],["g","110","diesel",4.43,9000,910.0,878.8,null,2022],["d","110","diesel",2.43,17000,737.5,709.9,null,2024],["d","110","diesel",2.43,41000,817.4,789.9,null,2024],["g","110","unknown",2.43,17000,728.0,716.0,null,2024],["g","90","petrol",3.43,16000,578.0,570.0,null,2023],["g","110","diesel",3.43,25000,765.5,752.0,null,2023],["g","110","diesel",2.43,27000,848.8,841.6,null,2024],["g","90","unknown",3.43,6000,872.2,865.9,null,2023],["d","90","diesel",0.43,3000,973.4,959.8,null,2026],["d","90","diesel",1.43,3000,893.9,878.0,null,2025],["d","110","v8",0.43,1000,1615.0,1598.0,null,2026],["g","110","petrol",0.43,19,1105.0,1095.0,null,2026],["g","110","petrol",0.43,34,1500.0,1486.2,null,2026],["g","110","diesel",4.43,38000,912.6,899.0,null,2022],["g","90","diesel",2.43,28000,723.4,708.0,null,2024],["g","110","petrol",0.43,35,1268.0,1248.0,null,2026],["g","110","diesel",3.43,41000,803.5,798.0,null,2023],["g","110","petrol",0.43,5000,1098.0,1078.0,null,2026],["g","110","diesel",5.43,17000,916.0,898.0,null,2021],["g","110","octa",1.43,2000,2003.4,1980.0,null,2025],["g","110","v8",2.43,77000,924.0,912.0,null,2024],["g","110","petrol",5.43,94000,530.0,514.8,null,2021],["g","110","petrol",6.43,37000,563.9,548.0,null,2020],["g","90","unknown",4.43,59000,663.0,646.0,null,2022],["g","110","unknown",3.43,12000,993.3,978.0,null,2023],["g","110","diesel",5.43,58000,609.8,600.4,null,2021],["d","110","diesel",0.43,6000,1249.0,1228.0,null,2026],["g","110","diesel",1.43,8000,1228.8,1208.0,null,2025],["g","110","diesel",1.43,5000,1037.0,1018.0,null,2025],["g","110","diesel",3.43,7000,819.0,788.0,null,2023],["g","110","unknown",3.43,12000,1061.3,1039.9,null,2023],["g","110","diesel",1.43,7000,1070.0,1057.0,null,2025],["g","110","diesel",3.43,13000,1018.0,995.0,null,2023],["g","130","diesel",3.43,22000,975.0,950.0,null,2023],["d","90","diesel",0.43,13,1024.4,998.0,null,2026],["d","90","diesel",1.43,3000,894.4,878.0,null,2025],["g","110","unknown",4.43,49000,570.0,565.0,null,2022],["d","130","diesel",1.43,19000,1244.0,1228.0,null,2025],["d","110","diesel",0.43,38,1082.5,1058.0,null,2026],["d","90","diesel",1.43,8000,951.0,928.0,null,2025],["d","110","petrol",2.43,25000,925.0,885.0,null,2024],["g","110","diesel",2.43,10000,780.0,760.0,null,2024],["g","110","diesel",1.43,14000,1112.3,1085.0,null,2025],["g","90","petrol",3.43,8000,564.7,545.0,null,2023],["g","110","unknown",3.43,24000,921.3,899.9,null,2023],["g","90","petrol",3.43,21000,590.0,570.0,null,2023],["g","90","petrol",5.43,39000,617.0,595.0,null,2021],["g","110","petrol",0.43,7000,1128.0,1111.0,null,2026],["d","110","diesel",1.43,9000,1054.5,1038.0,null,2025],["g","110","diesel",5.43,58000,638.6,629.0,null,2021],["g","110","diesel",3.43,29000,703.1,685.5,null,2023],["g","110","diesel",3.43,12000,973.7,948.0,null,2023],["d","90","diesel",0.43,4000,894.1,878.0,null,2026],["g","90","petrol",3.43,19000,583.2,566.0,null,2023],["g","110","diesel",5.43,55000,713.0,698.0,null,2021],["g","110","unknown",3.43,19000,963.4,944.8,null,2023],["g","110","diesel",5.43,48000,663.9,649.7,null,2021],["d","110","diesel",1.43,4000,984.8,958.0,null,2025],["d","110","diesel",3.43,48000,808.0,788.0,null,2023],["g","90","petrol",3.43,9000,715.7,698.0,null,2023],["g","110","diesel",0.43,300,1342.8,1320.0,null,2026],["g","110","v8",2.43,19000,1266.0,1250.0,null,2024],["d","110","diesel",2.43,15000,1125.5,1098.0,null,2024],["g","110","diesel",3.43,28000,807.8,793.8,null,2023],["d","110","diesel",3.43,44000,881.5,848.0,null,2023],["d","90","diesel",1.43,6000,993.2,979.8,null,2025],["g","110","petrol",4.43,4000,970.0,948.0,null,2022],["g","110","petrol",0.43,1000,1154.7,1145.0,null,2026],["g","110","diesel",5.43,93000,786.8,777.0,null,2021],["d","110","diesel",2.43,15000,1188.0,1168.0,null,2024],["d","110","diesel",3.43,32000,1180.4,1154.9,null,2023],["g","110","diesel",2.43,9000,938.9,930.0,null,2024],["g","110","diesel",4.43,24000,853.6,837.8,null,2022],["d","110","diesel",5.43,49000,727.8,698.0,null,2021],["g","110","diesel",2.43,9000,1097.5,1085.0,null,2024],["d","110","diesel",1.43,12000,1109.0,1088.0,null,2025],["g","110","diesel",3.43,19000,949.0,935.0,null,2023],["d","110","diesel",0.43,2000,1257.0,1228.0,null,2026],["g","110","diesel",5.43,67000,820.0,810.0,null,2021],["d","110","diesel",1.43,20000,768.0,748.0,null,2025],["g","110","v8",2.43,40000,1099.5,1080.0,null,2024],["g","110","diesel",3.43,27000,719.0,709.0,null,2023],["g","110","diesel",3.43,24000,849.8,840.9,null,2023],["d","110","diesel",3.43,9000,980.2,958.0,null,2023],["d","90","diesel",0.43,2000,1003.0,989.8,null,2026],["d","90","diesel",0.43,35,1012.4,988.0,null,2026],["g","110","diesel",3.43,12000,1032.2,1020.0,null,2023],["g","90","petrol",4.43,2000,871.4,866.7,null,2022],["g","110","diesel",3.43,12000,830.0,798.0,null,2023],["g","110","diesel",2.43,16000,1060.0,1030.0,null,2024],["g","90","v8",2.43,11000,1300.0,1280.0,null,2024],["g","110","diesel",3.43,32000,760.0,738.0,null,2023],["d","110","diesel",1.43,12000,789.0,773.0,null,2025],["d","90","diesel",0.43,2000,995.0,945.0,null,2026],["g","110","diesel",4.43,52000,822.7,808.9,null,2022],["g","110","diesel",2.43,46000,843.0,818.0,null,2024],["g","110","diesel",5.43,26000,908.0,888.0,null,2021],["g","110","v8",3.43,6000,1410.2,1390.0,null,2023],["g","110","diesel",1.43,12000,1062.8,1050.0,null,2025],["g","110","diesel",1.43,6000,857.6,845.0,null,2025],["g","90","petrol",4.43,32000,600.4,593.0,null,2022],["g","110","diesel",3.43,9000,1029.8,1023.9,null,2023],["g","110","diesel",1.43,4000,1197.1,1180.0,null,2025],["g","110","octa",1.43,6000,1972.0,1960.0,null,2025],["g","110","diesel",1.43,4000,1176.8,1160.0,null,2025],["g","110","diesel",3.43,22000,919.6,910.0,null,2023],["d","90","diesel",1.43,100,940.0,914.8,null,2025],["d","90","diesel",1.43,2000,1018.0,998.0,null,2025],["g","110","diesel",5.43,42000,820.0,809.0,null,2021],["g","110","diesel",1.43,5000,1212.0,1200.0,null,2025],["d","110","diesel",3.43,25000,904.1,889.0,null,2023],["g","110","diesel",0.43,5000,1239.0,1227.0,null,2026],["g","90","petrol",3.43,2000,782.0,768.0,null,2023],["g","110","diesel",3.43,2000,1175.0,1155.0,null,2023],["g","110","diesel",1.43,8000,1118.5,1100.0,null,2025],["g","90","petrol",2.43,21000,698.0,678.0,null,2024],["g","110","diesel",1.43,20000,1078.4,1048.0,null,2025],["d","90","diesel",0.43,22,1091.0,1068.0,null,2026],["g","110","diesel",3.43,49000,718.0,698.0,null,2023],["g","90","diesel",1.43,5000,886.8,873.8,null,2025],["g","110","diesel",2.43,24000,895.0,880.0,null,2024],["g","90","diesel",1.43,2000,893.4,880.0,null,2025],["g","110","diesel",1.43,7000,1110.0,1098.0,null,2025],["g","110","diesel",1.43,10000,1168.8,1155.0,null,2025],["g","110","diesel",1.43,6000,1176.0,1150.0,null,2025],["g","110","diesel",1.43,5000,1246.7,1230.0,null,2025],["g","110","diesel",1.43,8000,1284.0,1268.0,null,2025],["g","110","diesel",1.43,577,1292.7,1278.0,null,2025],["g","110","diesel",1.43,11000,1311.7,1298.0,null,2025],["g","130","diesel",1.43,2000,1313.1,1298.0,null,2025],["g","110","diesel",2.43,22000,841.1,828.0,null,2024],["g","110","diesel",2.43,18000,930.7,918.0,null,2024],["g","110","diesel",2.43,20000,1007.5,990.0,null,2024],["g","110","petrol",2.43,13000,1048.2,1038.0,null,2024],["g","110","diesel",2.43,7000,1194.7,1180.0,null,2024],["g","110","diesel",3.43,8000,1111.3,1098.0,null,2023],["g","110","diesel",3.43,5000,1145.1,1130.0,null,2023],["g","110","diesel",2.43,3000,1160.0,1130.0,null,2024],["g","90","diesel",3.43,24000,834.0,798.0,null,2023],["g","110","diesel",1.43,3000,1173.2,1157.8,null,2025],["g","110","diesel",1.43,3000,1173.6,1160.0,null,2025],["g","90","unknown",3.43,27000,710.0,700.0,null,2023],["g","110","petrol",0.43,30,1597.8,1580.0,null,2026],["g","110","octa",6.43,131000,538.0,530.0,null,2020],["g","110","diesel",3.43,11000,1012.1,998.0,null,2023],["g","110","diesel",1.43,7000,1199.0,1192.0,null,2025],["g","110","diesel",1.43,7000,1301.7,1288.0,null,2025],["g","110","petrol",6.43,54000,596.0,580.0,null,2020],["g","110","diesel",3.43,17000,890.0,880.0,null,2023],["g","90","diesel",0.43,1000,1015.1,996.0,null,2026],["g","110","diesel",1.43,7000,1165.9,1150.0,null,2025],["g","110","diesel",1.43,4000,1181.8,1172.0,null,2025],["g","110","diesel",3.43,18000,980.0,940.0,null,2023],["g","110","unknown",3.43,13000,998.8,978.0,null,2023],["g","90","diesel",1.43,600,946.0,928.0,null,2025],["d","130","diesel",2.43,15000,1040.7,1028.0,null,2024],["g","110","octa",1.43,14000,1999.0,1980.0,null,2025],["g","110","diesel",2.43,25000,927.6,908.0,null,2024],["g","110","diesel",5.43,42000,966.8,948.0,null,2021],["g","110","diesel",1.43,7000,1188.2,1158.0,null,2025],["g","90","diesel",3.43,16000,1011.5,999.8,null,2023],["g","110","diesel",3.43,22000,879.6,848.0,null,2023],["g","110","diesel",3.43,18000,838.6,827.0,null,2023],["g","110","petrol",3.43,45000,898.4,880.0,null,2023],["g","130","diesel",3.43,25000,1018.3,997.9,null,2023],["g","110","diesel",3.43,13000,1043.7,1030.0,null,2023],["d","110","diesel",2.43,39000,868.0,853.0,null,2024],["g","130","diesel",1.43,3000,1320.0,1280.0,null,2025],["g","110","diesel",2.43,9000,1234.3,1220.0,null,2024],["g","110","diesel",2.43,25000,798.0,778.0,null,2024],["g","110","diesel",2.43,6000,901.3,878.0,null,2024],["g","110","diesel",3.43,3000,772.0,760.0,null,2023],["g","90","petrol",5.43,54000,508.7,489.5,null,2021],["g","90","petrol",5.43,58000,468.0,459.8,null,2021],["g","110","diesel",4.43,83000,726.0,711.0,null,2022],["g","110","petrol",6.43,30000,639.0,629.0,null,2020],["g","90","petrol",4.43,5000,625.0,598.0,null,2022],["g","110","unknown",6.43,31000,708.2,690.3,null,2020],["g","110","petrol",0.43,18,1080.0,1060.0,null,2026],["g","110","petrol",6.43,53000,580.1,568.0,null,2020],["g","110","petrol",0.43,18,1180.0,1160.0,null,2026],["g","130","diesel",2.43,29000,980.8,958.0,null,2024],["g","110","diesel",2.43,63000,835.0,820.0,null,2024],["g","110","diesel",3.43,20000,1080.0,1060.0,null,2023],["g","110","petrol",6.43,10000,841.7,830.0,null,2020],["g","110","petrol",0.43,28,1218.0,1198.0,null,2026],["g","110","diesel",1.43,6000,1215.0,1180.0,null,2025],["g","110","v8",2.43,8000,1450.0,1430.0,null,2024],["g","110","petrol",0.43,30,1490.0,1478.0,null,2026],["g","130","diesel",3.43,9000,1519.0,1510.0,null,2023],["g","110","diesel",0.43,10,1320.0,1298.0,null,2026],["o","110","diesel",2.85,52000,816.4,788.0,0.7163,2024],["o","110","diesel",1.6,3000,1259.9,1239.9,0.8781,2025],["o","90","diesel",0.94,9000,1065.1,1039.9,0.967,2025],["o","110","diesel",4.36,11800,963.3,948.0,0.7465,2023],["o","130","diesel",1.1,11000,1149.9,1129.9,0.8807,2025],["o","110","diesel",0.96,8461,1091.1,1075.0,0.9935,2025],["o","110","diesel",1.02,11500,1090.0,1068.0,0.9055,2026],["o","110","diesel",2.19,13000,994.5,968.0,0.8455,2024],["o","90","petrol",3.7,34000,624.5,598.0,0.8381,2023],["o","110","diesel",1.52,8000,1115.7,1099.0,0.89,2025],["o","110","diesel",0.68,38,1082.5,1058.0,0.986,2025],["o","110","diesel",2.88,23000,756.4,728.0,0.7155,2024],["o","110","diesel",3.68,9000,984.9,968.0,0.8001,2024],["o","110","diesel",2.02,28000,884.9,868.0,0.7236,2024],["o","110","diesel",2.93,21150,743.0,720.0,0.7538,2024],["o","90","diesel",0.68,3650,894.5,878.0,0.8316,2025],["o","110","diesel",1.62,20000,1029.7,1009.7,0.8511,2025],["o","110","diesel",0.61,22,1297.1,1280.0,1.0069,2026],["o","90","diesel",2.69,36000,762.0,738.0,0.7764,2024],["o","110","diesel",3.46,38000,804.5,778.0,0.6263,2023],["o","110","diesel",4.99,47000,688.8,659.9,0.7377,2022],["o","90","diesel",0.96,8000,951.0,928.0,0.7868,2026],["o","110","diesel",2.63,21000,908.2,889.9,0.8023,2023],["o","110","diesel",1.02,4100,1124.0,1098.0,0.8466,2026],["o","110","petrol",0.77,7800,1088.0,1068.0,0.8541,2026],["o","110","diesel",2.77,36000,916.0,892.0,0.742,2024],["o","90","diesel",0.41,2000,1010.0,986.0,0.9463,2025],["o","110","petrol",2.21,24352,925.0,885.0,0.9814,2024],["o","110","diesel",0.53,556,1138.0,1098.0,0.9689,2026],["o","110","diesel",2.19,15000,748.8,729.9,0.7589,2024],["o","110","diesel",2.85,26000,900.2,878.0,0.7855,2024],["o","90","v8",2.18,8000,1300.5,1280.0,0.7727,2024],["o","110","diesel",0.68,110,984.5,968.0,0.8925,2025],["o","130","diesel",1.18,2000,1141.0,1118.0,0.8499,2025],["o","110","petrol",5.01,70000,578.0,556.0,0.6821,2022],["o","110","petrol",0.79,7000,1105.2,1088.0,0.8412,2026],["o","110","diesel",3.69,26000,874.9,858.0,0.7293,2023],["o","110","petrol",3.07,15000,994.1,836.0,0.841,2024],["o","110","petrol",1.27,6113,829.9,814.1,0.9218,2025],["o","110","diesel",0.97,7592,1239.3,1223.2,0.859,2025],["o","110","diesel",2.0,19100,941.0,925.0,0.7771,2025],["o","110","diesel",2.77,19582,779.9,764.6,0.8554,2024],["o","110","diesel",0.68,3000,1111.2,1098.0,0.8956,2025],["o","110","diesel",2.84,42050,895.4,880.0,0.6543,2024],["o","110","diesel",4.78,37000,904.5,878.0,0.8423,2022],["o","110","diesel",3.19,46000,854.0,838.0,0.7449,2023],["o","110","diesel",0.95,5704,979.9,963.3,0.8485,2025],["o","110","diesel",3.19,45000,769.7,744.7,0.6831,2023],["o","110","diesel",4.11,20000,708.0,678.0,0.7825,2023],["o","130","diesel",0.73,2367,1199.9,1182.9,0.7265,2026],["o","110","petrol",0.52,150,1246.2,1229.9,null,2026],["o","110","diesel",0.95,7900,976.5,959.9,0.8455,2025],["o","110","diesel",0.95,7300,876.5,859.9,0.8825,2025],["o","110","v8",1.94,22000,1280.0,1259.9,0.7371,2025],["o","110","octa",1.2,4000,2103.0,2078.0,0.9393,2025],["o","110","diesel",4.89,25000,754.4,728.0,0.834,2022],["o","130","diesel",0.85,4000,1111.8,1098.0,0.8551,2025],["o","110","diesel",2.77,23000,745.3,719.9,0.7873,2024],["o","90","diesel",0.94,7400,869.3,855.5,0.8131,2025],["o","110","diesel",3.05,13000,897.8,869.9,0.8164,2024],["o","110","diesel",0.95,8500,989.9,973.3,0.8573,2025],["o","90","diesel",0.7,2500,889.9,873.1,0.8222,2025],["o","110","petrol",1.2,26000,894.9,878.0,0.9438,2025],["o","90","diesel",0.85,1000,1005.6,978.0,0.8239,2026],["o","90","diesel",1.79,10000,891.0,868.0,0.8524,2025],["o","110","diesel",2.19,11000,1014.9,998.0,0.7739,2024],["o","130","diesel",0.68,150,1226.3,1198.0,0.8773,2025],["o","110","diesel",1.27,7700,1105.3,1078.0,0.9087,2025],["o","110","diesel",3.62,27110,935.4,919.9,0.6809,2024],["o","110","petrol",0.77,2202,1259.9,1243.5,0.9614,2026],["o","110","diesel",0.94,14377,981.5,964.9,0.8499,2025],["o","110","petrol",0.77,6000,1069.8,1049.9,0.8396,2026],["o","110","petrol",0.84,1000,1246.4,1230.0,0.951,2026],["o","110","diesel",3.02,26000,928.8,899.9,0.7484,2024],["o","130","diesel",0.78,5804,1219.0,1202.9,0.9232,2025],["o","110","diesel",0.74,55,1044.4,1018.0,0.8963,2025],["o","110","diesel",0.74,48,1064.4,1038.0,0.9208,2025],["o","110","diesel",2.69,12100,898.7,874.3,0.7895,2024],["o","110","diesel",0.94,5115,879.3,865.5,0.8845,2025],["o","110","diesel",0.94,6270,989.3,975.5,0.9088,2025],["o","130","diesel",0.77,430,1201.9,1184.9,0.7277,2026],["o","110","v8",2.45,9020,1279.0,1262.9,0.759,2024],["o","110","diesel",0.95,5800,1094.0,1078.0,0.8725,2025],["o","90","diesel",0.68,22,1091.0,1068.0,0.961,2025],["o","110","diesel",2.79,35000,960.4,945.0,0.6983,2024],["o","110","diesel",5.49,34400,726.5,710.0,0.7509,2021],["o","90","diesel",1.01,5780,849.4,833.3,0.8127,2025],["o","110","diesel",0.94,6040,1019.3,1005.5,0.9197,2025],["o","130","diesel",0.73,23,1185.0,1158.0,0.906,2025],["o","110","diesel",2.81,22000,924.4,898.0,0.8067,2024],["o","90","diesel",0.69,34,1012.4,988.0,0.8645,2025],["o","110","diesel",2.77,38000,934.9,918.0,0.6881,2024],["o","110","diesel",1.04,7000,1170.0,1168.0,0.9005,2026],["o","110","diesel",1.46,10000,1017.0,958.0,0.8498,2025],["o","90","diesel",1.18,6000,890.0,878.0,0.8048,2025],["o","110","diesel",3.1,18290,899.5,876.3,0.716,2024],["o","110","diesel",2.94,11000,964.0,930.0,0.8237,2024],["o","110","v8",3.01,7000,1314.0,1288.0,0.7839,2024],["o","90","petrol",3.18,29000,770.0,748.0,0.8383,2023],["o","110","diesel",3.1,45000,755.0,728.0,0.7881,2024],["o","110","diesel",2.89,9000,949.9,924.9,0.7976,2024],["o","110","diesel",1.69,7000,1127.7,1107.7,0.9019,2025],["o","110","diesel",3.35,15710,945.4,929.5,0.7291,2023],["o","110","diesel",5.04,46610,658.7,635.0,0.7785,2022],["o","110","diesel",2.85,5600,823.5,800.0,0.8292,2024],["o","90","diesel",0.94,5840,856.5,839.9,0.7914,2025],["o","110","diesel",3.53,54500,898.9,878.0,0.6946,2023],["o","110","diesel",3.71,32000,854.8,838.7,0.8109,2023],["o","110","diesel",2.69,25000,824.5,798.0,0.7597,2024],["o","110","diesel",0.68,40,1381.0,1358.0,0.9577,2025],["o","130","diesel",0.68,5000,1516.6,1499.9,0.9211,2026],["o","110","petrol",2.27,9000,869.7,849.7,0.9104,2024],["o","110","diesel",0.77,2712,1239.9,1223.0,0.9159,2026],["o","110","diesel",4.52,37200,829.9,814.0,0.761,2023],["o","110","diesel",3.21,14100,739.8,723.0,0.7934,2023],["o","110","diesel",3.11,23900,879.8,856.4,0.7704,2024],["o","110","diesel",3.18,23000,873.7,849.9,0.8141,2023],["o","110","diesel",0.68,45,1021.0,998.0,0.9471,2025],["o","90","diesel",0.94,5000,852.9,838.0,0.7596,2025],["o","110","diesel",2.18,11000,924.9,908.0,0.8039,2024],["o","90","diesel",0.68,2000,1003.0,989.8,0.884,2025],["o","110","diesel",3.11,49000,745.2,718.0,0.742,2024],["o","90","diesel",1.02,2000,984.0,960.0,0.814,2026],["o","130","diesel",0.77,4000,1484.0,1460.0,0.8966,2026],["o","110","diesel",2.77,22000,924.9,899.9,0.8128,2024],["o","110","diesel",0.68,150,974.5,948.0,0.9431,2026],["o","90","diesel",0.68,150,1064.5,1038.0,0.9351,2026],["o","110","diesel",3.26,20550,908.9,885.0,0.7681,2024],["o","110","diesel",0.7,2400,869.5,852.7,0.8316,2026],["o","90","petrol",2.84,26000,678.0,648.0,0.8396,2023],["o","110","diesel",1.69,8010,979.8,963.3,0.8665,2025],["o","110","diesel",0.73,3000,1091.0,1068.0,0.9851,2025],["o","110","diesel",2.8,38000,828.0,798.0,0.6997,2024],["o","90","diesel",1.18,10000,828.0,798.0,0.7672,2025],["o","110","diesel",2.49,20000,740.0,715.7,0.7441,2024],["o","110","petrol",2.73,11000,824.7,799.9,0.8699,2024],["o","110","v8",0.68,1500,1513.0,1498.0,0.8926,2025],["o","90","diesel",0.68,3000,973.9,959.8,0.8967,2025],["o","110","diesel",0.96,6571,937.1,920.0,0.946,2025],["o","90","petrol",2.96,40000,603.7,578.0,0.763,2023],["o","110","diesel",2.69,15000,893.0,878.0,0.8012,2024],["o","130","diesel",1.44,11000,1120.5,1099.9,0.8891,2025],["o","90","diesel",0.73,13,1024.4,998.0,0.9324,2025],["o","90","diesel",0.73,8,1045.0,1018.0,0.9255,2025],["o","110","diesel",3.69,17000,752.0,728.0,0.8809,2023],["o","110","petrol",2.77,24000,956.0,938.0,0.8774,2024],["o","110","diesel",0.68,6100,1151.0,1129.0,0.8705,2026],["o","110","diesel",1.19,9200,1152.0,1128.0,0.9373,2025],["o","110","diesel",1.69,12000,1060.0,1038.0,0.8775,2025],["o","110","petrol",2.93,20000,875.2,848.0,0.8808,2023],["o","90","diesel",0.68,1000,1091.0,1068.0,0.8997,2026],["o","110","diesel",4.27,37000,784.5,758.0,0.7971,2023],["o","110","diesel",4.6,38230,879.9,864.1,0.7356,2023],["o","110","diesel",0.94,4327,959.9,943.3,0.8309,2025],["o","110","petrol",3.35,13000,750.0,728.0,0.97,2023],["o","130","diesel",0.68,147,1521.0,1498.0,0.92,2026],["o","110","diesel",2.95,13100,899.4,883.7,0.7916,2023],["o","110","diesel",2.94,14800,715.9,698.0,0.732,2024],["o","90","diesel",1.73,14000,849.9,825.2,0.7786,2025],["o","110","v8",3.01,37050,1111.7,1085.5,0.6497,2024],["o","90","diesel",0.68,5000,884.7,864.7,0.7332,2026],["o","90","diesel",0.94,7145,859.9,843.3,0.7853,2025],["o","110","diesel",2.94,34300,815.9,798.0,0.6671,2024],["o","110","diesel",3.24,25000,858.0,838.0,0.7687,2023],["o","90","diesel",1.24,8000,865.5,839.9,0.7056,2025],["o","130","v8",2.07,16000,1354.8,1329.9,0.7693,2025],["o","110","diesel",2.29,17000,981.6,958.0,0.8404,2024],["o","110","diesel",1.91,9000,1114.1,1089.9,0.9311,2025],["o","110","diesel",1.49,24000,915.8,889.9,0.8103,2025],["o","130","diesel",0.72,2000,1526.5,1499.9,0.9162,2026],["o","130","diesel",1.18,1700,1207.2,1190.0,0.9338,2025],["o","90","diesel",0.76,2500,937.2,920.0,0.7801,2026],["o","110","diesel",2.26,32300,896.3,880.0,0.6579,2024],["o","110","diesel",2.26,8500,887.4,871.1,0.7788,2024],["o","110","diesel",2.26,47700,896.3,880.0,0.659,2024],["o","110","diesel",4.57,56500,759.3,743.0,0.6325,2023],["o","110","diesel",2.77,15140,791.7,775.9,0.8318,2024],["o","110","diesel",3.85,45000,870.0,850.0,0.6523,2023],["o","110","diesel",2.69,16000,816.0,790.0,0.7917,2024],["o","110","diesel",2.94,38000,910.6,879.9,0.7805,2024],["o","110","v8",2.42,22000,1272.0,1248.0,0.7559,2024],["o","90","diesel",0.68,7000,860.0,839.0,0.7114,2026],["o","90","diesel",0.68,4000,959.0,937.0,0.7893,2026],["o","110","diesel",2.9,19300,939.9,916.4,0.8274,2024],["o","110","diesel",1.94,6095,786.3,769.9,0.8005,2024],["o","90","diesel",1.35,9100,872.0,848.0,0.8119,2025],["o","110","v8",3.09,21000,1177.0,1149.9,0.6675,2024],["o","110","petrol",2.1,8595,907.5,890.0,0.8643,2024],["o","110","diesel",1.27,600,884.5,858.0,0.8647,2025],["o","130","diesel",1.1,500,1089.9,1073.3,0.844,2025],["o","110","diesel",0.66,50,1054.5,1028.0,0.8921,2026],["o","90","diesel",0.7,1200,879.8,863.1,0.7867,2025],["o","110","diesel",1.94,29000,923.0,838.0,0.862,2025],["o","90","diesel",0.95,3000,894.7,878.0,0.8251,2025],["o","110","diesel",1.46,13000,782.4,758.0,0.7797,2025],["o","110","petrol",1.27,6000,1012.4,988.0,null,2025],["o","110","diesel",1.43,7000,1011.0,988.0,0.8104,2025],["o","110","diesel",3.19,31000,837.8,809.9,0.743,2023],["o","110","diesel",1.68,33809,866.6,850.0,0.754,2025],["o","110","diesel",1.07,8985,1094.2,1079.9,0.886,2025],["o","110","petrol",3.1,22000,889.5,859.9,0.9292,2023],["o","90","diesel",0.77,1000,1021.0,998.0,0.8462,2026],["o","110","diesel",3.18,30848,766.9,743.0,0.8135,2023],["o","110","diesel",3.28,13000,880.0,855.0,0.7843,2023],["o","90","diesel",1.94,37000,784.5,758.0,0.6816,2025],["o","110","diesel",2.69,35400,809.9,794.5,0.7443,2024],["o","110","diesel",0.94,1000,1274.5,1248.0,0.9622,2026],["o","110","diesel",5.26,51000,800.0,778.0,0.6623,2023],["o","110","diesel",2.44,11000,755.7,729.9,0.7589,2024],["o","110","diesel",5.03,28500,678.0,648.0,0.7552,2022],["o","110","diesel",3.76,30225,865.4,849.6,0.7219,2023],["o","110","octa",1.6,7000,1981.3,1959.9,0.9079,2025],["o","110","diesel",2.95,31000,910.7,879.9,0.753,2024],["o","110","diesel",0.68,2000,1200.0,1180.0,0.9843,2026],["o","110","diesel",1.03,1101,1214.8,1199.9,0.9251,2026],["o","90","diesel",1.68,2000,1018.0,998.0,0.8462,2026],["o","90","diesel",0.94,1000,988.0,968.0,0.8441,2025],["o","110","diesel",0.94,4000,1118.0,1098.0,0.88,2025],["o","110","diesel",5.26,48500,835.0,808.0,0.8105,2022],["o","110","diesel",2.27,38431,910.2,880.0,0.7885,2024],["o","130","diesel",0.94,3618,1134.7,1114.7,0.8401,2024],["o","90","diesel",0.94,3000,895.2,878.0,null,2025],["o","110","diesel",3.36,38050,725.3,709.5,0.7927,2023],["o","110","diesel",1.7,1718,997.0,980.0,0.885,2025],["o","110","diesel",1.18,6720,1144.1,1084.9,0.9293,2025],["o","110","diesel",5.46,33151,785.3,760.0,0.7076,2021],["o","110","diesel",3.76,24550,751.6,735.0,0.7989,2023],["o","110","diesel",3.26,55000,704.2,680.0,0.7779,2023],["o","110","diesel",1.69,5750,1099.4,1083.8,0.9346,2025],["o","110","diesel",2.77,10000,1011.0,986.0,0.8404,2024],["o","90","diesel",1.43,10932,825.3,809.6,0.8046,2025],["o","110","petrol",2.26,10000,909.0,888.0,0.8955,2024],["o","110","petrol",3.44,51000,824.0,798.0,0.8604,2023],["o","110","diesel",1.27,7798,868.3,850.0,0.8532,2025],["o","130","diesel",0.8,2000,1195.0,1178.0,0.8496,2025],["o","90","diesel",1.31,6000,851.2,828.0,0.7717,2025],["o","110","diesel",3.61,24000,868.0,838.0,0.9377,2023],["o","130","diesel",2.36,14000,927.9,910.0,0.6599,2024],["o","110","diesel",2.27,18000,912.6,899.0,0.9949,2024],["o","110","diesel",2.27,24000,757.4,740.0,0.7694,2024],["o","90","petrol",4.68,32000,695.7,679.0,0.8029,2022],["o","110","diesel",3.18,21900,905.0,880.0,0.8087,2024],["o","110","diesel",1.69,5692,1052.5,1035.0,0.8556,2025],["o","110","diesel",1.3,5139,1094.0,1079.9,0.8834,2025],["o","110","diesel",2.69,22000,929.0,899.9,0.8215,2024],["o","90","v8",1.29,2843,1349.7,1329.7,0.8684,2024],["o","110","diesel",2.27,9000,950.2,929.9,0.8041,2024],["o","130","diesel",1.44,7000,1117.1,1099.0,0.8214,2025],["o","130","diesel",2.09,4000,1011.0,988.0,0.7493,2024],["o","110","diesel",3.45,13000,904.5,878.0,0.8509,2023],["o","110","diesel",2.96,30334,891.4,875.0,0.7437,2024],["o","110","diesel",1.35,9000,1054.9,1038.0,0.8305,2025],["o","90","diesel",1.43,10154,819.8,803.6,0.7394,2025],["o","110","diesel",1.01,5000,1051.0,1028.0,0.9581,2025],["o","110","diesel",3.09,32250,882.6,860.0,0.774,2024],["o","130","diesel",1.18,18500,1244.0,1228.0,0.8238,2025],["o","110","diesel",0.96,4520,809.4,793.3,0.8281,2025],["o","110","diesel",3.19,25000,904.1,889.0,0.8155,2023],["o","90","diesel",0.94,100,940.0,914.8,0.8429,2025],["o","110","petrol",2.69,30350,975.0,935.0,0.9415,2024],["o","90","diesel",1.02,5000,912.7,899.8,0.8574,2025],["o","90","diesel",1.43,7510,845.2,828.9,0.7627,2025],["o","110","diesel",2.69,13000,968.0,938.0,0.714,2024],["o","110","petrol",2.77,11000,799.4,778.0,0.9429,2023],["o","90","diesel",0.98,8000,818.0,788.0,0.7034,2025],["o","110","petrol",3.27,31000,668.0,638.0,0.9081,2023],["o","90","diesel",0.95,18,908.0,878.0,0.7913,2025],["o","90","diesel",0.94,10,858.0,828.0,0.8126,2025],["o","110","diesel",2.11,26000,705.9,688.0,0.7478,2024],["o","90","diesel",0.77,8000,1018.0,998.0,0.8462,2026],["o","110","diesel",3.1,34500,998.0,968.0,0.8039,2024],["o","110","octa",1.28,4000,2079.7,2059.7,0.9545,2025],["o","110","diesel",3.18,26474,734.6,710.0,0.791,2024],["o","110","diesel",3.61,17000,804.9,788.0,0.7656,2023],["o","110","diesel",1.62,12000,962.8,949.8,0.8729,2025],["o","110","diesel",0.95,400,1224.4,1198.0,0.8972,2026],["o","110","diesel",0.87,6000,1215.0,1198.0,0.8972,2026],["o","110","diesel",1.1,11000,924.0,905.0,0.9262,2025],["o","110","v8",3.1,23000,1132.2,1110.0,0.6671,2024],["o","110","diesel",1.11,4800,1037.0,1018.0,0.903,2025],["o","90","diesel",0.77,1400,1015.1,996.0,0.9088,2025],["o","110","petrol",3.35,12000,784.0,758.0,null,2023],["o","110","diesel",1.02,1000,1124.0,1100.0,0.8481,2026],["o","110","diesel",1.01,11000,998.1,980.0,0.913,2025],["o","90","diesel",0.85,4800,923.3,909.8,0.8698,2025],["o","90","diesel",1.02,3669,849.9,833.3,0.776,2025],["o","110","diesel",0.93,99,971.0,948.0,0.8957,2025],["o","110","diesel",1.01,5680,1038.1,1020.0,0.9193,2025],["o","90","diesel",0.85,1000,995.0,945.0,0.8013,2026],["o","110","petrol",1.29,1000,1028.3,998.0,null,2025],["o","110","diesel",3.53,30000,899.2,879.8,0.8482,2023],["o","110","v8",0.34,700,1615.0,1598.0,0.9266,2025],["o","110","diesel",1.84,13000,891.0,868.0,0.8338,2025],["o","110","diesel",0.99,1300,1289.0,1268.0,0.9496,2026],["o","110","diesel",4.02,29000,699.0,685.8,0.7864,2023],["o","130","diesel",1.69,3000,1260.0,1235.0,0.7766,2025],["o","90","diesel",2.21,28000,799.0,779.0,0.6826,2024],["o","110","diesel",4.27,33440,868.9,851.6,0.824,2023],["o","110","diesel",2.69,39000,874.0,858.0,0.7793,2024],["o","110","v8",2.52,26000,1244.0,1218.0,0.7024,2024],["o","110","diesel",2.62,17000,939.7,919.7,0.8254,2024],["o","110","diesel",3.19,15000,889.0,859.9,0.8141,2023],["o","90","diesel",2.02,14000,960.0,938.0,null,2024],["o","110","diesel",1.44,11000,922.2,898.0,0.8807,2025],["o","110","diesel",0.94,5000,853.3,838.0,0.8461,2025],["o","110","diesel",4.77,46000,735.0,710.0,0.7459,2022],["o","110","diesel",0.83,1500,1048.0,1027.0,0.9179,2026],["o","110","diesel",2.78,21000,917.7,888.0,0.7881,2024],["o","110","diesel",0.94,99,971.0,948.0,0.9256,2025],["o","110","diesel",0.94,99,951.0,928.0,0.9061,2025],["o","110","diesel",0.93,99,961.0,938.0,0.9043,2025],["o","110","diesel",0.94,99,971.0,948.0,0.9705,2025],["o","110","diesel",4.24,14566,1003.2,985.0,0.7753,2023],["o","110","diesel",3.24,34000,885.0,858.0,0.8827,2023],["o","110","diesel",1.23,7000,1104.0,1078.0,0.9541,2025],["o","110","octa",1.68,15000,2063.0,2038.0,0.9067,2025],["o","110","diesel",3.43,13000,738.5,709.9,0.5714,2023],["o","110","diesel",1.08,2000,1123.5,1099.9,0.848,2026],["o","110","v8",3.08,28000,1143.7,1109.9,0.6813,2024],["o","90","diesel",1.1,1190,826.4,809.9,0.7899,2025],["o","110","diesel",0.85,740,1099.3,1081.2,0.9353,2026],["o","110","diesel",4.96,36000,663.0,642.0,0.6953,2022],["o","90","diesel",1.06,4302,855.9,838.0,0.7105,2026],["o","110","diesel",2.69,27000,741.5,718.0,0.771,2024],["o","110","diesel",2.97,12000,863.2,838.0,0.7545,2024],["o","90","petrol",3.48,44000,592.0,552.0,0.7287,2023],["o","110","petrol",1.27,6000,914.3,899.8,0.9318,2025],["o","110","diesel",2.74,37000,914.4,888.0,0.7713,2024],["o","110","diesel",2.85,26000,874.9,849.9,0.7675,2024],["o","110","diesel",3.64,44000,831.5,798.0,0.7385,2023],["o","110","diesel",1.31,8000,1082.6,1058.0,0.8647,2025],["o","110","diesel",1.52,7000,849.9,825.1,0.8452,2025],["o","110","diesel",2.85,15000,1075.5,1048.0,0.7415,2024],["o","110","diesel",1.03,8000,819.7,799.7,0.8537,2025],["o","110","diesel",5.45,34000,863.0,838.0,0.6963,2021],["o","110","v8",1.89,1000,1524.0,1499.0,0.8999,2025],["o","110","diesel",1.29,12653,819.9,803.5,0.8191,2025],["o","110","petrol",1.18,1000,914.7,899.8,0.9331,2025],["o","90","petrol",5.46,37000,505.0,478.0,0.8998,2021],["o","110","petrol",2.63,8300,946.7,928.0,0.9639,2023],["o","110","petrol",2.94,13500,977.5,958.0,0.8961,2024],["o","110","diesel",0.94,8000,898.0,878.0,0.8617,2025],["o","110","diesel",2.96,22204,898.4,879.9,0.7761,2024],["o","90","diesel",1.18,6000,878.0,858.0,0.7932,2025],["o","110","diesel",3.44,21000,759.7,734.7,0.814,2023],["o","110","diesel",0.29,31460,769.9,745.3,0.7761,2021],["o","110","diesel",1.69,11800,794.0,778.0,0.8002,2025],["o","110","petrol",3.26,30000,664.0,638.0,0.842,2023],["o","110","diesel",0.94,10000,898.0,878.0,0.8788,2025],["o","110","diesel",1.48,5000,817.3,789.9,0.8079,2025],["o","110","diesel",1.68,12000,857.7,828.0,0.8368,2025],["o","130","diesel",1.77,2000,1571.2,1548.0,0.9572,2025],["o","110","diesel",1.27,1849,955.9,939.0,0.9505,2025],["o","110","diesel",3.69,32000,806.0,778.0,0.7436,2023],["o","110","diesel",3.7,33000,791.5,758.0,0.7712,2023],["o","110","diesel",1.21,2000,1281.2,1258.0,0.9969,2025],["o","110","diesel",1.43,99,821.0,798.0,0.7752,2025],["o","110","diesel",1.18,6000,815.2,798.0,0.8081,2025],["o","110","diesel",1.52,500,946.7,928.0,0.9453,2025],["o","110","petrol",1.27,3000,983.9,959.8,0.932,2025],["o","90","diesel",2.09,8000,1001.0,978.0,0.7707,2024],["o","130","diesel",1.95,12000,1096.7,1084.0,0.8056,2025],["o","130","diesel",1.77,2000,1274.0,1250.0,0.8179,2025],["o","90","diesel",1.36,4000,925.0,900.0,0.8297,2025],["o","110","diesel",3.68,31000,896.0,868.0,0.6559,2023],["o","110","diesel",3.85,19500,1234.0,1198.0,0.8518,2023],["o","110","diesel",2.6,7070,908.0,878.0,0.7767,2024],["o","130","diesel",3.19,34000,862.0,839.9,0.7857,2023],["o","110","diesel",1.43,129,811.0,788.0,0.7549,2025],["o","90","diesel",1.45,6000,975.8,949.8,0.8821,2025],["o","130","diesel",1.18,19,1125.0,1098.0,0.8459,2025],["o","90","diesel",3.1,23725,805.7,780.0,0.7303,2024],["o","110","petrol",2.26,13000,878.0,858.0,0.9452,2024],["o","90","diesel",1.77,3000,848.4,823.8,0.8825,2024],["o","90","petrol",5.61,25000,620.3,599.8,null,2021],["o","110","diesel",1.69,3800,984.7,958.0,null,2025],["o","110","diesel",3.85,28000,948.0,918.0,null,2023],["o","90","petrol",2.69,44000,594.7,574.7,null,2023],["o","110","diesel",3.68,32000,1180.4,1154.9,null,2023],["o","110","v8",2.85,29000,1271.0,1248.0,null,2024],["o","110","diesel",3.18,25000,898.0,868.0,null,2023],["o","110","diesel",3.54,25700,1006.0,975.0,null,2023],["o","110","diesel",3.44,32745,1049.9,1011.4,null,2023],["o","110","diesel",3.85,29376,882.9,856.5,null,2023],["o","130","diesel",3.52,28000,979.9,949.9,null,2023],["o","110","petrol",4.29,25000,743.9,719.9,null,2022],["o","90","diesel",2.26,10000,776.2,758.0,null,2024],["o","110","diesel",4.77,59000,874.9,839.9,null,2022]],"model":{"names":["const","age","age_k1","age_k2","age_k3","age_k4","km10k","body_90","body_130","eng_petrol","eng_v8","eng_octa","ch_cs_dealer","ch_cs_general"],"beta":[16.363119,-0.167118,0.107415,-0.004226,0.101087,-0.136144,-0.048344,-0.16189,0.132283,-0.055609,0.336994,0.64417,0.002865,0.009191],"se":[0.029596,0.035636,0.053329,0.043288,0.044737,0.037311,0.003518,0.010907,0.017733,0.012227,0.020323,0.038272,0.010746,0.009926],"rmse":0.1177,"r2":0.722,"n":899,"knots":[1,2,3,4],"km_per_year":5800.0},"resid":{"steps":[{"label":"1年未満","eff":0.0,"lo":0.0,"hi":0.0,"n":99},{"label":"1〜2年","eff":-0.0189,"lo":-0.0382,"hi":0.0009,"n":99},{"label":"2〜3年","eff":-0.0761,"lo":-0.0996,"hi":-0.052,"n":84},{"label":"3〜4年","eff":-0.0685,"lo":-0.0967,"hi":-0.0394,"n":62},{"label":"4年〜","eff":-0.0614,"lo":-0.0996,"hi":-0.0216,"n":24}],"km10k":-0.0325,"mix":[{"label":"1年未満","90":34,"110":53,"130":12},{"label":"1〜2年","90":23,"110":64,"130":12},{"label":"2〜3年","90":6,"110":75,"130":3},{"label":"3〜4年","90":4,"110":57,"130":1},{"label":"4年〜","90":2,"110":22,"130":0}],"newp":[{"label":"1年未満","man":1135},{"label":"1〜2年","man":1127},{"label":"2〜3年","man":1112},{"label":"3〜4年","man":1068},{"label":"4年〜","man":951}],"n":368},"meta":{"date":"2026-12-04","n":899,"n_raw_cs":711,"n_raw_lr":388,"dup_removed":121,"by_channel":{"official":388,"cs_general":311,"cs_dealer":200}}}</script>
 <script>
 (function () {
+  'use strict';
   const D = JSON.parse(document.getElementById('data').textContent);
   const NS = 'http://www.w3.org/2000/svg';
-  const css = n => getComputedStyle(document.querySelector('.viz-root')).getPropertyValue(n).trim();
-  const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
-  const pct = v => (v * 100).toFixed(1) + '%';
+  const root = document.querySelector('.viz-root');
+  const css = n => getComputedStyle(root).getPropertyValue(n).trim();
   const nf = new Intl.NumberFormat('ja-JP');
+  const pct = (v, d = 1) => (v * 100).toFixed(d) + '%';
+  const spct = (v, d = 1) => (v >= 0 ? '+' : '−') + Math.abs(v * 100).toFixed(d) + '%';
+  const man = v => nf.format(Math.round(v)) + '万円';
+  const median = a => { if (!a.length) return NaN; const s = a.slice().sort((x, y) => x - y), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+  const quant = (a, q) => { const s = a.slice().sort((x, y) => x - y); const i = (s.length - 1) * q, lo = Math.floor(i); return s[lo] + (s[Math.min(lo + 1, s.length - 1)] - s[lo]) * (i - lo); };
+  const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
+  const txt = (parent, x, y, s, attrs = {}) => { const t = el('text', Object.assign({ x, y }, attrs), parent); t.textContent = s; return t; };
+  const BODIES = ['90', '110', '130'], BCOL = { '90': '--s1', '110': '--s2', '130': '--s3' };
+  const CHN = { o: '公式の認定中古車', d: 'カーセンサー（正規ディーラー）', g: 'カーセンサー（一般店）' };
+  const ENG = { diesel: 'ディーゼル', petrol: 'ガソリン', v8: 'V8', octa: 'オクタ', unknown: '不明' };
+  const R = D.rows.map(r => ({ ch: r[0], body: r[1], eng: r[2], age: r[3], km: r[4], total: r[5], base: r[6], ratio: r[7], my: r[8] }));
 
-  function tipFor(host, below) {
+  function tipFor(host) {
     const t = document.createElement('div'); t.className = 'tip'; t.setAttribute('role', 'status'); host.appendChild(t);
     return {
       show(rows, x, y) {
@@ -120,134 +187,282 @@ a { color: var(--s1); }
           const a = document.createElement('span'); a.className = r.strong ? 'v' : 'k'; a.textContent = r.text; d.appendChild(a); t.appendChild(d);
         });
         t.classList.add('on');
-        const w = t.offsetWidth, hw = host.clientWidth;
-        t.style.left = Math.max(0, Math.min(hw - w, x + 12)) + 'px';
-        // 通常は点の上側。below=true は注釈と重ならないよう点の下側に出す
-        t.style.top = Math.max(0, below ? y + 16 : y - t.offsetHeight - 8) + 'px';
+        const w = t.offsetWidth, h = t.offsetHeight, hw = host.clientWidth;
+        let left = x + 14; if (left + w > hw) left = x - w - 14; left = Math.max(0, left);
+        t.style.left = left + 'px'; t.style.top = Math.max(0, y - h - 10) + 'px';
       },
       hide() { t.classList.remove('on'); }
     };
   }
-  function axes(svg, W, H, m, xs, ys, xticks, yticks, xfmt, yfmt, xtitle, ytitle) {
-    yticks.forEach(v => {
-      el('line', { x1: m.l, x2: W - m.r, y1: ys(v), y2: ys(v), stroke: css('--grid'), 'stroke-width': 1 }, svg);
-      const t = el('text', { x: m.l - 8, y: ys(v) + 4, 'text-anchor': 'end' }, svg); t.textContent = yfmt(v);
-    });
-    el('line', { x1: m.l, x2: W - m.r, y1: H - m.b, y2: H - m.b, stroke: css('--axis'), 'stroke-width': 1 }, svg);
-    xticks.forEach(v => { const t = el('text', { x: xs(v), y: H - m.b + 18, 'text-anchor': 'middle' }, svg); t.textContent = xfmt(v); });
-    if (xtitle) { const t = el('text', { x: (m.l + W - m.r) / 2, y: H - 4, 'text-anchor': 'middle' }, svg); t.textContent = xtitle; }
-    if (ytitle) { const t = el('text', { x: m.l, y: 10, 'text-anchor': 'start' }, svg); t.textContent = ytitle; }
+  function frame(host, H, m, label) {
+    host.replaceChildren();
+    const W = Math.max(300, host.clientWidth);
+    const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': label }, host);
+    return { svg, W, H, m, pw: W - m.l - m.r, ph: H - m.t - m.b };
   }
-  function barPath(x, y, w, h, r) { // 先端だけ角丸、基線側は直角
-    r = Math.min(r, w / 2, h);
-    return `M${x},${y + h}V${y + r}Q${x},${y} ${x + r},${y}H${x + w - r}Q${x + w},${y} ${x + w},${y + r}V${y + h}Z`;
+  function yAxis(f, ys, ticks, fmt, title) {
+    ticks.forEach(v => { el('line', { x1: f.m.l, x2: f.W - f.m.r, y1: ys(v), y2: ys(v), stroke: css('--grid'), 'stroke-width': 1 }, f.svg); txt(f.svg, f.m.l - 8, ys(v) + 4, fmt(v), { 'text-anchor': 'end' }); });
+    if (title) txt(f.svg, f.m.l, 12, title);
   }
-
-  // ---- 1. 残価率カーブ ----
-  function chart1() {
-    const host = document.getElementById('c1'); host.replaceChildren();
-    const W = Math.max(320, host.clientWidth), H = W < 520 ? 300 : 340, m = { l: 48, r: 16, t: 24, b: 44 };
-    const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': '登録からの経過年と残価率の関係' }, host);
-    const xs = v => m.l + (v / 6) * (W - m.l - m.r), ys = v => m.t + (1 - (v - 0.65) / 0.35) * (H - m.t - m.b);
-    axes(svg, W, H, m, xs, ys, [0, 1, 2, 3, 4, 5, 6], [0.7, 0.8, 0.9, 1.0], v => v + '年', v => Math.round(v * 100) + '%', '登録からの経過年', '残価率（新車価格比）');
-    const C = D.curve;
-    // 横ばいゾーン（2〜4年）: 背景に薄い帯、ラベルは下端（ツールチップは点の上に出るので重ならない）
-    el('rect', { x: xs(2), y: m.t, width: xs(4) - xs(2), height: H - m.t - m.b, fill: css('--grid'), opacity: 0.45 }, svg);
-    const zl = el('text', { x: (xs(2) + xs(4)) / 2, y: ys(0.675), 'text-anchor': 'middle', class: 'strong' }, svg);
-    zl.textContent = '2〜4年: ほぼ横ばい';
-    const area = C.map((p, i) => (i ? 'L' : 'M') + xs(p.age) + ',' + ys(p.p75)).join('') + C.slice().reverse().map(p => 'L' + xs(p.age) + ',' + ys(p.p25)).join('') + 'Z';
-    el('path', { d: area, fill: css('--band') }, svg);
-    el('path', { d: C.map((p, i) => (i ? 'L' : 'M') + xs(p.age) + ',' + ys(p.med)).join(''), fill: 'none', stroke: css('--s1'), 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }, svg);
-    const cross = el('line', { y1: m.t, y2: H - m.b, stroke: css('--axis'), 'stroke-width': 1, opacity: 0 }, svg);
-    const tip = tipFor(host);
-    const pts = C.map(p => {
-      const g = el('g', { class: 'mark', tabindex: 0, role: 'img', 'aria-label': `経過${p.age}年 残価率${pct(p.med)} 件数${p.n}` }, svg);
-      el('circle', { cx: xs(p.age), cy: ys(p.med), r: 14, fill: 'transparent' }, g);
-      el('circle', { cx: xs(p.age), cy: ys(p.med), r: 4, fill: css('--s1'), stroke: css('--surface'), 'stroke-width': 2 }, g);
-      const on = () => {
-        cross.setAttribute('x1', xs(p.age)); cross.setAttribute('x2', xs(p.age)); cross.setAttribute('opacity', 1);
-        tip.show([{ text: pct(p.med), strong: true, key: css('--s1') }, { text: `経過 ${(p.age - .25).toFixed(1)}〜${(p.age + .25).toFixed(1)}年（n=${p.n}）` },
-          { text: `25〜75%点 ${pct(p.p25)}〜${pct(p.p75)}` }, { text: `走行距離 中央値 ${nf.format(p.km)}km` }, { text: `本体価格 中央値 ${nf.format(p.price)}万円` }], xs(p.age), ys(p.med));
-      };
-      g.addEventListener('pointerenter', on); g.addEventListener('focus', on);
-      g.addEventListener('pointerleave', () => { tip.hide(); cross.setAttribute('opacity', 0); }); g.addEventListener('blur', () => { tip.hide(); cross.setAttribute('opacity', 0); });
-      return g;
-    });
-    const tb = document.getElementById('t1'); tb.replaceChildren(table(['経過年', '件数', '残価率 中央値', '25%点', '75%点', '走行距離 中央値', '本体価格 中央値'],
-      C.map(p => [`${(p.age - .25).toFixed(1)}〜${(p.age + .25).toFixed(1)}年`, p.n, pct(p.med), pct(p.p25), pct(p.p75), nf.format(p.km) + 'km', nf.format(p.price) + '万円'])));
+  function xAxis(f, xs, ticks, fmt, title) {
+    el('line', { x1: f.m.l, x2: f.W - f.m.r, y1: f.H - f.m.b, y2: f.H - f.m.b, stroke: css('--axis'), 'stroke-width': 1 }, f.svg);
+    ticks.forEach(v => txt(f.svg, xs(v), f.H - f.m.b + 18, fmt(v), { 'text-anchor': 'middle' }));
+    if (title) txt(f.svg, (f.m.l + f.W - f.m.r) / 2, f.H - 4, title, { 'text-anchor': 'middle' });
   }
-
-  // ---- 2. 購入後2年の値下がり ----
-  function chart2() {
-    const host = document.getElementById('c2'); host.replaceChildren();
-    const H2 = D.hold, W = Math.max(320, host.clientWidth), H = 280, m = { l: 48, r: 16, t: 28, b: 56 };
-    const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': '購入時の経過年別の、2年後までの値下がり幅' }, host);
-    const ymax = 14, ys = v => m.t + (1 - v / ymax) * (H - m.t - m.b), band = (W - m.l - m.r) / H2.length;
-    axes(svg, W, H, m, v => v, ys, [], [0, 5, 10], () => '', v => v + 'pt', '', '値下がり幅（残価率ポイント）');
-    const tip = tipFor(host);
-    H2.forEach((h, i) => {
-      const bw = 24, cx = m.l + band * (i + .5), x = cx - bw / 2, y = ys(h.drop_pt), bh = ys(0) - y;
-      const g = el('g', { class: 'mark', tabindex: 0, role: 'img', 'aria-label': `${h.label}で購入: 2年後までに${h.drop_pt}ポイント低下` }, svg);
-      el('rect', { x: cx - band / 2, y: m.t, width: band, height: H - m.t - m.b, fill: 'transparent' }, g);
-      const p = el('path', { d: barPath(x, y, bw, Math.max(bh, 0.5), 4), fill: css('--s1') }, g);
-      const t = el('text', { x: cx, y: y - 6, 'text-anchor': 'middle', class: 'strong' }, svg); t.textContent = h.drop_pt.toFixed(1) + 'pt';
-      const narrow = band < 150;
-      const l = el('text', { x: cx, y: H - m.b + 18, 'text-anchor': 'middle' }, svg); l.textContent = narrow ? h.label : h.label + 'で購入';
-      const l2 = el('text', { x: cx, y: H - m.b + 34, 'text-anchor': 'middle' }, svg);
-      l2.textContent = narrow ? `${Math.round(h.from * 100)}→${Math.round(h.to * 100)}%` : `${pct(h.from)} → ${pct(h.to)}`;
-      const on = () => { p.setAttribute('opacity', .8); tip.show([{ text: `約${h.drop_pt.toFixed(1)}pt（約${h.drop_man}万円）`, strong: true }, { text: `${h.label}で購入 → 2年後` }, { text: `残価率 ${pct(h.from)}（n=${h.n_from}）→ ${pct(h.to)}（n=${h.n_to}）` }], cx + 12, m.t + 70); };
-      const off = () => { p.setAttribute('opacity', 1); tip.hide(); };
-      g.addEventListener('pointerenter', on); g.addEventListener('focus', on); g.addEventListener('pointerleave', off); g.addEventListener('blur', off);
-    });
-    document.getElementById('t2').replaceChildren(table(['購入時の経過年', '2年後', '購入時の残価率', '2年後の残価率', '値下がり幅', '概算（万円）', '件数（購入時/2年後）'],
-      H2.map(h => [h.label, `+2年`, pct(h.from), pct(h.to), h.drop_pt.toFixed(1) + 'pt', nf.format(h.drop_man), `${h.n_from} / ${h.n_to}`])));
-  }
-
-  // ---- 3. 年式別の支払総額 ----
-  function chart3() {
-    const host = document.getElementById('c3'); host.replaceChildren();
-    const SRC = [['carsensor', 'カーセンサー', '--s1'], ['landrover_approved', '公式 認定中古車', '--s2']];
-    const years = [...new Set(D.byyear.map(r => r.year))].sort();
-    const W = Math.max(320, host.clientWidth), H = 320, m = { l: 52, r: 16, t: 24, b: 44 };
-    const lg = document.getElementById('lg3'); lg.replaceChildren();
-    SRC.forEach(s => { const sp = document.createElement('span'); const i = document.createElement('i'); i.style.background = css(s[2]); sp.appendChild(i); sp.appendChild(document.createTextNode(s[1])); lg.appendChild(sp); });
-    const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': '年式別の支払総額（中央値）' }, host);
-    const ymax = 1200, ys = v => m.t + (1 - v / ymax) * (H - m.t - m.b), band = (W - m.l - m.r) / years.length;
-    axes(svg, W, H, m, v => v, ys, [], [0, 300, 600, 900, 1200], () => '', v => nf.format(v), band < 64 ? '年式' : '', '支払総額 中央値（万円）');
-    const tip = tipFor(host), bw = Math.min(24, (band - 16) / 2 - 1), gap = 2;
-    years.forEach((yr, i) => {
-      const cx = m.l + band * (i + .5);
-      const l = el('text', { x: cx, y: H - m.b + 18, 'text-anchor': 'middle' }, svg); l.textContent = band < 64 ? String(yr) : yr + '年式';
-      const g = el('g', { class: 'mark', tabindex: 0, role: 'img', 'aria-label': yr + '年式' }, svg);
-      el('rect', { x: cx - band / 2, y: m.t, width: band, height: H - m.t - m.b, fill: 'transparent' }, g);
-      const rows = [], bars = [];
-      SRC.forEach((s, j) => {
-        const r = D.byyear.find(x => x.src === s[0] && x.year === yr); if (!r) return;
-        const x = cx + (j === 0 ? -bw - gap / 2 : gap / 2), y = ys(r.med);
-        bars.push(el('path', { d: barPath(x, y, bw, ys(0) - y, 4), fill: css(s[2]) }, g));
-        rows.push({ key: css(s[2]), text: `${s[1]}: ${nf.format(r.med)}万円（n=${r.n}、走行 中央値 ${r.km}万km）`, strong: false });
-      });
-      const on = () => { bars.forEach(b => b.setAttribute('opacity', .8)); tip.show([{ text: yr + '年式', strong: true }, ...rows], cx, m.t + 40); };
-      const off = () => { bars.forEach(b => b.setAttribute('opacity', 1)); tip.hide(); };
-      g.addEventListener('pointerenter', on); g.addEventListener('focus', on); g.addEventListener('pointerleave', off); g.addEventListener('blur', off);
-    });
-    const rows = years.map(yr => { const f = s => { const r = D.byyear.find(x => x.src === s && x.year === yr); return r ? `${nf.format(r.med)}万円（n=${r.n}）` : '—'; }; return [yr + '年式', f('carsensor'), f('landrover_approved')]; });
-    document.getElementById('t3').replaceChildren(table(['年式', 'カーセンサー', '公式 認定中古車'], rows));
-  }
-
   function table(head, rows) {
-    const t = document.createElement('table'); const th = document.createElement('thead'); const tr = document.createElement('tr');
+    const t = document.createElement('table'), th = document.createElement('thead'), tr = document.createElement('tr');
     head.forEach(h => { const c = document.createElement('th'); c.textContent = h; tr.appendChild(c); }); th.appendChild(tr); t.appendChild(th);
     const tb = document.createElement('tbody');
     rows.forEach(r => { const q = document.createElement('tr'); r.forEach(v => { const c = document.createElement('td'); c.textContent = v; q.appendChild(c); }); tb.appendChild(q); });
     t.appendChild(tb); return t;
   }
-  function chart4() {
-    document.getElementById('t4').replaceChildren(table(['走行距離', '件数', '残価率 中央値'], D.kmeff.map(k => [k.label, k.n, pct(k.med)])));
+  function legend(id, items) {
+    const lg = document.getElementById(id); lg.replaceChildren();
+    items.forEach(([label, color, isLine]) => { const s = document.createElement('span'), i = document.createElement('i'); if (isLine) i.className = 'line'; i.style.background = color; s.appendChild(i); s.appendChild(document.createTextNode(label)); lg.appendChild(s); });
   }
-  function draw() { chart1(); chart2(); chart3(); chart4(); }
+  function hoverable(g, on, off) { g.addEventListener('pointerenter', on); g.addEventListener('focus', on); g.addEventListener('pointerleave', off); g.addEventListener('blur', off); }
+
+  // ---- モデル（A2・A3） ----
+  const M = D.model, B = Object.fromEntries(M.names.map((n, i) => [n, M.beta[i]])), SE = Object.fromEntries(M.names.map((n, i) => [n, M.se[i]]));
+  function predict(age, km10k, body, eng, ch) {
+    let z = B.const + B.age * age; M.knots.forEach(k => { z += B['age_k' + k] * Math.max(age - k, 0); });
+    z += B.km10k * km10k;
+    if (body !== '110') z += B['body_' + body] || 0;
+    if (eng !== 'diesel' && eng !== 'unknown') z += B['eng_' + eng] || 0;
+    if (ch !== 'official') z += B['ch_' + ch] || 0;
+    return Math.exp(z) / 1e4;
+  }
+
+  // ---- 見出しの文言（数値はデータから） ----
+  function header() {
+    const md = D.meta;
+    document.getElementById('sub').textContent = `ランドローバー公式の認定中古車とカーセンサーの掲載 ${nf.format(md.n)}件（重複除去後・2020年以降の型）から集計。${md.date} 時点。個人用の調査メモ。`;
+    const st = D.resid.steps, s12 = st[1], s23 = st[2], s34 = st[3];
+    const mx = D.resid.mix, young = mx[0], mid = mx[2];
+    const share = r => (r['90'] + r['130']) / (r['90'] + r['110'] + r['130']);
+    const b = [
+      `車体・エンジン・走行距離をそろえても、公式の認定中古車の残価率は 1年未満を基準に「1〜2年 ${spct(s12.eff)}」から「2〜3年 ${spct(s23.eff)}」へ一段下がり、3〜4年は ${spct(s34.eff)} でほぼ横ばいです（A1）。`,
+      `ボディの偏りに注意が必要です。90・130 の比率は 1年未満 ${pct(share(young), 0)} → 2〜3年 ${pct(share(mid), 0)} と、若い個体ほど高くなっています。ボディを混ぜた中央値ではこの差が年数の効果に混ざるため、本ページの結論は車体をそろえた値で出しています（B3）。`,
+      `同じ条件なら、90 は 110 より ${pct(-(Math.exp(B.body_90) - 1), 0)} 安く、130 は ${pct(Math.exp(B.body_130) - 1, 0)} 高い水準です。走行距離は 1万kmあたり ${spct(Math.exp(B.km10k) - 1)} です（A2）。`,
+      `買う場所（公式・カーセンサーの正規ディーラー・一般店）による同条件の価格差は ±2% 程度で、統計的な差はありません。違うのは在庫の年数・走行の分布と保証です（A2・B1）。`,
+    ];
+    const ul = document.getElementById('bullets'); ul.replaceChildren(); b.forEach(s => { const li = document.createElement('li'); li.textContent = s; ul.appendChild(li); });
+    const meth = [
+      `取得元: ランドローバー公式の認定中古車（一覧 ${nf.format(md.n_raw_lr)}件＋詳細ページの新車価格・オプション定価・初度登録日）、カーセンサー（一覧 ${nf.format(md.n_raw_cs)}件）。${md.date} 取得。`,
+      `重複除去: 公式と年式・走行・支払総額が一致するカーセンサー掲載 ${nf.format(md.dup_removed)}件を除外。データ元の内訳: 公式 ${md.by_channel.official || 0}件、カーセンサー正規ディーラー ${md.by_channel.cs_dealer || 0}件、一般店 ${md.by_channel.cs_general || 0}件。`,
+      `A2・A3のモデル: ln(支払総額) = 経過年（1・2・3・4年に節点をもつ区分線形）＋走行距離＋ボディ＋パワートレイン＋データ元。n=${M.n}、R²=${M.r2}、誤差の標準偏差 約${pct(M.rmse, 0)}。`,
+      `A1のモデル: 公式のみ。ln(残価率) = 経過年帯（1年刻み）＋走行距離＋ボディ＋パワートレイン。n=${D.resid.n}。`,
+    ];
+    const mu = document.getElementById('method'); mu.replaceChildren(); meth.forEach(s => { const li = document.createElement('li'); li.textContent = s; mu.appendChild(li); });
+  }
+
+  // ---- A1: 経過年帯の残価率差（制御後） ----
+  function chartA1() {
+    const host = document.getElementById('cA1'), st = D.resid.steps;
+    const narrowA1 = host.clientWidth < 560;
+    const f = frame(host, narrowA1 ? 276 : 260, { l: 52, r: 16, t: 24, b: narrowA1 ? 56 : 40 }, '経過年帯ごとの残価率の差（条件をそろえた推定）');
+    const lo = -0.12, hi = 0.02, ys = v => f.m.t + (1 - (v - lo) / (hi - lo)) * f.ph, band = f.pw / st.length, xs = i => f.m.l + band * (i + .5);
+    yAxis(f, ys, [-0.1, -0.05, 0], v => (v === 0 ? '0' : spct(v, 0)), '残価率の差（1年未満比）');
+    el('line', { x1: f.m.l, x2: f.W - f.m.r, y1: ys(0), y2: ys(0), stroke: css('--axis'), 'stroke-width': 1 }, f.svg);
+    xAxis(f, xs, st.map((_, i) => i), i => st[i].label, '');
+    const tip = tipFor(host);
+    st.forEach((s, i) => {
+      const g = el('g', { class: 'mark', tabindex: 0, role: 'img', 'aria-label': `${s.label}: ${i ? spct(s.eff) : '基準'}` }, f.svg);
+      el('rect', { x: xs(i) - band / 2, y: f.m.t, width: band, height: f.ph, fill: 'transparent' }, g);
+      if (i) el('line', { x1: xs(i), x2: xs(i), y1: ys(s.lo), y2: ys(s.hi), stroke: css('--s1'), 'stroke-width': 2, 'stroke-linecap': 'round', opacity: .55 }, g);
+      el('circle', { class: 'dot', cx: xs(i), cy: ys(s.eff), r: 5, fill: css('--s1'), stroke: css('--surface'), 'stroke-width': 2 }, g);
+      const lbl = i ? spct(s.eff) : '基準';
+      if (narrowA1) txt(f.svg, xs(i), f.H - f.m.b + 36, lbl, { class: 'strong', 'text-anchor': 'middle' }); // 狭い幅は軸ラベルの下に
+      else txt(f.svg, xs(i) + 10, ys(s.eff) + 4, lbl, { class: 'strong' });
+      hoverable(g, () => tip.show(i ? [{ text: spct(s.eff), strong: true }, { text: `${s.label}（1年未満比）` }, { text: `95%区間 ${spct(s.lo)} 〜 ${spct(s.hi)}` }, { text: `件数 ${s.n}` }]
+        : [{ text: '基準', strong: true }, { text: `${s.label}（件数 ${s.n}）` }], xs(i), ys(s.eff)), () => tip.hide());
+    });
+    document.getElementById('tA1').replaceChildren(table(['経過年帯', '残価率の差（1年未満比）', '95%区間', '件数'], st.map((s, i) => [s.label, i ? spct(s.eff) : '基準', i ? `${spct(s.lo)} 〜 ${spct(s.hi)}` : '—', s.n])));
+  }
+
+  // ---- A2: 条件ごとの価格差（フォレストプロット） ----
+  function chartA2() {
+    const host = document.getElementById('cA2');
+    const rows = [
+      ['ボディ（110比）', null], ['90', 'body_90'], ['130', 'body_130'],
+      ['パワートレイン（ディーゼル比）', null], ['ガソリン', 'eng_petrol'], ['V8', 'eng_v8'], ['オクタ', 'eng_octa'],
+      ['走行距離', null], ['＋1万km', 'km10k'],
+      ['買う場所（公式比）', null], ['カーセンサー 正規ディーラー', 'ch_cs_dealer'], ['カーセンサー 一般店', 'ch_cs_general'],
+    ];
+    const narrow = host.clientWidth < 560, lw = narrow ? 8 : 200, rh = narrow ? 40 : 26;
+    const hh = r => (r[1] ? rh : 26); // 見出し行は低く
+    const total = rows.reduce((a, r) => a + hh(r), 0);
+    const f = frame(host, total + 40, { l: lw, r: 64, t: 8, b: 32 }, '条件ごとの支払総額の差');
+    const lo = -0.25, hi = 1.1, xs = v => f.m.l + (v - lo) / (hi - lo) * f.pw;
+    const labeled = narrow ? [0, 0.4, 0.8] : [-0.2, 0, 0.2, 0.4, 0.6, 0.8, 1.0];
+    [-0.2, 0, 0.2, 0.4, 0.6, 0.8, 1.0].forEach(v => { el('line', { x1: xs(v), x2: xs(v), y1: f.m.t, y2: f.H - f.m.b, stroke: v === 0 ? css('--axis') : css('--grid'), 'stroke-width': 1 }, f.svg); if (labeled.some(u => Math.abs(u - v) < 1e-9)) txt(f.svg, xs(v), f.H - f.m.b + 16, v === 0 ? '0' : spct(v, 0), { 'text-anchor': 'middle' }); });
+    const tip = tipFor(host), tab = [];
+    let yc = f.m.t;
+    rows.forEach(([label, key]) => {
+      const h0 = hh([label, key]), y0 = yc; yc += h0;
+      if (!key) { txt(f.svg, 4, y0 + 17, label, { class: 'strong' }); return; }
+      const y = narrow ? y0 + 28 : y0 + rh / 2, ly = narrow ? y0 + 13 : y + 4;
+      const b = B[key], s = SE[key], e = Math.exp(b) - 1, l = Math.exp(b - 1.96 * s) - 1, h = Math.exp(b + 1.96 * s) - 1;
+      const g = el('g', { class: 'mark', tabindex: 0, role: 'img', 'aria-label': `${label}: ${spct(e)}` }, f.svg);
+      el('rect', { x: 0, y: y0, width: f.W, height: h0, fill: 'transparent' }, g);
+      txt(g, 16, ly, label);
+      el('line', { x1: xs(l), x2: xs(h), y1: y, y2: y, stroke: css('--s1'), 'stroke-width': 2, 'stroke-linecap': 'round', opacity: .55 }, g);
+      el('circle', { class: 'dot', cx: xs(e), cy: y, r: 5, fill: css('--s1'), stroke: css('--surface'), 'stroke-width': 2 }, g);
+      txt(g, f.W - 4, y + 4, spct(e), { 'text-anchor': 'end', class: 'strong' });
+      const sig = l > 0 || h < 0;
+      hoverable(g, () => tip.show([{ text: spct(e), strong: true }, { text: label }, { text: `95%区間 ${spct(l)} 〜 ${spct(h)}` }, { text: sig ? '統計的に差あり' : '統計的な差なし（区間が0をまたぐ）' }], xs(e), y), () => tip.hide());
+      tab.push([label, spct(e), `${spct(l)} 〜 ${spct(h)}`, sig ? 'あり' : 'なし']);
+    });
+    document.getElementById('tA2').replaceChildren(table(['条件', '支払総額の差', '95%区間', '統計的な差'], tab));
+  }
+
+  // ---- A3: 価格の目安 ----
+  const K = { body: document.getElementById('kBody'), eng: document.getElementById('kEng'), ch: document.getElementById('kCh'), age: document.getElementById('kAge'), km: document.getElementById('kKm') };
+  function chartA3() {
+    const body = K.body.value, eng = K.eng.value, ch = K.ch.value, age = +K.age.value, km = +K.km.value;
+    document.getElementById('kAgeV').textContent = `${age}年`;
+    document.getElementById('kKmV').textContent = `${km}万km`;
+    const p = predict(age, km, body, eng, ch), spread = M.rmse;
+    const near = R.filter(r => r.body === body && (r.eng === eng || (eng === 'diesel' && r.eng === 'unknown')) && Math.abs(r.age - age) <= 0.5 && Math.abs(r.km / 1e4 - km) <= 1);
+    const tiles = [
+      ['支払総額の目安', man(p), `${body}・${ENG[eng]}・${age}年・${km}万km`],
+      ['目安の幅（約68%の掲載が入る範囲）', `${man(p * Math.exp(-spread))}〜${man(p * Math.exp(spread))}`, `モデル誤差 ±${pct(spread, 0)}`],
+      ['近い条件の実際の掲載', near.length ? `${near.length}件・中央値 ${man(median(near.map(r => r.total)))}` : '該当なし', '経過年±0.5年・走行±1万km、データ元は問わず'],
+    ];
+    const T = document.getElementById('kTiles'); T.replaceChildren();
+    tiles.forEach(([l, v, s]) => { const d = document.createElement('div'); d.className = 'tile'; [['l', l], ['val', v], ['s', s]].forEach(([c, t]) => { const e = document.createElement('div'); e.className = c; e.textContent = t; d.appendChild(e); }); T.appendChild(d); });
+    // 曲線: 走行距離は「年数相応」（中央値 約 km_per_year/年）で伸ばす。選択点は指定の走行距離
+    const host = document.getElementById('cA3');
+    const f = frame(host, 300, { l: 56, r: 16, t: 24, b: 44 }, '経過年ごとの支払総額の目安');
+    const pts = []; for (let a = 0.5; a <= 5.51; a += 0.25) pts.push({ a, v: predict(a, a * M.km_per_year / 1e4, body, eng, ch) });
+    const ctx = R.filter(r => r.body === body && (r.eng === eng || (eng === 'diesel' && r.eng === 'unknown')));
+    const vmax = Math.max(p * Math.exp(spread), ...pts.map(q => q.v * Math.exp(spread)), ...ctx.map(r => r.total));
+    const top = Math.ceil(vmax / 250) * 250, bottom = 0;
+    const xs = v => f.m.l + v / 6 * f.pw, ys = v => f.m.t + (1 - (v - bottom) / (top - bottom)) * f.ph;
+    const step = top > 1500 ? 500 : 250; const ticks = []; for (let v = 0; v <= top + 1; v += step) ticks.push(v);
+    yAxis(f, ys, ticks, v => nf.format(v), '支払総額（万円）');
+    xAxis(f, xs, [0, 1, 2, 3, 4, 5, 6], v => v + '年', '登録からの経過年');
+    ctx.forEach(r => el('circle', { cx: xs(Math.min(r.age, 6)), cy: ys(r.total), r: 3, fill: css('--ctx'), opacity: .7 }, f.svg));
+    const area = pts.map((q, i) => (i ? 'L' : 'M') + xs(q.a) + ',' + ys(q.v * Math.exp(spread))).join('') + pts.slice().reverse().map(q => 'L' + xs(q.a) + ',' + ys(q.v * Math.exp(-spread))).join('') + 'Z';
+    el('path', { d: area, fill: css('--band1') }, f.svg);
+    el('path', { d: pts.map((q, i) => (i ? 'L' : 'M') + xs(q.a) + ',' + ys(q.v)).join(''), fill: 'none', stroke: css('--s1'), 'stroke-width': 2, 'stroke-linejoin': 'round' }, f.svg);
+    el('circle', { cx: xs(age), cy: ys(p), r: 6, fill: css('--s1'), stroke: css('--surface'), 'stroke-width': 2 }, f.svg);
+    txt(f.svg, xs(age) + 10, ys(p) - 8, man(p), { class: 'strong' });
+    // クロスヘア
+    const cross = el('line', { y1: f.m.t, y2: f.H - f.m.b, stroke: css('--axis'), 'stroke-width': 1, opacity: 0 }, f.svg);
+    const hit = el('rect', { x: f.m.l, y: f.m.t, width: f.pw, height: f.ph, fill: 'transparent' }, f.svg);
+    const tip = tipFor(host);
+    hit.addEventListener('pointermove', ev => {
+      const bb = f.svg.getBoundingClientRect(), sx = (ev.clientX - bb.left) * f.W / bb.width;
+      const a = Math.min(5.5, Math.max(0.5, Math.round(((sx - f.m.l) / f.pw * 6) * 4) / 4)), q = pts.find(z => Math.abs(z.a - a) < 1e-6) || pts[0];
+      cross.setAttribute('x1', xs(q.a)); cross.setAttribute('x2', xs(q.a)); cross.setAttribute('opacity', 1);
+      const k = q.a * M.km_per_year / 1e4;
+      tip.show([{ text: man(q.v), strong: true, key: css('--s1') }, { text: `経過${q.a}年・走行 約${k.toFixed(1)}万km（年数相応）` }, { text: `幅 ${man(q.v * Math.exp(-spread))}〜${man(q.v * Math.exp(spread))}` }], xs(q.a) * bb.width / f.W, ys(q.v) * bb.height / f.H);
+    });
+    hit.addEventListener('pointerleave', () => { cross.setAttribute('opacity', 0); tip.hide(); });
+  }
+  Object.values(K).forEach(e => e.addEventListener('input', chartA3));
+
+  // ---- B: 絞り込み ----
+  const F = { ch: document.getElementById('fCh'), body: document.getElementById('fBody'), eng: document.getElementById('fEng'), km: document.getElementById('fKm') };
+  function filtered() {
+    return R.filter(r => (F.ch.value === 'all' || r.ch === F.ch.value) && (F.body.value === 'all' || r.body === F.body.value)
+      && (F.eng.value === 'all' || (F.eng.value === 'v8o' ? (r.eng === 'v8' || r.eng === 'octa') : F.eng.value === 'diesel' ? (r.eng === 'diesel' || r.eng === 'unknown') : r.eng === F.eng.value))
+      && (F.km.value === 'all' || r.km <= +F.km.value * 1e4));
+  }
+  function chartB1(rows) {
+    const host = document.getElementById('cB1');
+    const bodies = BODIES.filter(b => rows.some(r => r.body === b));
+    legend('lgB1', bodies.map(b => [`${b}（${rows.filter(r => r.body === b).length}件）`, css(BCOL[b])]));
+    const f = frame(host, 360, { l: 56, r: 16, t: 24, b: 44 }, '経過年と支払総額の散布図');
+    if (!rows.length) { host.replaceChildren(); const m = document.createElement('div'); m.className = 'msg'; m.textContent = '該当する掲載がありません'; host.appendChild(m); return; }
+    const vmax = Math.max(...rows.map(r => r.total)), top = Math.ceil(vmax * 1.03 / 500) * 500;
+    const xs = v => f.m.l + Math.min(v, 6) / 6 * f.pw, ys = v => f.m.t + (1 - v / top) * f.ph;
+    const ticks = []; for (let v = 0; v <= top; v += top > 2000 ? 500 : 250) ticks.push(v);
+    yAxis(f, ys, ticks, v => nf.format(v), '支払総額（万円）');
+    xAxis(f, xs, [0, 1, 2, 3, 4, 5, 6], v => v + '年', '登録からの経過年');
+    const pts = rows.map(r => ({ r, x: xs(r.age), y: ys(r.total) }));
+    pts.forEach(p => el('circle', { cx: p.x, cy: p.y, r: 4, fill: css(BCOL[p.r.body]), stroke: css('--surface'), 'stroke-width': 1, opacity: .85 }, f.svg));
+    const ring = el('circle', { r: 7, fill: 'none', stroke: css('--ink'), 'stroke-width': 2, opacity: 0 }, f.svg);
+    const hit = el('rect', { x: 0, y: 0, width: f.W, height: f.H, fill: 'transparent' }, f.svg), tip = tipFor(host);
+    hit.addEventListener('pointermove', ev => {
+      const bb = f.svg.getBoundingClientRect(), sx = (ev.clientX - bb.left) * f.W / bb.width, sy = (ev.clientY - bb.top) * f.H / bb.height;
+      let best = null, bd = 24 * 24;
+      pts.forEach(p => { const d = (p.x - sx) ** 2 + (p.y - sy) ** 2; if (d < bd) { bd = d; best = p; } });
+      if (!best) { tip.hide(); ring.setAttribute('opacity', 0); return; }
+      const r = best.r; ring.setAttribute('cx', best.x); ring.setAttribute('cy', best.y); ring.setAttribute('opacity', 1);
+      tip.show([{ text: man(r.total), strong: true, key: css(BCOL[r.body]) }, { text: `${r.body}・${ENG[r.eng]}・${r.my}年式` }, { text: `経過 ${r.age.toFixed(1)}年・走行 ${nf.format(r.km)}km` }, { text: CHN[r.ch] }], best.x * bb.width / f.W, best.y * bb.height / f.H);
+    });
+    hit.addEventListener('pointerleave', () => { tip.hide(); ring.setAttribute('opacity', 0); });
+    document.getElementById('tB1').replaceChildren(table(['ボディ', '件数', '支払総額 中央値', '経過年 中央値', '走行 中央値'],
+      bodies.map(b => { const s = rows.filter(r => r.body === b); return [b, s.length, man(median(s.map(r => r.total))), median(s.map(r => r.age)).toFixed(1) + '年', nf.format(Math.round(median(s.map(r => r.km)) / 100) * 100) + 'km']; })));
+  }
+  function chartB2(rows) {
+    const host = document.getElementById('cB2');
+    const off = rows.filter(r => r.ch === 'o' && r.ratio != null);
+    if (!off.length) {
+      host.replaceChildren(); document.getElementById('lgB2').replaceChildren(); document.getElementById('tB2').replaceChildren();
+      const m = document.createElement('div'); m.className = 'msg'; m.textContent = F.ch.value === 'o' || F.ch.value === 'all' ? '該当する掲載がありません' : '残価率は公式の認定中古車のみで計算しています（新車価格が公式の詳細ページにしかないため）。データ元を「すべて」か「公式」にしてください。'; host.appendChild(m); return;
+    }
+    const bodies = BODIES.filter(b => off.some(r => r.body === b));
+    const series = bodies.map(b => {
+      const s = off.filter(r => r.body === b), bins = [];
+      for (let lo = 0; lo < 6; lo += 0.5) { const g = s.filter(r => r.age >= lo && r.age < lo + 0.5); if (g.length >= 5) { const v = g.map(r => r.ratio); bins.push({ a: lo + 0.25, n: g.length, med: median(v), p25: quant(v, .25), p75: quant(v, .75) }); } }
+      return { b, bins };
+    }).filter(s => s.bins.length);
+    legend('lgB2', series.map(s => [s.b, css(BCOL[s.b]), true]));
+    const f = frame(host, 320, { l: 48, r: 36, t: 24, b: 44 }, 'ボディ別の残価率の推移');
+    const lo = 0.6, hi = 1.0, xs = v => f.m.l + v / 6 * f.pw, ys = v => f.m.t + (1 - (Math.max(lo, Math.min(hi, v)) - lo) / (hi - lo)) * f.ph;
+    yAxis(f, ys, [0.6, 0.7, 0.8, 0.9, 1.0], v => Math.round(v * 100) + '%', '残価率（新車価格比）');
+    xAxis(f, xs, [0, 1, 2, 3, 4, 5, 6], v => v + '年', '登録からの経過年');
+    if (series.length === 1) {
+      const c = series[0].bins;
+      el('path', { d: c.map((p, i) => (i ? 'L' : 'M') + xs(p.a) + ',' + ys(p.p75)).join('') + c.slice().reverse().map(p => 'L' + xs(p.a) + ',' + ys(p.p25)).join('') + 'Z', fill: css(BCOL[series[0].b]), opacity: .12 }, f.svg);
+    }
+    const ends = [];
+    series.forEach(s => {
+      const col = css(BCOL[s.b]);
+      el('path', { d: s.bins.map((p, i) => (i ? 'L' : 'M') + xs(p.a) + ',' + ys(p.med)).join(''), fill: 'none', stroke: col, 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }, f.svg);
+      s.bins.forEach(p => el('circle', { cx: xs(p.a), cy: ys(p.med), r: 4, fill: col, stroke: css('--surface'), 'stroke-width': 2 }, f.svg));
+      const last = s.bins[s.bins.length - 1]; ends.push({ b: s.b, x: xs(last.a) + 8, y: ys(last.med) + 4 });
+    });
+    ends.sort((a, b) => a.y - b.y).forEach((e, i, arr) => { if (i && Math.abs(e.y - arr[i - 1].y) < 13 && Math.abs(e.x - arr[i - 1].x) < 30) return; txt(f.svg, e.x, e.y, e.b, { class: 'strong' }); });
+    const cross = el('line', { y1: f.m.t, y2: f.H - f.m.b, stroke: css('--axis'), 'stroke-width': 1, opacity: 0 }, f.svg);
+    const hit = el('rect', { x: f.m.l, y: f.m.t, width: f.pw, height: f.ph, fill: 'transparent' }, f.svg), tip = tipFor(host);
+    hit.addEventListener('pointermove', ev => {
+      const bb = f.svg.getBoundingClientRect(), sx = (ev.clientX - bb.left) * f.W / bb.width;
+      const a = Math.min(5.75, Math.max(0.25, Math.floor((sx - f.m.l) / f.pw * 12) / 2 + 0.25));
+      const rowsT = [{ text: `経過 ${(a - .25).toFixed(1)}〜${(a + .25).toFixed(1)}年`, strong: true }];
+      series.forEach(s => { const p = s.bins.find(q => Math.abs(q.a - a) < 1e-6); rowsT.push({ key: css(BCOL[s.b]), text: p ? `${s.b}: ${pct(p.med)}（n=${p.n}）` : `${s.b}: 5件未満` }); });
+      cross.setAttribute('x1', xs(a)); cross.setAttribute('x2', xs(a)); cross.setAttribute('opacity', 1);
+      tip.show(rowsT, xs(a) * bb.width / f.W, (f.m.t + 40) * bb.height / f.H);
+    });
+    hit.addEventListener('pointerleave', () => { cross.setAttribute('opacity', 0); tip.hide(); });
+    const tr = []; series.forEach(s => s.bins.forEach(p => tr.push([s.b, `${(p.a - .25).toFixed(1)}〜${(p.a + .25).toFixed(1)}年`, p.n, pct(p.med), `${pct(p.p25)}〜${pct(p.p75)}`])));
+    document.getElementById('tB2').replaceChildren(table(['ボディ', '経過年', '件数', '残価率 中央値', '25〜75%点'], tr));
+  }
+  function tableB3(rows) {
+    const bands = [[0, 1, '1年未満'], [1, 2, '1〜2年'], [2, 3, '2〜3年'], [3, 4, '3〜4年'], [4, 99, '4年〜']];
+    const out = bands.map(([lo, hi, lab]) => {
+      const g = rows.filter(r => r.age >= lo && r.age < hi), cells = [lab, g.length];
+      BODIES.forEach(b => { const s = g.filter(r => r.body === b); cells.push(s.length ? `${s.length} / ${nf.format(Math.round(median(s.map(r => r.total))))}` : '—'); });
+      const o = g.filter(r => r.ratio != null); cells.push(o.length ? pct(median(o.map(r => r.ratio))) : '—');
+      cells.push(g.length ? pct(g.filter(r => r.body !== '110').length / g.length, 0) : '—');
+      return cells;
+    });
+    document.getElementById('tB3').replaceChildren(table(['経過年帯', '件数', '90', '110', '130', '残価率（公式）', '90・130比率'], out));
+  }
+  function drawB() {
+    const rows = filtered();
+    document.getElementById('fCount').textContent = `表示中 ${nf.format(rows.length)}件 / ${nf.format(R.length)}件`;
+    chartB1(rows); chartB2(rows); tableB3(rows);
+  }
+  Object.values(F).forEach(e => e.addEventListener('change', drawB));
+
+  function draw() { header(); chartA1(); chartA2(); chartA3(); drawB(); }
   draw();
-  let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(draw, 120); });
+  let rt, lastW = window.innerWidth; window.addEventListener('resize', () => { if (window.innerWidth === lastW) return; lastW = window.innerWidth; clearTimeout(rt); rt = setTimeout(draw, 150); });
+  if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
 })();
 </script>
 </body>
