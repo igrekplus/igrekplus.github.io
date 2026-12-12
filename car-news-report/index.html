@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>車の最新情報レポート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@700;900&family=Noto+Sans+JP:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f2e8,#151a14);--card:light-dark(#fffdf7,#1e251c);--ink:light-dark(#1d2219,#ece7d9);--mute:light-dark(#5f6656,#a9ad9c);--olive:light-dark(#33402c,#2a3524);--acc:light-dark(#d4561c,#f07a3e);--line:light-dark(#ddd3bd,#333d2f)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans JP",system-ui,sans-serif}
+header{background:var(--olive);color:#f3eedf;padding:40px 0}
+h1{font-family:"Zen Kaku Gothic New",sans-serif;font-size:clamp(30px,5vw,46px);margin:0 0 8px;line-height:1.15}
+header p{margin:0;color:#cfc6a8}
+.wrap{max-width:880px;margin:0 auto;padding:0 18px}
+ul{list-style:none;margin:28px 0 60px;padding:0;display:grid;gap:12px}
+li a{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:center;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--acc);border-radius:14px;padding:16px 18px;color:var(--ink);text-decoration:none}
+li a:hover,li a:focus-visible{border-color:var(--acc)}
+time{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:20px}
+li span{color:var(--mute);font-size:15px}
+</style>
+</head>
+<body>
+<header><div class="wrap"><h1>🚙 車の最新情報レポート</h1><p>ディフェンダー110・ラングラー・ランクル70／250／300の、2週間ごとの新車・中古の動き</p></div></header>
+<main class="wrap">
+<ul id="list">
+<!-- REPORTS: 新しい回をこの行の直下に追加する -->
+<li><a href="2026-12-12.html"><time datetime="2026-12-12">2026/12/12</time><span>新車は値上げ方向、中古のランクルはじわじわ値下がり（試作版）</span></a></li>
+</ul>
+</main>
+</body>
+</html>
