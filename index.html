@@ -522,6 +522,77 @@
         max-width: 1360px;
       }
     }
+
+    /* サイト内のページ（iframe 表示）とメニューの区分 */
+    .drawerSection {
+      margin: 6px 4px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--drawer-muted);
+    }
+
+    .drawerSection:not(:first-child) {
+      margin-top: 22px;
+    }
+
+    body.framed {
+      overflow: hidden;
+    }
+
+    body.framed .container {
+      max-width: none;
+      margin: 0;
+      padding: 0;
+      height: 100dvh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    body.framed header {
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 12px;
+      border-bottom: 1px solid var(--table-border);
+      background: var(--bg);
+    }
+
+    .pageTitle {
+      display: none;
+      font-weight: 700;
+      font-size: 15px;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .pageTitle a {
+      color: var(--muted);
+      font-weight: 400;
+      font-size: 13px;
+      margin-left: 10px;
+    }
+
+    body.framed .pageTitle {
+      display: block;
+    }
+
+    body.framed article {
+      flex: 1;
+      margin: 0;
+      padding: 0;
+      border: 0;
+      border-radius: 0;
+      min-height: 0;
+    }
+
+    .pageFrame {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
   </style>
 </head>
 <body>
@@ -529,19 +600,23 @@
   <aside id="drawer" class="drawer" aria-hidden="true" hidden tabindex="-1">
     <div class="drawerHeader">
       <div>
-        <h2>レポート一覧</h2>
-        <p>最新 → 過去</p>
+        <h2>メニュー</h2>
+        <p>サイト内のページと旅行レポート</p>
       </div>
     </div>
     <div class="drawerBody">
+      <h3 class="drawerSection">ページ</h3>
+      <ul id="pageList" class="reportList"></ul>
+      <h3 class="drawerSection">旅行レポート（最新 → 過去）</h3>
       <ul id="reportList" class="reportList"></ul>
     </div>
   </aside>
 
   <main class="container">
     <header>
+      <div id="pageTitle" class="pageTitle"></div>
       <div class="topRow">
-        <button id="menuButton" class="menuButton" type="button" aria-label="レポート一覧を開く" aria-expanded="false" aria-controls="drawer">
+        <button id="menuButton" class="menuButton" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="drawer">
           <span class="menuIcon" aria-hidden="true"><span></span><span></span><span></span></span>
           <span>メニュー</span>
         </button>
@@ -561,6 +636,22 @@
     const drawer = document.getElementById("drawer");
     const drawerOverlay = document.getElementById("drawerOverlay");
     const reportList = document.getElementById("reportList");
+    const pageList = document.getElementById("pageList");
+    const pageTitle = document.getElementById("pageTitle");
+
+    // サイト内のページ。先頭がトップ（?r= なしで開いたとき）に表示される。
+    // ページを増やしたら、ここに1行足す。
+    const PAGES = [
+      { id: "yearend-trip", title: "年末年始の旅のしおり", meta: "2026/12/26–2027/1/1 広島・博多・天草・熊本", url: "yearend-trip/" },
+      { id: "yearend-weekend", title: "広島・博多の週末", meta: "年末年始の旅のしおり（週末編）", url: "yearend-trip/weekend/" },
+      { id: "yearend-planning", title: "予約・出発準備", meta: "年末年始の旅のしおり", url: "yearend-trip/planning/" },
+      { id: "car-news-report", title: "車の最新情報レポート", meta: "2週間ごとの新車・中古の動き", url: "car-news-report/" },
+      { id: "car-journal", title: "車選びジャーナル", meta: "DRIVE THE POSSIBILITY", url: "car-journal/" },
+      { id: "used-car-price", title: "ディフェンダー中古車の値落ちと相場", meta: "中古車価格の毎日取得", url: "used-car-price/" },
+      { id: "worldcup-betting", title: "W杯2026", meta: "", url: "worldcup_betting/" },
+      { id: "liverpool-mancity-20261011", title: "Liverpool 0-3 Manchester City", meta: "2026/10/11", url: "liverpool-mancity-20261011/" },
+      { id: "vivant-relationship-map", title: "VIVANT 人物相関図", meta: "", url: "vivant-relationship-map/" },
+    ];
     let openRaf = 0;
     let closeTimer = 0;
     let drawerState = "closed";
@@ -583,7 +674,7 @@
 
     function setMenuButtonState(open) {
       menuButton.setAttribute("aria-expanded", open ? "true" : "false");
-      menuButton.setAttribute("aria-label", open ? "レポート一覧を閉じる" : "レポート一覧を開く");
+      menuButton.setAttribute("aria-label", open ? "メニューを閉じる" : "メニューを開く");
     }
 
     function openDrawer() {
@@ -600,8 +691,8 @@
         drawer.classList.add("open");
         drawerOverlay.classList.add("open");
         drawer.setAttribute("aria-hidden", "false");
-        const firstItem = reportList.querySelector("button");
-        if (firstItem) firstItem.focus();
+        const firstItem = drawer.querySelector('button[aria-current="true"]') || pageList.querySelector("button");
+        if (firstItem) firstItem.focus({ preventScroll: true });
         else drawer.focus();
       });
     }
@@ -850,7 +941,32 @@
       }
     }
 
+    function menuButtonFor(item, currentId, meta, onClick) {
+      const li = document.createElement("li");
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "reportLink";
+      button.setAttribute("aria-current", item.id === currentId ? "true" : "false");
+      button.innerHTML = `
+        <div class="reportTitle"></div>
+        <div class="reportMeta"></div>
+      `;
+      button.querySelector(".reportTitle").textContent = item.title;
+      button.querySelector(".reportMeta").textContent = meta;
+      button.addEventListener("click", onClick);
+      li.appendChild(button);
+      return li;
+    }
+
     function renderMenu(manifest, currentId) {
+      pageList.innerHTML = "";
+      for (const page of PAGES) {
+        pageList.appendChild(menuButtonFor(page, currentId, page.meta, () => {
+          setSelectedReportId(page.id === PAGES[0].id ? null : page.id);
+          loadReport(manifest, page.id);
+          closeDrawer();
+        }));
+      }
       reportList.innerHTML = "";
       for (const item of manifest) {
         const li = document.createElement("li");
@@ -874,7 +990,46 @@
       }
     }
 
+    function showPage(manifest, page) {
+      document.title = page.title;
+      document.body.classList.add("framed");
+      renderMenu(manifest, page.id);
+      pageTitle.textContent = page.title;
+      const open = document.createElement("a");
+      open.href = page.url;
+      open.textContent = "単独で開く";
+      pageTitle.appendChild(open);
+      content.innerHTML = "";
+      const frame = document.createElement("iframe");
+      frame.className = "pageFrame";
+      frame.title = page.title;
+      frame.src = page.url;
+      frame.addEventListener("load", () => {
+        // サイト外へのリンクは新しいタブで開く
+        try {
+          frame.contentDocument.addEventListener("click", (event) => {
+            const link = event.target.closest && event.target.closest("a[href]");
+            if (!link) return;
+            const url = new URL(link.href, frame.contentDocument.baseURI);
+            if (url.origin !== window.location.origin) {
+              link.target = "_blank";
+              link.rel = "noopener noreferrer";
+            }
+          });
+        } catch {}
+      });
+      content.appendChild(frame);
+    }
+
     async function loadReport(manifest, requestedId) {
+      const page = PAGES.find((item) => item.id === (requestedId || PAGES[0].id));
+      if (page) {
+        showPage(manifest, page);
+        return;
+      }
+      document.body.classList.remove("framed");
+      pageTitle.textContent = "";
+
       const current = requestedId
         ? manifest.find((item) => item.id === requestedId) || manifest[0]
         : manifest[0];
