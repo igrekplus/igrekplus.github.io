@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T08:46:24+09:00",
+ "coverage": [
+  {
+   "source": "公式認定",
+   "count": 384,
+   "prev_day": "2026-12-20",
+   "prev_count": 384,
+   "status": "ok"
+  },
+  {
+   "source": "カーセンサー",
+   "count": 736,
+   "prev_day": "2026-12-20",
+   "prev_count": 734,
+   "status": "ok"
+  },
+  {
+   "source": "グーネット",
+   "count": 605,
+   "prev_day": "2026-12-20",
+   "prev_count": 602,
+   "status": "ok"
+  },
+  {
+   "source": "車選び",
+   "count": 319,
+   "prev_day": "2026-12-20",
+   "prev_count": 323,
+   "status": "ok"
+  },
+  {
+   "source": "ネクステージ",
+   "count": 79,
+   "prev_day": "2026-12-20",
+   "prev_count": 78,
+   "status": "ok"
+  },
+  {
+   "source": "ガリバー",
+   "count": 21,
+   "prev_day": "2026-12-20",
+   "prev_count": 20,
+   "status": "ok"
+  }
+ ],
+ "criteria": "110・修復歴なし・グレードS以上・支払総額780〜1020万円・離島を除く・2026-12-21 に掲載中",
+ "ranking": "A4（グレード・色込み）の目安との差（%）が小さい順の1位",
+ "pick": {
+  "vehicle_id": "goonet:700080312930261202001",
+  "model_year": 2025,
+  "grade": "X",
+  "powertrain": "D350",
+  "mileage_km": 2000,
+  "color": "ライトゴールド",
+  "prefecture": "大分県",
+  "price_total_man": 938.0,
+  "fair_a4_man": 1182.7,
+  "gap_man": -244.7,
+  "gap_pct": -20.7,
+  "first_seen": "2026-12-10",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "price_man": 938.0
+   }
+  ],
+  "warranty": "なし",
+  "ai_verdict": null,
+  "ai_reason": "",
+  "listings": [
+   {
+    "source": "グーネット",
+    "dealer": "有限会社　上野自動車",
+    "price_man": 938.0,
+    "url": "https://www.webcg.net/feature/used/details/700080312930261202001"
+   }
+  ]
+ },
+ "n_matched": 309,
+ "status": "ok"
+}
