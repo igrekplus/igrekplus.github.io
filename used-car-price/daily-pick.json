@@ -1,83 +1,89 @@
 {
- "date": "2026-12-22",
- "generated_at": "2026-12-22T09:53:05+09:00",
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T06:16:09+09:00",
  "coverage": [
   {
    "source": "公式認定",
    "count": 387,
-   "prev_day": "2026-12-21",
-   "prev_count": 384,
+   "prev_day": "2026-12-22",
+   "prev_count": 387,
    "status": "ok"
   },
   {
    "source": "カーセンサー",
-   "count": 724,
-   "prev_day": "2026-12-21",
-   "prev_count": 736,
+   "count": 726,
+   "prev_day": "2026-12-22",
+   "prev_count": 724,
    "status": "ok"
   },
   {
    "source": "グーネット",
-   "count": 603,
-   "prev_day": "2026-12-21",
-   "prev_count": 605,
+   "count": 601,
+   "prev_day": "2026-12-22",
+   "prev_count": 603,
    "status": "ok"
   },
   {
    "source": "車選び",
    "count": 325,
-   "prev_day": "2026-12-21",
-   "prev_count": 319,
+   "prev_day": "2026-12-22",
+   "prev_count": 325,
    "status": "ok"
   },
   {
    "source": "ネクステージ",
    "count": 84,
-   "prev_day": "2026-12-21",
-   "prev_count": 79,
+   "prev_day": "2026-12-22",
+   "prev_count": 84,
    "status": "ok"
   },
   {
    "source": "ガリバー",
-   "count": 22,
-   "prev_day": "2026-12-21",
-   "prev_count": 21,
+   "count": 23,
+   "prev_day": "2026-12-22",
+   "prev_count": 22,
    "status": "ok"
   }
  ],
- "criteria": "110・修復歴なし・グレードS以上・支払総額780〜1020万円・離島を除く・2026-12-22 に掲載中",
- "ranking": "A4（グレード・色込み）の目安との差（%）が小さい順の1位",
+ "criteria": "110・修復歴なし・グレードS以上・支払総額780〜1020万円・離島を除く・2026-12-23 に掲載中",
+ "ranking": "A4（グレード・色込み）の目安との差（%）が小さい順の1位（直前の1台と同じ車が1位のときは、紹介していない車の中での1位）",
  "pick": {
-  "vehicle_id": "goonet:700080312930261202001",
-  "model_year": 2025,
+  "vehicle_id": "carsensor:AU7415461751",
+  "model_year": 2024,
   "grade": "X",
   "powertrain": "D350",
-  "mileage_km": 2000,
-  "color": "ライトゴールド",
-  "prefecture": "大分県",
-  "price_total_man": 938.0,
-  "fair_a4_man": 1182.5,
-  "gap_man": -244.5,
-  "gap_pct": -20.7,
-  "first_seen": "2026-12-10",
+  "mileage_km": 25000,
+  "color": "青",
+  "prefecture": "千葉県",
+  "price_total_man": 798.0,
+  "fair_a4_man": 979.9,
+  "gap_man": -181.9,
+  "gap_pct": -18.6,
+  "first_seen": "2026-12-04",
   "history": [
    {
-    "date": "2026-12-10",
-    "price_man": 938.0
+    "date": "2026-12-04",
+    "price_man": 798.0
    }
   ],
   "warranty": "なし",
-  "ai_verdict": null,
-  "ai_reason": "",
+  "ai_verdict": "見かけ",
+  "ai_reason": "タイトルは「110 X D350」だが、写真は白い鉄チンホイール・白ルーフ・シルバーのスキッドプレートで、X の外観（黒ルーフ・黒アクセント・大径アルミ）と一致しない。798万円は 2023〜25年 S D350 の中央値（約800万円）とほぼ同じで、実際は S の可能性が高い。そうなら割安ではない。 詳細ページでは保証なし・法定整備なし。",
   "listings": [
    {
-    "source": "グーネット",
-    "dealer": "有限会社　上野自動車",
-    "price_man": 938.0,
-    "url": "https://www.webcg.net/feature/used/details/700080312930261202001"
+    "source": "カーセンサー",
+    "dealer": "東海株式会社",
+    "price_man": 798.0,
+    "url": "https://www.carsensor.net/usedcar/detail/AU7415461751/index.html"
    }
   ]
  },
- "n_matched": 310,
+ "rank1_unchanged": {
+  "vehicle_id": "goonet:700080312930261202001",
+  "label": "2025年 X D350",
+  "price_total_man": 938.0,
+  "gap_pct": -20.3
+ },
+ "n_matched": 313,
  "status": "ok"
 }
