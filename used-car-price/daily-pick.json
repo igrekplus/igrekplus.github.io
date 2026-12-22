@@ -1,51 +1,51 @@
 {
- "date": "2026-12-21",
- "generated_at": "2026-12-21T08:46:24+09:00",
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T09:17:16+09:00",
  "coverage": [
   {
    "source": "公式認定",
-   "count": 384,
-   "prev_day": "2026-12-20",
+   "count": 387,
+   "prev_day": "2026-12-21",
    "prev_count": 384,
    "status": "ok"
   },
   {
    "source": "カーセンサー",
-   "count": 736,
-   "prev_day": "2026-12-20",
-   "prev_count": 734,
+   "count": 724,
+   "prev_day": "2026-12-21",
+   "prev_count": 736,
    "status": "ok"
   },
   {
    "source": "グーネット",
-   "count": 605,
-   "prev_day": "2026-12-20",
-   "prev_count": 602,
+   "count": 603,
+   "prev_day": "2026-12-21",
+   "prev_count": 605,
    "status": "ok"
   },
   {
    "source": "車選び",
-   "count": 319,
-   "prev_day": "2026-12-20",
-   "prev_count": 323,
+   "count": 325,
+   "prev_day": "2026-12-21",
+   "prev_count": 319,
    "status": "ok"
   },
   {
    "source": "ネクステージ",
-   "count": 79,
-   "prev_day": "2026-12-20",
-   "prev_count": 78,
+   "count": 84,
+   "prev_day": "2026-12-21",
+   "prev_count": 79,
    "status": "ok"
   },
   {
    "source": "ガリバー",
-   "count": 21,
-   "prev_day": "2026-12-20",
-   "prev_count": 20,
+   "count": 22,
+   "prev_day": "2026-12-21",
+   "prev_count": 21,
    "status": "ok"
   }
  ],
- "criteria": "110・修復歴なし・グレードS以上・支払総額780〜1020万円・離島を除く・2026-12-21 に掲載中",
+ "criteria": "110・修復歴なし・グレードS以上・支払総額780〜1020万円・離島を除く・2026-12-22 に掲載中",
  "ranking": "A4（グレード・色込み）の目安との差（%）が小さい順の1位",
  "pick": {
   "vehicle_id": "goonet:700080312930261202001",
@@ -56,8 +56,8 @@
   "color": "ライトゴールド",
   "prefecture": "大分県",
   "price_total_man": 938.0,
-  "fair_a4_man": 1182.7,
-  "gap_man": -244.7,
+  "fair_a4_man": 1182.5,
+  "gap_man": -244.5,
   "gap_pct": -20.7,
   "first_seen": "2026-12-10",
   "history": [
@@ -78,6 +78,6 @@
    }
   ]
  },
- "n_matched": 309,
+ "n_matched": 310,
  "status": "ok"
 }
