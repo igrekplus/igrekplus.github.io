@@ -1,88 +1,53 @@
 {
- "date": "2026-12-23",
- "generated_at": "2026-12-23T10:05:05+09:00",
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T06:26:44+09:00",
  "coverage": [
   {
    "source": "公式認定",
-   "count": 387,
-   "prev_day": "2026-12-22",
+   "count": 388,
+   "prev_day": "2026-12-23",
    "prev_count": 387,
    "status": "ok"
   },
   {
    "source": "カーセンサー",
    "count": 726,
-   "prev_day": "2026-12-22",
-   "prev_count": 724,
+   "prev_day": "2026-12-23",
+   "prev_count": 726,
    "status": "ok"
   },
   {
    "source": "グーネット",
-   "count": 601,
-   "prev_day": "2026-12-22",
-   "prev_count": 603,
+   "count": 602,
+   "prev_day": "2026-12-23",
+   "prev_count": 601,
    "status": "ok"
   },
   {
    "source": "車選び",
-   "count": 325,
-   "prev_day": "2026-12-22",
+   "count": 411,
+   "prev_day": "2026-12-23",
    "prev_count": 325,
    "status": "ok"
   },
   {
    "source": "ネクステージ",
-   "count": 84,
-   "prev_day": "2026-12-22",
+   "count": 81,
+   "prev_day": "2026-12-23",
    "prev_count": 84,
    "status": "ok"
   },
   {
    "source": "ガリバー",
    "count": 23,
-   "prev_day": "2026-12-22",
-   "prev_count": 22,
+   "prev_day": "2026-12-23",
+   "prev_count": 23,
    "status": "ok"
   }
  ],
- "criteria": "110・修復歴なし・グレードS以上・支払総額780〜1020万円・離島を除く・2026-12-23 に掲載中",
+ "criteria": "110・修復歴なし・グレードS以上・支払総額780〜1020万円・離島を除く・2026-12-24 に掲載中",
  "ranking": "A4（グレード・色込み）の目安との差（%）が小さい順の1位（直前の1台と同じ車が1位のときは、紹介していない車の中での1位）",
  "pick": {
-  "vehicle_id": "carsensor:AU7415461751",
-  "model_year": 2024,
-  "grade": "X",
-  "powertrain": "D350",
-  "mileage_km": 25000,
-  "color": "青",
-  "prefecture": "千葉県",
-  "price_total_man": 798.0,
-  "fair_a4_man": 979.9,
-  "gap_man": -181.9,
-  "gap_pct": -18.6,
-  "first_seen": "2026-12-04",
-  "history": [
-   {
-    "date": "2026-12-04",
-    "price_man": 798.0
-   }
-  ],
-  "warranty": "なし",
-  "ai_verdict": "見かけ",
-  "ai_reason": "タイトルは「110 X D350」だが、写真は白い鉄チンホイール・白ルーフ・シルバーのスキッドプレートで、X の外観（黒ルーフ・黒アクセント・大径アルミ）と一致しない。798万円は 2023〜25年 S D350 の中央値（約800万円）とほぼ同じで、実際は S の可能性が高い。そうなら割安ではない。 詳細ページでは保証なし・法定整備なし。",
-  "url": "https://www.carsensor.net/usedcar/detail/AU7415461751/index.html",
-  "source": "カーセンサー",
-  "dealer": "東海株式会社",
-  "listings": [
-   {
-    "source": "カーセンサー",
-    "dealer": "東海株式会社",
-    "price_man": 798.0,
-    "url": "https://www.carsensor.net/usedcar/detail/AU7415461751/index.html"
-   }
-  ]
- },
- "rank1_unchanged": {
-  "label": "2025年 X D350",
   "vehicle_id": "goonet:700080312930261202001",
   "model_year": 2025,
   "grade": "X",
@@ -91,8 +56,8 @@
   "color": "ライトゴールド",
   "prefecture": "大分県",
   "price_total_man": 938.0,
-  "fair_a4_man": 1177.3,
-  "gap_man": -239.3,
+  "fair_a4_man": 1177.4,
+  "gap_man": -239.4,
   "gap_pct": -20.3,
   "first_seen": "2026-12-10",
   "history": [
@@ -116,6 +81,7 @@
    }
   ]
  },
- "n_matched": 313,
+ "rank1_unchanged": null,
+ "n_matched": 319,
  "status": "ok"
 }
