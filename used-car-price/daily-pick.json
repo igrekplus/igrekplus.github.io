@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generated_at": "2026-12-23T06:16:09+09:00",
+ "generated_at": "2026-12-23T10:05:05+09:00",
  "coverage": [
   {
    "source": "公式認定",
@@ -69,6 +69,9 @@
   "warranty": "なし",
   "ai_verdict": "見かけ",
   "ai_reason": "タイトルは「110 X D350」だが、写真は白い鉄チンホイール・白ルーフ・シルバーのスキッドプレートで、X の外観（黒ルーフ・黒アクセント・大径アルミ）と一致しない。798万円は 2023〜25年 S D350 の中央値（約800万円）とほぼ同じで、実際は S の可能性が高い。そうなら割安ではない。 詳細ページでは保証なし・法定整備なし。",
+  "url": "https://www.carsensor.net/usedcar/detail/AU7415461751/index.html",
+  "source": "カーセンサー",
+  "dealer": "東海株式会社",
   "listings": [
    {
     "source": "カーセンサー",
@@ -79,10 +82,39 @@
   ]
  },
  "rank1_unchanged": {
-  "vehicle_id": "goonet:700080312930261202001",
   "label": "2025年 X D350",
+  "vehicle_id": "goonet:700080312930261202001",
+  "model_year": 2025,
+  "grade": "X",
+  "powertrain": "D350",
+  "mileage_km": 2000,
+  "color": "ライトゴールド",
+  "prefecture": "大分県",
   "price_total_man": 938.0,
-  "gap_pct": -20.3
+  "fair_a4_man": 1177.3,
+  "gap_man": -239.3,
+  "gap_pct": -20.3,
+  "first_seen": "2026-12-10",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "price_man": 938.0
+   }
+  ],
+  "warranty": "なし",
+  "ai_verdict": null,
+  "ai_reason": "",
+  "url": "https://www.webcg.net/feature/used/details/700080312930261202001",
+  "source": "グーネット",
+  "dealer": "有限会社　上野自動車",
+  "listings": [
+   {
+    "source": "グーネット",
+    "dealer": "有限会社　上野自動車",
+    "price_man": 938.0,
+    "url": "https://www.webcg.net/feature/used/details/700080312930261202001"
+   }
+  ]
  },
  "n_matched": 313,
  "status": "ok"
