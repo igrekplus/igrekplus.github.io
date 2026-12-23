@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-24T06:26:44+09:00",
+ "generated_at": "2026-12-24T08:15:28+09:00",
  "coverage": [
   {
    "source": "公式認定",
@@ -46,8 +46,43 @@
   }
  ],
  "criteria": "110・修復歴なし・グレードS以上・支払総額780〜1020万円・離島を除く・2026-12-24 に掲載中",
- "ranking": "A4（グレード・色込み）の目安との差（%）が小さい順の1位（直前の1台と同じ車が1位のときは、紹介していない車の中での1位）",
+ "ranking": "A4（グレード・色込み）の目安との差（%）が小さい順で、まだ紹介していない車の中の1位（紹介済みの車は出さない。1位が紹介済みの日は「1位は変わらず」と添える）",
  "pick": {
+  "vehicle_id": "landrover_approved:120852",
+  "model_year": 2025,
+  "grade": "X-DYNAMIC SE",
+  "powertrain": "P300",
+  "mileage_km": 6113,
+  "color": "フジホワイト",
+  "prefecture": "神奈川県",
+  "price_total_man": 829.9,
+  "fair_a4_man": 1001.3,
+  "gap_man": -171.4,
+  "gap_pct": -17.1,
+  "first_seen": "2026-12-04",
+  "history": [
+   {
+    "date": "2026-12-04",
+    "price_man": 829.9
+   }
+  ],
+  "warranty": "認定中古車保証 2年・距離無制限",
+  "ai_verdict": "候補",
+  "ai_reason": "X-DYNAMIC SE P300、2025年・6,113km・フジホワイト、公式認定。全サイト相場より−17%だが、新車価格・オプションで見ると−5%程度。安さの多くは「ガソリン×白×オプション少なめ」で説明できる。認定保証付きの素直な1台。",
+  "url": "https://osa.landrover.co.jp/showroom/approved-defender-110-2025-p300-at-120852",
+  "source": "公式認定",
+  "dealer": "ジャガー・ランドローバー横浜港北 - JAGUAR LAND ROVER YOKOHAMA",
+  "listings": [
+   {
+    "source": "公式認定",
+    "dealer": "ジャガー・ランドローバー横浜港北 - JAGUAR LAND ROVER YOKOHAMA",
+    "price_man": 829.9,
+    "url": "https://osa.landrover.co.jp/showroom/approved-defender-110-2025-p300-at-120852"
+   }
+  ]
+ },
+ "rank1_unchanged": {
+  "label": "2025年 X D350",
   "vehicle_id": "goonet:700080312930261202001",
   "model_year": 2025,
   "grade": "X",
@@ -81,7 +116,6 @@
    }
   ]
  },
- "rank1_unchanged": null,
  "n_matched": 319,
  "status": "ok"
 }
