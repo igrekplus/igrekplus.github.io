@@ -1,101 +1,99 @@
 {
- "date": "2026-12-25",
- "generated_at": "2026-12-25T06:30:08+09:00",
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T06:26:54+09:00",
  "coverage": [
   {
    "source": "公式認定",
-   "count": 391,
-   "prev_day": "2026-12-24",
-   "prev_count": 388,
+   "count": 386,
+   "prev_day": "2026-12-25",
+   "prev_count": 391,
    "status": "ok"
   },
   {
    "source": "カーセンサー",
-   "count": 743,
-   "prev_day": "2026-12-24",
-   "prev_count": 726,
+   "count": 749,
+   "prev_day": "2026-12-25",
+   "prev_count": 743,
    "status": "ok"
   },
   {
    "source": "グーネット",
-   "count": 618,
-   "prev_day": "2026-12-24",
-   "prev_count": 602,
+   "count": 622,
+   "prev_day": "2026-12-25",
+   "prev_count": 618,
    "status": "ok"
   },
   {
    "source": "車選び",
-   "count": 411,
-   "prev_day": "2026-12-24",
+   "count": 417,
+   "prev_day": "2026-12-25",
    "prev_count": 411,
    "status": "ok"
   },
   {
    "source": "ネクステージ",
-   "count": 84,
-   "prev_day": "2026-12-24",
-   "prev_count": 81,
+   "count": 86,
+   "prev_day": "2026-12-25",
+   "prev_count": 84,
    "status": "ok"
   },
   {
    "source": "ガリバー",
    "count": 22,
-   "prev_day": "2026-12-24",
-   "prev_count": 23,
+   "prev_day": "2026-12-25",
+   "prev_count": 22,
    "status": "ok"
   }
  ],
- "criteria": "110・修復歴なし・グレードS以上・支払総額780〜1020万円・離島を除く・2026-12-25 に掲載中",
+ "criteria": "110・修復歴なし・グレードS以上・支払総額780〜1020万円・離島を除く・2026-12-26 に掲載中",
  "ranking": "A4（グレード・色込み）の目安との差（%）が小さい順で、まだ紹介していない車の中の1位（紹介済みの車は出さない。1位が紹介済みの日は「1位は変わらず」と添える）",
  "pick": {
-  "vehicle_id": "landrover_approved:122369",
-  "model_year": 2023,
-  "grade": "X",
-  "powertrain": "D300",
-  "mileage_km": 21000,
-  "color": "Santorini Black",
-  "prefecture": "北海道",
-  "price_total_man": 842.0,
-  "fair_a4_man": 1000.5,
-  "gap_man": -158.5,
-  "gap_pct": -15.8,
-  "first_seen": "2026-12-06",
+  "vehicle_id": "carsensor:AU7534338060",
+  "model_year": 2026,
+  "grade": "X-DYNAMIC SE",
+  "powertrain": "P300",
+  "mileage_km": 34,
+  "color": "白",
+  "prefecture": "愛知県",
+  "price_total_man": 949.8,
+  "fair_a4_man": 1119.8,
+  "gap_man": -170.0,
+  "gap_pct": -15.2,
+  "first_seen": "2026-12-04",
   "history": [
    {
-    "date": "2026-12-06",
-    "price_man": 842.0
-   }
-  ],
-  "warranty": "ディーラー保証 2年・無制限",
-  "ai_verdict": "本命",
-  "ai_reason": "X-DYNAMIC HSE D300、2022年・2.1万km・サントリーニブラック・ワンオーナーで842万円。JLR アプルーブド札幌東の認定中古車（2年保証、有償で4年まで延長可）。パノラミックルーフ・シートクーラー・MERIDIAN。写真は黒・黒ホイールで外観は良い。2026-12-06 の新着。",
-  "url": "https://osa.landrover.co.jp/showroom/approved-defender-110-2022-3-0-litre-i6d-at-santorini-black-122369",
-  "source": "公式認定",
-  "dealer": "ジャガー・ランドローバー札幌東 / Jaguar Land Rover Sapporo Higashi",
-  "listings": [
-   {
-    "source": "公式認定",
-    "dealer": "ジャガー・ランドローバー札幌東 / Jaguar Land Rover Sapporo Higashi",
-    "price_man": 842.0,
-    "url": "https://osa.landrover.co.jp/showroom/approved-defender-110-2022-3-0-litre-i6d-at-santorini-black-122369"
+    "date": "2026-12-04",
+    "price_man": 948.8
    },
    {
+    "date": "2026-12-12",
+    "price_man": 949.8
+   }
+  ],
+  "warranty": "販売店保証 1ヵ月・無制限",
+  "ai_verdict": "候補",
+  "ai_reason": "X-DYNAMIC SE P300、2026年・34km・フジホワイト・ワンオーナー・7人乗り（ガリバー岡崎）。新車に近い。P300×白は相場が弱い組み合わせで、保証は1か月。",
+  "url": "https://www.carsensor.net/usedcar/detail/AU7534338060/index.html",
+  "source": "カーセンサー",
+  "dealer": "ガリバー ２４８号岡崎店",
+  "listings": [
+   {
     "source": "カーセンサー",
-    "dealer": "ＭＩＤ．α　ＧＲＯＵＰ／ジャガー・ランドローバー アプルーブド札幌東／株式会社ＭＩＤ　ＡＬＦＡ",
-    "price_man": 842.0,
-    "url": "https://www.carsensor.net/usedcar/detail/AU7580877129/index.html"
+    "dealer": "ガリバー ２４８号岡崎店",
+    "price_man": 949.8,
+    "url": "https://www.carsensor.net/usedcar/detail/AU7534338060/index.html"
    },
    {
     "source": "グーネット",
-    "dealer": "ジャガー・ランドローバー　アプルーブド札幌東／ＭＩＤ．α　ＧＲＯＵＰ",
-    "price_man": 842.0,
-    "url": "https://www.webcg.net/feature/used/details/700030393230261130001"
+    "dealer": "ガリバー２４８号岡崎店",
+    "price_man": 949.8,
+    "url": "https://www.webcg.net/feature/used/details/941026101200504579001"
    },
    {
     "source": "車選び",
-    "dealer": "MID.α GROUP/ジャガー・ランドローバー アプルーブド札幌東/株式会社MID ALFA",
-    "price_man": 842.0,
-    "url": "https://www.kurumaerabi.com/usedcar/detail/40033831-9043532/"
+    "dealer": "ガリバー248号岡崎店",
+    "price_man": 949.8,
+    "url": "https://www.kurumaerabi.com/usedcar/detail/40033985-1088967/"
    }
   ]
  },
@@ -109,9 +107,9 @@
   "color": "ライトゴールド",
   "prefecture": "大分県",
   "price_total_man": 938.0,
-  "fair_a4_man": 1183.4,
-  "gap_man": -245.4,
-  "gap_pct": -20.7,
+  "fair_a4_man": 1188.5,
+  "gap_man": -250.5,
+  "gap_pct": -21.1,
   "first_seen": "2026-12-10",
   "history": [
    {
@@ -134,6 +132,6 @@
    }
   ]
  },
- "n_matched": 320,
+ "n_matched": 316,
  "status": "ok"
 }
