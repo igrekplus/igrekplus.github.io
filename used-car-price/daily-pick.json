@@ -1,94 +1,78 @@
 {
- "date": "2026-12-26",
- "generated_at": "2026-12-26T06:26:54+09:00",
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T06:28:22+09:00",
  "coverage": [
   {
    "source": "公式認定",
-   "count": 386,
-   "prev_day": "2026-12-25",
-   "prev_count": 391,
+   "count": 391,
+   "prev_day": "2026-12-26",
+   "prev_count": 386,
    "status": "ok"
   },
   {
    "source": "カーセンサー",
-   "count": 749,
-   "prev_day": "2026-12-25",
-   "prev_count": 743,
+   "count": 754,
+   "prev_day": "2026-12-26",
+   "prev_count": 749,
    "status": "ok"
   },
   {
    "source": "グーネット",
-   "count": 622,
-   "prev_day": "2026-12-25",
-   "prev_count": 618,
+   "count": 628,
+   "prev_day": "2026-12-26",
+   "prev_count": 622,
    "status": "ok"
   },
   {
    "source": "車選び",
-   "count": 417,
-   "prev_day": "2026-12-25",
-   "prev_count": 411,
+   "count": 420,
+   "prev_day": "2026-12-26",
+   "prev_count": 417,
    "status": "ok"
   },
   {
    "source": "ネクステージ",
    "count": 86,
-   "prev_day": "2026-12-25",
-   "prev_count": 84,
+   "prev_day": "2026-12-26",
+   "prev_count": 86,
    "status": "ok"
   },
   {
    "source": "ガリバー",
    "count": 22,
-   "prev_day": "2026-12-25",
+   "prev_day": "2026-12-26",
    "prev_count": 22,
    "status": "ok"
   }
  ],
- "criteria": "110・修復歴なし・グレードS以上・支払総額780〜1020万円・離島を除く・2026-12-26 に掲載中",
+ "criteria": "110・修復歴なし・グレードS以上・支払総額780〜1020万円・離島を除く・2026-12-27 に掲載中",
  "ranking": "A4（グレード・色込み）の目安との差（%）が小さい順で、まだ紹介していない車の中の1位（紹介済みの車は出さない。1位が紹介済みの日は「1位は変わらず」と添える）",
  "pick": {
-  "vehicle_id": "carsensor:AU7534338060",
+  "vehicle_id": "kurumaerabi:40033985-1088967",
   "model_year": 2026,
   "grade": "X-DYNAMIC SE",
-  "powertrain": "P300",
-  "mileage_km": 34,
-  "color": "白",
-  "prefecture": "愛知県",
+  "powertrain": null,
+  "mileage_km": 10,
+  "color": "フジホワイト",
+  "prefecture": "",
   "price_total_man": 949.8,
-  "fair_a4_man": 1119.8,
-  "gap_man": -170.0,
-  "gap_pct": -15.2,
-  "first_seen": "2026-12-04",
+  "fair_a4_man": 1117.2,
+  "gap_man": -167.4,
+  "gap_pct": -15.0,
+  "first_seen": "2026-12-26",
   "history": [
    {
-    "date": "2026-12-04",
-    "price_man": 948.8
-   },
-   {
-    "date": "2026-12-12",
+    "date": "2026-12-26",
     "price_man": 949.8
    }
   ],
-  "warranty": "販売店保証 1ヵ月・無制限",
-  "ai_verdict": "候補",
-  "ai_reason": "X-DYNAMIC SE P300、2026年・34km・フジホワイト・ワンオーナー・7人乗り（ガリバー岡崎）。新車に近い。P300×白は相場が弱い組み合わせで、保証は1か月。",
-  "url": "https://www.carsensor.net/usedcar/detail/AU7534338060/index.html",
-  "source": "カーセンサー",
-  "dealer": "ガリバー ２４８号岡崎店",
+  "warranty": "店舗取扱い保証付き(1ヶ月以内 走行距離無制限)",
+  "ai_verdict": null,
+  "ai_reason": "",
+  "url": "https://www.kurumaerabi.com/usedcar/detail/40033985-1088967/",
+  "source": "車選び",
+  "dealer": "ガリバー248号岡崎店",
   "listings": [
-   {
-    "source": "カーセンサー",
-    "dealer": "ガリバー ２４８号岡崎店",
-    "price_man": 949.8,
-    "url": "https://www.carsensor.net/usedcar/detail/AU7534338060/index.html"
-   },
-   {
-    "source": "グーネット",
-    "dealer": "ガリバー２４８号岡崎店",
-    "price_man": 949.8,
-    "url": "https://www.webcg.net/feature/used/details/941026101200504579001"
-   },
    {
     "source": "車選び",
     "dealer": "ガリバー248号岡崎店",
@@ -107,8 +91,8 @@
   "color": "ライトゴールド",
   "prefecture": "大分県",
   "price_total_man": 938.0,
-  "fair_a4_man": 1188.5,
-  "gap_man": -250.5,
+  "fair_a4_man": 1188.1,
+  "gap_man": -250.1,
   "gap_pct": -21.1,
   "first_seen": "2026-12-10",
   "history": [
@@ -132,6 +116,6 @@
    }
   ]
  },
- "n_matched": 316,
+ "n_matched": 317,
  "status": "ok"
 }
