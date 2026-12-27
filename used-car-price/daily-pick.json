@@ -1,83 +1,89 @@
 {
- "date": "2026-12-27",
- "generated_at": "2026-12-27T06:28:22+09:00",
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T06:33:28+09:00",
  "coverage": [
   {
    "source": "公式認定",
-   "count": 391,
-   "prev_day": "2026-12-26",
-   "prev_count": 386,
+   "count": 403,
+   "prev_day": "2026-12-27",
+   "prev_count": 391,
    "status": "ok"
   },
   {
    "source": "カーセンサー",
-   "count": 754,
-   "prev_day": "2026-12-26",
-   "prev_count": 749,
+   "count": 764,
+   "prev_day": "2026-12-27",
+   "prev_count": 754,
    "status": "ok"
   },
   {
    "source": "グーネット",
-   "count": 628,
-   "prev_day": "2026-12-26",
-   "prev_count": 622,
+   "count": 636,
+   "prev_day": "2026-12-27",
+   "prev_count": 628,
    "status": "ok"
   },
   {
    "source": "車選び",
-   "count": 420,
-   "prev_day": "2026-12-26",
-   "prev_count": 417,
+   "count": 421,
+   "prev_day": "2026-12-27",
+   "prev_count": 420,
    "status": "ok"
   },
   {
    "source": "ネクステージ",
-   "count": 86,
-   "prev_day": "2026-12-26",
+   "count": 89,
+   "prev_day": "2026-12-27",
    "prev_count": 86,
    "status": "ok"
   },
   {
    "source": "ガリバー",
-   "count": 22,
-   "prev_day": "2026-12-26",
+   "count": 21,
+   "prev_day": "2026-12-27",
    "prev_count": 22,
    "status": "ok"
   }
  ],
- "criteria": "110・修復歴なし・グレードS以上・支払総額780〜1020万円・離島を除く・2026-12-27 に掲載中",
+ "criteria": "110・修復歴なし・グレードS以上・支払総額780〜1020万円・離島を除く・2026-12-28 に掲載中",
  "ranking": "A4（グレード・色込み）の目安との差（%）が小さい順で、まだ紹介していない車の中の1位（紹介済みの車は出さない。1位が紹介済みの日は「1位は変わらず」と添える）",
  "pick": {
-  "vehicle_id": "kurumaerabi:40033985-1088967",
-  "model_year": 2026,
-  "grade": "X-DYNAMIC SE",
-  "powertrain": null,
-  "mileage_km": 10,
-  "color": "フジホワイト",
-  "prefecture": "",
-  "price_total_man": 949.8,
-  "fair_a4_man": 1117.2,
-  "gap_man": -167.4,
-  "gap_pct": -15.0,
-  "first_seen": "2026-12-26",
+  "vehicle_id": "carsensor:AU7621143494",
+  "model_year": 2025,
+  "grade": "X-DYNAMIC HSE",
+  "powertrain": "D350",
+  "mileage_km": 15000,
+  "color": "深灰Ｍ",
+  "prefecture": "埼玉県",
+  "price_total_man": 899.9,
+  "fair_a4_man": 1040.7,
+  "gap_man": -140.8,
+  "gap_pct": -13.5,
+  "first_seen": "2026-12-23",
   "history": [
    {
-    "date": "2026-12-26",
-    "price_man": 949.8
+    "date": "2026-12-23",
+    "price_man": 899.9
    }
   ],
-  "warranty": "店舗取扱い保証付き(1ヶ月以内 走行距離無制限)",
+  "warranty": "なし",
   "ai_verdict": null,
   "ai_reason": "",
-  "url": "https://www.kurumaerabi.com/usedcar/detail/40033985-1088967/",
-  "source": "車選び",
-  "dealer": "ガリバー248号岡崎店",
+  "url": "https://www.carsensor.net/usedcar/detail/AU7621143494/index.html",
+  "source": "カーセンサー",
+  "dealer": "ＡＫＡＬＡＦＵＬ　熊谷店",
   "listings": [
    {
-    "source": "車選び",
-    "dealer": "ガリバー248号岡崎店",
-    "price_man": 949.8,
-    "url": "https://www.kurumaerabi.com/usedcar/detail/40033985-1088967/"
+    "source": "カーセンサー",
+    "dealer": "ＡＫＡＬＡＦＵＬ　熊谷店",
+    "price_man": 899.9,
+    "url": "https://www.carsensor.net/usedcar/detail/AU7621143494/index.html"
+   },
+   {
+    "source": "グーネット",
+    "dealer": "株式会社ＡＫＡＬＡＦＵＬ　アカラフル熊谷店",
+    "price_man": 899.9,
+    "url": "https://www.webcg.net/feature/used/details/700040472530261221002"
    }
   ]
  },
@@ -91,9 +97,9 @@
   "color": "ライトゴールド",
   "prefecture": "大分県",
   "price_total_man": 938.0,
-  "fair_a4_man": 1188.1,
-  "gap_man": -250.1,
-  "gap_pct": -21.1,
+  "fair_a4_man": 1182.1,
+  "gap_man": -244.1,
+  "gap_pct": -20.7,
   "first_seen": "2026-12-10",
   "history": [
    {
@@ -116,6 +122,6 @@
    }
   ]
  },
- "n_matched": 317,
+ "n_matched": 323,
  "status": "ok"
 }
