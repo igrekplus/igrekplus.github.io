@@ -1,99 +1,83 @@
 {
- "date": "2026-12-29",
- "generated_at": "2026-12-29T06:32:57+09:00",
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T06:41:11+09:00",
  "coverage": [
   {
    "source": "公式認定",
    "count": 412,
-   "prev_day": "2026-12-28",
-   "prev_count": 403,
+   "prev_day": "2026-12-29",
+   "prev_count": 412,
    "status": "ok"
   },
   {
    "source": "カーセンサー",
    "count": 786,
-   "prev_day": "2026-12-28",
-   "prev_count": 764,
+   "prev_day": "2026-12-29",
+   "prev_count": 786,
    "status": "ok"
   },
   {
    "source": "グーネット",
-   "count": 644,
-   "prev_day": "2026-12-28",
-   "prev_count": 636,
+   "count": 645,
+   "prev_day": "2026-12-29",
+   "prev_count": 644,
    "status": "ok"
   },
   {
    "source": "車選び",
-   "count": 425,
-   "prev_day": "2026-12-28",
-   "prev_count": 421,
+   "count": 440,
+   "prev_day": "2026-12-29",
+   "prev_count": 425,
    "status": "ok"
   },
   {
    "source": "ネクステージ",
-   "count": 89,
-   "prev_day": "2026-12-28",
+   "count": 88,
+   "prev_day": "2026-12-29",
    "prev_count": 89,
    "status": "ok"
   },
   {
    "source": "ガリバー",
    "count": 21,
-   "prev_day": "2026-12-28",
+   "prev_day": "2026-12-29",
    "prev_count": 21,
    "status": "ok"
   }
  ],
- "criteria": "110・修復歴なし・グレードS以上・支払総額780〜1020万円・離島を除く・2026-12-29 に掲載中",
+ "criteria": "110・修復歴なし・グレードS以上・支払総額780〜1020万円・離島を除く・2026-12-30 に掲載中",
  "ranking": "A4（グレード・色込み）の目安との差（%）が小さい順で、まだ紹介していない車の中の1位（紹介済みの車は出さない。1位が紹介済みの日は「1位は変わらず」と添える）",
  "pick": {
-  "vehicle_id": "landrover_approved:106139",
+  "vehicle_id": "landrover_approved:111812",
   "model_year": 2025,
-  "grade": "X-DYNAMIC SE",
-  "powertrain": "D350",
-  "mileage_km": 99,
-  "color": "フジホワイト",
-  "prefecture": "東京都",
-  "price_total_man": 901.0,
-  "fair_a4_man": 1040.9,
-  "gap_man": -139.9,
-  "gap_pct": -13.4,
+  "grade": "X",
+  "powertrain": null,
+  "mileage_km": 1718,
+  "color": "Fuji White",
+  "prefecture": "神奈川県",
+  "price_total_man": 997.0,
+  "fair_a4_man": 1150.5,
+  "gap_man": -153.5,
+  "gap_pct": -13.3,
   "first_seen": "2026-12-04",
   "history": [
    {
     "date": "2026-12-04",
-    "price_man": 971.0
-   },
-   {
-    "date": "2026-12-29",
-    "price_man": 901.0
+    "price_man": 997.0
    }
   ],
-  "warranty": "ディーラー保証 2年・無制限",
-  "ai_verdict": "本命",
-  "ai_reason": "X-DYNAMIC SE D350、2025年12月登録・99km・フジホワイトで971万円。JLR の認定中古車（東京、2年・無制限）。白ボディに黒ルーフ・黒ホイール。2026年7月から約5か月掲載が続いている。",
-  "url": "https://osa.landrover.co.jp/showroom/approved-defender-110-2025-d350-at-106139",
+  "warranty": "認定中古車保証 2年・距離無制限",
+  "ai_verdict": "見かけ",
+  "ai_reason": "X D300、2025年・1,718km・フジホワイト。全サイト相場より−13%だが、新車価格・オプション込みのモデルでは＋6%で割安ではない。グレード表記が「90X」になっているが 110。",
+  "url": "https://osa.landrover.co.jp/showroom/approved-defender-110-2024-3-0-litre-i6d-at-fuji-white-111812",
   "source": "公式認定",
-  "dealer": "ジャガー・ランドローバー東京ベイ有明 - JAGUAR LAND ROVER TOKYO BAY ARIAKE",
+  "dealer": "ジャガー・ランドローバー横浜港北 - JAGUAR LAND ROVER YOKOHAMA",
   "listings": [
    {
     "source": "公式認定",
-    "dealer": "ジャガー・ランドローバー東京ベイ有明 - JAGUAR LAND ROVER TOKYO BAY ARIAKE",
-    "price_man": 901.0,
-    "url": "https://osa.landrover.co.jp/showroom/approved-defender-110-2025-d350-at-106139"
-   },
-   {
-    "source": "カーセンサー",
-    "dealer": "ジャガー・ランドローバー東京ベイ有明",
-    "price_man": 901.0,
-    "url": "https://www.carsensor.net/usedcar/detail/AU7182053511/index.html"
-   },
-   {
-    "source": "グーネット",
-    "dealer": "ジャガー・ランドローバー東京ベイ有明",
-    "price_man": 901.0,
-    "url": "https://www.webcg.net/feature/used/details/700950015230260718002"
+    "dealer": "ジャガー・ランドローバー横浜港北 - JAGUAR LAND ROVER YOKOHAMA",
+    "price_man": 997.0,
+    "url": "https://osa.landrover.co.jp/showroom/approved-defender-110-2024-3-0-litre-i6d-at-fuji-white-111812"
    }
   ]
  },
@@ -107,9 +91,9 @@
   "color": "ライトゴールド",
   "prefecture": "大分県",
   "price_total_man": 938.0,
-  "fair_a4_man": 1179.7,
-  "gap_man": -241.7,
-  "gap_pct": -20.5,
+  "fair_a4_man": 1169.7,
+  "gap_man": -231.7,
+  "gap_pct": -19.8,
   "first_seen": "2026-12-10",
   "history": [
    {
@@ -132,6 +116,6 @@
    }
   ]
  },
- "n_matched": 325,
+ "n_matched": 326,
  "status": "ok"
 }
