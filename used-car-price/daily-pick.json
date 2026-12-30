@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-31T06:38:39+09:00",
+ "generated_at": "2026-12-31T08:20:24+09:00",
  "coverage": [
   {
    "source": "公式認定",
@@ -48,52 +48,42 @@
  "criteria": "110・修復歴なし・グレードS以上・支払総額780〜1020万円・白系の色を除く・離島を除く・2026-12-31 に掲載中",
  "ranking": "A4（グレード・色込み）の目安との差（%）が小さい順で、まだ紹介していない車の中の1位（紹介済みの車は出さない。1位が紹介済みの日は「1位は変わらず」と添える）",
  "pick": {
-  "vehicle_id": "carsensor:AU7492819547",
-  "model_year": 2024,
-  "grade": "V8",
-  "powertrain": "P525",
-  "mileage_km": 77000,
-  "color": "灰",
+  "vehicle_id": "carsensor:AU7616060459",
+  "model_year": 2025,
+  "grade": "X-DYNAMIC SE",
+  "powertrain": "D350",
+  "mileage_km": 36000,
+  "color": "黒Ｍ",
   "prefecture": "愛知県",
-  "price_total_man": 900.0,
-  "fair_a4_man": 1031.3,
-  "gap_man": -131.3,
-  "gap_pct": -12.7,
-  "first_seen": "2026-12-04",
+  "price_total_man": 799.8,
+  "fair_a4_man": 910.3,
+  "gap_man": -110.5,
+  "gap_pct": -12.1,
+  "first_seen": "2026-12-21",
   "history": [
    {
-    "date": "2026-12-04",
-    "price_man": 924.0
-   },
-   {
-    "date": "2026-12-06",
-    "price_man": 900.0
+    "date": "2026-12-21",
+    "price_man": 799.8
    }
   ],
-  "warranty": "販売店保証 2027年1月・無制限",
-  "ai_verdict": "訳あり",
-  "ai_reason": "カルパチアンエディション V8（100台限定）、2024年・7.7万km。年式に対して距離が非常に多い。新車保証は 2027年1月まで。 法定整備なし。",
-  "url": "https://www.carsensor.net/usedcar/detail/AU7492819547/index.html",
+  "warranty": "販売店保証 1ヵ月・1,000km",
+  "ai_verdict": null,
+  "ai_reason": "",
+  "url": "https://www.carsensor.net/usedcar/detail/AU7616060459/index.html",
   "source": "カーセンサー",
-  "dealer": "ｈ．Ｔｒａｄｉｎｇ",
+  "dealer": "ＳＰＯＲＴ緑 輸入車専門店",
   "listings": [
    {
     "source": "カーセンサー",
-    "dealer": "ｈ．Ｔｒａｄｉｎｇ",
-    "price_man": 900.0,
-    "url": "https://www.carsensor.net/usedcar/detail/AU7492819547/index.html"
+    "dealer": "ＳＰＯＲＴ緑 輸入車専門店",
+    "price_man": 799.8,
+    "url": "https://www.carsensor.net/usedcar/detail/AU7616060459/index.html"
    },
    {
     "source": "グーネット",
-    "dealer": "小島自動車　（株）ｈ．Ｔｒａｄｉｎｇ",
-    "price_man": 900.0,
-    "url": "https://www.webcg.net/feature/used/details/700920041920261103002"
-   },
-   {
-    "source": "車選び",
-    "dealer": "(株)h. Trading 【小島自動車】",
-    "price_man": 900.0,
-    "url": "https://www.kurumaerabi.com/usedcar/detail/17101-2051/"
+    "dealer": "ＳＰＯＲＴ緑　輸入車専門店",
+    "price_man": 799.8,
+    "url": "https://www.webcg.net/feature/used/details/988026122100127516006"
    }
   ]
  },
