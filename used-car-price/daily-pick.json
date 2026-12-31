@@ -1,89 +1,97 @@
 {
- "date": "2026-12-31",
- "generated_at": "2026-12-31T08:20:24+09:00",
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T06:29:23+09:00",
  "coverage": [
   {
    "source": "公式認定",
    "count": 412,
-   "prev_day": "2026-12-30",
+   "prev_day": "2026-12-31",
    "prev_count": 412,
    "status": "ok"
   },
   {
    "source": "カーセンサー",
-   "count": 785,
-   "prev_day": "2026-12-30",
-   "prev_count": 786,
+   "count": 786,
+   "prev_day": "2026-12-31",
+   "prev_count": 785,
    "status": "ok"
   },
   {
    "source": "グーネット",
-   "count": 645,
-   "prev_day": "2026-12-30",
+   "count": 630,
+   "prev_day": "2026-12-31",
    "prev_count": 645,
    "status": "ok"
   },
   {
    "source": "車選び",
    "count": 440,
-   "prev_day": "2026-12-30",
+   "prev_day": "2026-12-31",
    "prev_count": 440,
    "status": "ok"
   },
   {
    "source": "ネクステージ",
    "count": 85,
-   "prev_day": "2026-12-30",
-   "prev_count": 88,
+   "prev_day": "2026-12-31",
+   "prev_count": 85,
    "status": "ok"
   },
   {
    "source": "ガリバー",
-   "count": 21,
-   "prev_day": "2026-12-30",
+   "count": 20,
+   "prev_day": "2026-12-31",
    "prev_count": 21,
    "status": "ok"
   }
  ],
- "criteria": "110・修復歴なし・グレードS以上・支払総額780〜1020万円・白系の色を除く・離島を除く・2026-12-31 に掲載中",
+ "criteria": "110・修復歴なし・グレードS以上・支払総額780〜1020万円・白系の色を除く・離島を除く・2027-01-01 に掲載中",
  "ranking": "A4（グレード・色込み）の目安との差（%）が小さい順で、まだ紹介していない車の中の1位（紹介済みの車は出さない。1位が紹介済みの日は「1位は変わらず」と添える）",
  "pick": {
-  "vehicle_id": "carsensor:AU7616060459",
+  "vehicle_id": "carsensor:AU7401711405",
   "model_year": 2025,
   "grade": "X-DYNAMIC SE",
   "powertrain": "D350",
-  "mileage_km": 36000,
-  "color": "黒Ｍ",
-  "prefecture": "愛知県",
-  "price_total_man": 799.8,
-  "fair_a4_man": 910.3,
-  "gap_man": -110.5,
-  "gap_pct": -12.1,
-  "first_seen": "2026-12-21",
+  "mileage_km": 14000,
+  "color": "灰",
+  "prefecture": "千葉県",
+  "price_total_man": 867.7,
+  "fair_a4_man": 983.1,
+  "gap_man": -115.4,
+  "gap_pct": -11.7,
+  "first_seen": "2026-12-04",
   "history": [
    {
-    "date": "2026-12-21",
-    "price_man": 799.8
+    "date": "2026-12-04",
+    "price_man": 868.7
+   },
+   {
+    "date": "2026-12-08",
+    "price_man": 868.2
+   },
+   {
+    "date": "2026-12-29",
+    "price_man": 867.7
    }
   ],
-  "warranty": "販売店保証 1ヵ月・1,000km",
-  "ai_verdict": null,
-  "ai_reason": "",
-  "url": "https://www.carsensor.net/usedcar/detail/AU7616060459/index.html",
+  "warranty": "販売店保証 3ヵ月・3,000km",
+  "ai_verdict": "本命",
+  "ai_reason": "X-DYNAMIC SE D350、2025年・1.4万km・カルパチアングレイ・ワンオーナー（AVIX鎌ヶ谷）。アダプティブダイナミクス・黒革14ウェイ・クーラーボックス。保証3か月/3,000km。外観もきれい。 グーネット鑑定は外装4・内装5。",
+  "url": "https://www.carsensor.net/usedcar/detail/AU7401711405/index.html",
   "source": "カーセンサー",
-  "dealer": "ＳＰＯＲＴ緑 輸入車専門店",
+  "dealer": "（株）アビックスコーポレーション ＡＶＩＸ　ＩＭＰＯＲＴ　鎌ヶ谷店",
   "listings": [
    {
     "source": "カーセンサー",
-    "dealer": "ＳＰＯＲＴ緑 輸入車専門店",
-    "price_man": 799.8,
-    "url": "https://www.carsensor.net/usedcar/detail/AU7616060459/index.html"
+    "dealer": "（株）アビックスコーポレーション ＡＶＩＸ　ＩＭＰＯＲＴ　鎌ヶ谷店",
+    "price_man": 867.7,
+    "url": "https://www.carsensor.net/usedcar/detail/AU7401711405/index.html"
    },
    {
     "source": "グーネット",
-    "dealer": "ＳＰＯＲＴ緑　輸入車専門店",
-    "price_man": 799.8,
-    "url": "https://www.webcg.net/feature/used/details/988026122100127516006"
+    "dealer": "ＡＶＩＸ　ＩＭＰＯＲＴ　鎌ヶ谷店　（株）アビックスコーポレーション",
+    "price_man": 867.7,
+    "url": "https://www.webcg.net/feature/used/details/700950006030261010001"
    }
   ]
  },
@@ -97,8 +105,8 @@
   "color": "ライトゴールド",
   "prefecture": "大分県",
   "price_total_man": 938.0,
-  "fair_a4_man": 1175.7,
-  "gap_man": -237.7,
+  "fair_a4_man": 1175.1,
+  "gap_man": -237.1,
   "gap_pct": -20.2,
   "first_seen": "2026-12-10",
   "history": [
@@ -122,6 +130,6 @@
    }
   ]
  },
- "n_matched": 266,
+ "n_matched": 265,
  "status": "ok"
 }
