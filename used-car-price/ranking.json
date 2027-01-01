@@ -1,7 +1,58 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T12:38:32+09:00",
+ "generated_at": "2027-01-01T12:50:02+09:00",
  "criteria": "110・修復歴なし・グレードS以上・支払総額780〜1020万円・白系の色を除く・色名に「白」「ホワイト」を含む色（薄灰白など）を除く・グレードXを除く・離島を除く・2027-01-01 に掲載中",
+ "pick": {
+  "vehicle_id": "carsensor:AU7401711405",
+  "model_year": 2025,
+  "grade": "X-DYNAMIC SE",
+  "powertrain": "D350",
+  "mileage_km": 14000,
+  "color": "灰",
+  "prefecture": "千葉県",
+  "price_total_man": 867.7,
+  "fair_a4_man": 983.1,
+  "gap_man": -115.4,
+  "gap_pct": -11.7,
+  "first_seen": "2026-12-04",
+  "history": [
+   {
+    "date": "2026-12-04",
+    "price_man": 868.7
+   },
+   {
+    "date": "2026-12-08",
+    "price_man": 868.2
+   },
+   {
+    "date": "2026-12-29",
+    "price_man": 867.7
+   }
+  ],
+  "warranty": "販売店保証 3ヵ月・3,000km",
+  "ai_verdict": "本命",
+  "ai_reason": "X-DYNAMIC SE D350、2025年・1.4万km・カルパチアングレイ・ワンオーナー（AVIX鎌ヶ谷）。アダプティブダイナミクス・黒革14ウェイ・クーラーボックス。保証3か月/3,000km。外観もきれい。 グーネット鑑定は外装4・内装5。",
+  "url": "https://www.carsensor.net/usedcar/detail/AU7401711405/index.html",
+  "source": "カーセンサー",
+  "dealer": "（株）アビックスコーポレーション ＡＶＩＸ　ＩＭＰＯＲＴ　鎌ヶ谷店",
+  "listings": [
+   {
+    "source": "カーセンサー",
+    "dealer": "（株）アビックスコーポレーション ＡＶＩＸ　ＩＭＰＯＲＴ　鎌ヶ谷店",
+    "price_man": 867.7,
+    "url": "https://www.carsensor.net/usedcar/detail/AU7401711405/index.html",
+    "key": "carsensor:AU7401711405"
+   },
+   {
+    "source": "グーネット",
+    "dealer": "ＡＶＩＸ　ＩＭＰＯＲＴ　鎌ヶ谷店　（株）アビックスコーポレーション",
+    "price_man": 867.7,
+    "url": "https://www.webcg.net/feature/used/details/700950006030261010001",
+    "key": "goonet:700950006030261010001"
+   }
+  ]
+ },
+ "rank1_note": "1位は変わらず（2025年 X-DYNAMIC HSE D350・899.9万円・A4差 -13.8%）。紹介済みのため、未紹介の中の1位を出しています。",
  "n_matched": 214,
  "n_sold_matched": 14,
  "top": [
