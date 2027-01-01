@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T17:54:57+09:00",
+ "generated_at": "2027-01-01T18:42:18+09:00",
  "criteria": "110・修復歴なし・グレードS以上・支払総額780〜1020万円・白系の色を除く・色名に「白」「ホワイト」を含む色（薄灰白など）を除く・グレードXを除く・離島を除く・2027-01-01 に掲載中",
  "pick": {
   "vehicle_id": "carsensor:AU7401711405",
@@ -61,7 +61,7 @@
   "price_total_man": 899.9,
   "gap_pct": -13.8
  },
- "n_matched": 214,
+ "n_matched": 213,
  "n_sold_matched": 14,
  "top": [
   {
@@ -74,8 +74,8 @@
    "color": "深灰Ｍ",
    "prefecture": "埼玉県",
    "price_total_man": 899.9,
-   "fair_a4_man": 1044.0,
-   "gap_pct": -13.8,
+   "fair_a4_man": 1044.6,
+   "gap_pct": -13.9,
    "first_seen": "2026-12-23",
    "history": [
     {
@@ -123,7 +123,7 @@
    "color": "灰",
    "prefecture": "愛知県",
    "price_total_man": 900.0,
-   "fair_a4_man": 1037.6,
+   "fair_a4_man": 1037.7,
    "gap_pct": -13.3,
    "first_seen": "2026-12-04",
    "history": [
@@ -175,55 +175,6 @@
   },
   {
    "rank": 3,
-   "vehicle_id": "carsensor:AU7616060459",
-   "model_year": 2025,
-   "grade": "X-DYNAMIC SE",
-   "powertrain": "D350",
-   "mileage_km": 36000,
-   "color": "黒Ｍ",
-   "prefecture": "愛知県",
-   "price_total_man": 799.8,
-   "fair_a4_man": 913.7,
-   "gap_pct": -12.5,
-   "first_seen": "2026-12-21",
-   "history": [
-    {
-     "date": "2026-12-21",
-     "price_man": 799.8
-    }
-   ],
-   "warranty": "販売店保証 1ヵ月・1,000km",
-   "sold": false,
-   "screen": {
-    "inch": "11.4",
-    "estimated": false
-   },
-   "introduced_dates": [
-    "2026-12-31"
-   ],
-   "keys": [
-    "carsensor:AU7616060459",
-    "goonet:988026122100127516006"
-   ],
-   "is_today_pick": false,
-   "listings": [
-    {
-     "source": "カーセンサー",
-     "dealer": "ＳＰＯＲＴ緑 輸入車専門店",
-     "price_man": 799.8,
-     "url": "https://www.carsensor.net/usedcar/detail/AU7616060459/index.html"
-    },
-    {
-     "source": "グーネット",
-     "dealer": "ＳＰＯＲＴ緑　輸入車専門店",
-     "price_man": 799.8,
-     "url": "https://www.webcg.net/feature/used/details/988026122100127516006"
-    }
-   ],
-   "introduced": true
-  },
-  {
-   "rank": 4,
    "vehicle_id": "carsensor:AU7614149796",
    "model_year": 2026,
    "grade": "X-DYNAMIC SE",
@@ -232,8 +183,8 @@
    "color": "緑Ｍ",
    "prefecture": "栃木県",
    "price_total_man": 982.5,
-   "fair_a4_man": 1117.2,
-   "gap_pct": -12.1,
+   "fair_a4_man": 1121.1,
+   "gap_pct": -12.4,
    "first_seen": "2026-12-20",
    "history": [
     {
@@ -281,6 +232,55 @@
    "introduced": false
   },
   {
+   "rank": 4,
+   "vehicle_id": "carsensor:AU7616060459",
+   "model_year": 2025,
+   "grade": "X-DYNAMIC SE",
+   "powertrain": "D350",
+   "mileage_km": 36000,
+   "color": "黒Ｍ",
+   "prefecture": "愛知県",
+   "price_total_man": 799.8,
+   "fair_a4_man": 913.0,
+   "gap_pct": -12.4,
+   "first_seen": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "price_man": 799.8
+    }
+   ],
+   "warranty": "販売店保証 1ヵ月・1,000km",
+   "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": false
+   },
+   "introduced_dates": [
+    "2026-12-31"
+   ],
+   "keys": [
+    "carsensor:AU7616060459",
+    "goonet:988026122100127516006"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "カーセンサー",
+     "dealer": "ＳＰＯＲＴ緑 輸入車専門店",
+     "price_man": 799.8,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7616060459/index.html"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "ＳＰＯＲＴ緑　輸入車専門店",
+     "price_man": 799.8,
+     "url": "https://www.webcg.net/feature/used/details/988026122100127516006"
+    }
+   ],
+   "introduced": true
+  },
+  {
    "rank": 5,
    "vehicle_id": "carsensor:AU7417826557",
    "model_year": 2023,
@@ -290,7 +290,7 @@
    "color": "緑Ｍ",
    "prefecture": "奈良県",
    "price_total_man": 795.1,
-   "fair_a4_man": 902.5,
+   "fair_a4_man": 902.7,
    "gap_pct": -11.9,
    "first_seen": "2026-12-04",
    "history": [
@@ -326,6 +326,53 @@
   },
   {
    "rank": 6,
+   "vehicle_id": "carsensor:AU7630513474",
+   "model_year": 2024,
+   "grade": "X-DYNAMIC HSE",
+   "powertrain": "D300",
+   "mileage_km": 20000,
+   "color": "黒",
+   "prefecture": "神奈川県",
+   "price_total_man": 849.8,
+   "fair_a4_man": 963.4,
+   "gap_pct": -11.8,
+   "first_seen": "2026-12-26",
+   "history": [
+    {
+     "date": "2026-12-26",
+     "price_man": 849.8
+    }
+   ],
+   "warranty": "販売店保証 1ヵ月・無制限",
+   "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": true
+   },
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7630513474",
+    "goonet:700957257430261225003"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "カーセンサー",
+     "dealer": "ＷＩＬＬＮＥＸＴ　ウィルネクスト　港北インター店",
+     "price_man": 849.8,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7630513474/index.html"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "ウィルネクスト　港北インター店",
+     "price_man": 849.8,
+     "url": "https://www.webcg.net/feature/used/details/700957257430261225003"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 7,
    "vehicle_id": "landrover_approved:117082",
    "model_year": 2025,
    "grade": "その他の特別仕様車",
@@ -334,8 +381,8 @@
    "color": "Silicon Silver",
    "prefecture": "千葉県",
    "price_total_man": 1004.4,
-   "fair_a4_man": 1139.3,
-   "gap_pct": -11.8,
+   "fair_a4_man": 1138.0,
+   "gap_pct": -11.7,
    "first_seen": "2026-12-04",
    "history": [
     {
@@ -394,7 +441,7 @@
    "introduced": false
   },
   {
-   "rank": 7,
+   "rank": 8,
    "vehicle_id": "carsensor:AU7401711405",
    "model_year": 2025,
    "grade": "X-DYNAMIC SE",
@@ -403,8 +450,8 @@
    "color": "灰",
    "prefecture": "千葉県",
    "price_total_man": 867.7,
-   "fair_a4_man": 982.3,
-   "gap_pct": -11.7,
+   "fair_a4_man": 981.9,
+   "gap_pct": -11.6,
    "first_seen": "2026-12-04",
    "history": [
     {
@@ -451,53 +498,6 @@
    "introduced": true
   },
   {
-   "rank": 8,
-   "vehicle_id": "carsensor:AU7630513474",
-   "model_year": 2024,
-   "grade": "X-DYNAMIC HSE",
-   "powertrain": "D300",
-   "mileage_km": 20000,
-   "color": "黒",
-   "prefecture": "神奈川県",
-   "price_total_man": 849.8,
-   "fair_a4_man": 962.7,
-   "gap_pct": -11.7,
-   "first_seen": "2026-12-26",
-   "history": [
-    {
-     "date": "2026-12-26",
-     "price_man": 849.8
-    }
-   ],
-   "warranty": "販売店保証 1ヵ月・無制限",
-   "sold": false,
-   "screen": {
-    "inch": "11.4",
-    "estimated": true
-   },
-   "introduced_dates": [],
-   "keys": [
-    "carsensor:AU7630513474",
-    "goonet:700957257430261225003"
-   ],
-   "is_today_pick": false,
-   "listings": [
-    {
-     "source": "カーセンサー",
-     "dealer": "ＷＩＬＬＮＥＸＴ　ウィルネクスト　港北インター店",
-     "price_man": 849.8,
-     "url": "https://www.carsensor.net/usedcar/detail/AU7630513474/index.html"
-    },
-    {
-     "source": "グーネット",
-     "dealer": "ウィルネクスト　港北インター店",
-     "price_man": 849.8,
-     "url": "https://www.webcg.net/feature/used/details/700957257430261225003"
-    }
-   ],
-   "introduced": false
-  },
-  {
    "rank": 9,
    "vehicle_id": "landrover_approved:122846",
    "model_year": 2025,
@@ -507,8 +507,8 @@
    "color": "Santorini Black",
    "prefecture": "神奈川県",
    "price_total_man": 899.8,
-   "fair_a4_man": 1016.7,
-   "gap_pct": -11.5,
+   "fair_a4_man": 1015.0,
+   "gap_pct": -11.4,
    "first_seen": "2026-12-04",
    "history": [
     {
@@ -558,8 +558,8 @@
    "color": "ボラスコグレイ",
    "prefecture": "愛媛県",
    "price_total_man": 998.0,
-   "fair_a4_man": 1122.7,
-   "gap_pct": -11.1,
+   "fair_a4_man": 1124.1,
+   "gap_pct": -11.2,
    "first_seen": "2026-12-04",
    "history": [
     {
@@ -616,8 +616,8 @@
    "color": "黒Ｍ",
    "prefecture": "千葉県",
    "price_total_man": 1012.2,
-   "fair_a4_man": 1134.2,
-   "gap_pct": -10.8,
+   "fair_a4_man": 1133.3,
+   "gap_pct": -10.7,
    "first_seen": "2026-12-04",
    "history": [
     {
@@ -671,7 +671,7 @@
    "color": "サントリーニブラック",
    "prefecture": "愛知県",
    "price_total_man": 839.9,
-   "fair_a4_man": 939.3,
+   "fair_a4_man": 939.7,
    "gap_pct": -10.6,
    "first_seen": "2026-12-12",
    "history": [
@@ -746,6 +746,54 @@
   },
   {
    "rank": 13,
+   "vehicle_id": "carsensor:AU7511921810",
+   "model_year": 2024,
+   "grade": "X-DYNAMIC HSE",
+   "powertrain": "D300",
+   "mileage_km": 16000,
+   "color": "黒Ｍ",
+   "prefecture": "福岡県",
+   "price_total_man": 876.8,
+   "fair_a4_man": 977.4,
+   "gap_pct": -10.3,
+   "first_seen": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "price_man": 896.4
+    },
+    {
+     "date": "2026-12-10",
+     "price_man": 886.8
+    },
+    {
+     "date": "2026-12-16",
+     "price_man": 876.8
+    }
+   ],
+   "warranty": "なし",
+   "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": true
+   },
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7511921810"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "カーセンサー",
+     "dealer": "ベイズガレージ　メルセデス・ベンツ／ＢＭＷ正規ディーラー車専門店",
+     "price_man": 876.8,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7511921810/index.html"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 14,
    "vehicle_id": "carsensor:AU6746621500",
    "model_year": 2023,
    "grade": "イースナー エディション",
@@ -754,8 +802,8 @@
    "color": "黒Ｍ",
    "prefecture": "大阪府",
    "price_total_man": 818.8,
-   "fair_a4_man": 913.4,
-   "gap_pct": -10.4,
+   "fair_a4_man": 913.0,
+   "gap_pct": -10.3,
    "first_seen": "2026-12-04",
    "history": [
     {
@@ -799,33 +847,37 @@
    "introduced": false
   },
   {
-   "rank": 14,
-   "vehicle_id": "carsensor:AU7511921810",
+   "rank": 15,
+   "vehicle_id": "carsensor:AU7439108025",
    "model_year": 2024,
    "grade": "X-DYNAMIC HSE",
    "powertrain": "D300",
-   "mileage_km": 16000,
-   "color": "黒Ｍ",
-   "prefecture": "福岡県",
-   "price_total_man": 876.8,
-   "fair_a4_man": 976.7,
+   "mileage_km": 14000,
+   "color": "茶Ｍ",
+   "prefecture": "千葉県",
+   "price_total_man": 866.5,
+   "fair_a4_man": 964.7,
    "gap_pct": -10.2,
    "first_seen": "2026-12-04",
    "history": [
     {
      "date": "2026-12-04",
-     "price_man": 896.4
+     "price_man": 887.5
+    },
+    {
+     "date": "2026-12-08",
+     "price_man": 887.0
     },
     {
      "date": "2026-12-10",
-     "price_man": 886.8
+     "price_man": 867.0
     },
     {
-     "date": "2026-12-16",
-     "price_man": 876.8
+     "date": "2026-12-29",
+     "price_man": 866.5
     }
    ],
-   "warranty": "なし",
+   "warranty": "販売店保証 3ヵ月・3,000km",
    "sold": false,
    "screen": {
     "inch": "11.4",
@@ -833,21 +885,28 @@
    },
    "introduced_dates": [],
    "keys": [
-    "carsensor:AU7511921810"
+    "carsensor:AU7439108025",
+    "goonet:700950006030261011002"
    ],
    "is_today_pick": false,
    "listings": [
     {
      "source": "カーセンサー",
-     "dealer": "ベイズガレージ　メルセデス・ベンツ／ＢＭＷ正規ディーラー車専門店",
-     "price_man": 876.8,
-     "url": "https://www.carsensor.net/usedcar/detail/AU7511921810/index.html"
+     "dealer": "（株）アビックスコーポレーション ＡＶＩＸ　ＩＭＰＯＲＴ　鎌ヶ谷店",
+     "price_man": 866.5,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7439108025/index.html"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "ＡＶＩＸ　ＩＭＰＯＲＴ　鎌ヶ谷店　（株）アビックスコーポレーション",
+     "price_man": 866.5,
+     "url": "https://www.webcg.net/feature/used/details/700950006030261011002"
     }
    ],
    "introduced": false
   },
   {
-   "rank": 15,
+   "rank": 16,
    "vehicle_id": "carsensor:AU7407555909",
    "model_year": 2023,
    "grade": "X-DYNAMIC HSE",
@@ -856,7 +915,7 @@
    "color": "黒Ｍ",
    "prefecture": "茨城県",
    "price_total_man": 817.6,
-   "fair_a4_man": 909.6,
+   "fair_a4_man": 909.9,
    "gap_pct": -10.1,
    "first_seen": "2026-12-04",
    "history": [
@@ -924,65 +983,6 @@
    "introduced": false
   },
   {
-   "rank": 16,
-   "vehicle_id": "carsensor:AU7439108025",
-   "model_year": 2024,
-   "grade": "X-DYNAMIC HSE",
-   "powertrain": "D300",
-   "mileage_km": 14000,
-   "color": "茶Ｍ",
-   "prefecture": "千葉県",
-   "price_total_man": 866.5,
-   "fair_a4_man": 963.1,
-   "gap_pct": -10.0,
-   "first_seen": "2026-12-04",
-   "history": [
-    {
-     "date": "2026-12-04",
-     "price_man": 887.5
-    },
-    {
-     "date": "2026-12-08",
-     "price_man": 887.0
-    },
-    {
-     "date": "2026-12-10",
-     "price_man": 867.0
-    },
-    {
-     "date": "2026-12-29",
-     "price_man": 866.5
-    }
-   ],
-   "warranty": "販売店保証 3ヵ月・3,000km",
-   "sold": false,
-   "screen": {
-    "inch": "11.4",
-    "estimated": true
-   },
-   "introduced_dates": [],
-   "keys": [
-    "carsensor:AU7439108025",
-    "goonet:700950006030261011002"
-   ],
-   "is_today_pick": false,
-   "listings": [
-    {
-     "source": "カーセンサー",
-     "dealer": "（株）アビックスコーポレーション ＡＶＩＸ　ＩＭＰＯＲＴ　鎌ヶ谷店",
-     "price_man": 866.5,
-     "url": "https://www.carsensor.net/usedcar/detail/AU7439108025/index.html"
-    },
-    {
-     "source": "グーネット",
-     "dealer": "ＡＶＩＸ　ＩＭＰＯＲＴ　鎌ヶ谷店　（株）アビックスコーポレーション",
-     "price_man": 866.5,
-     "url": "https://www.webcg.net/feature/used/details/700950006030261011002"
-    }
-   ],
-   "introduced": false
-  },
-  {
    "rank": 17,
    "vehicle_id": "carsensor:AU7549886402",
    "model_year": 2025,
@@ -992,8 +992,8 @@
    "color": "黒Ｍ",
    "prefecture": "神奈川県",
    "price_total_man": 910.0,
-   "fair_a4_man": 1010.9,
-   "gap_pct": -10.0,
+   "fair_a4_man": 1010.1,
+   "gap_pct": -9.9,
    "first_seen": "2026-12-04",
    "history": [
     {
@@ -1035,53 +1035,6 @@
   },
   {
    "rank": 18,
-   "vehicle_id": "carsensor:AU7284186457",
-   "model_year": 2025,
-   "grade": "その他の特別仕様車",
-   "powertrain": null,
-   "mileage_km": 10000,
-   "color": "銀Ｍ",
-   "prefecture": "東京都",
-   "price_total_man": 930.0,
-   "fair_a4_man": 1029.8,
-   "gap_pct": -9.7,
-   "first_seen": "2026-12-04",
-   "history": [
-    {
-     "date": "2026-12-04",
-     "price_man": 930.0
-    }
-   ],
-   "warranty": "販売店保証 2028年3月・100,000km",
-   "sold": false,
-   "screen": {
-    "inch": "11.4",
-    "estimated": true
-   },
-   "introduced_dates": [],
-   "keys": [
-    "carsensor:AU7284186457",
-    "kurumaerabi:40028698-8683655"
-   ],
-   "is_today_pick": false,
-   "listings": [
-    {
-     "source": "カーセンサー",
-     "dealer": "アップル　青梅店",
-     "price_man": 930.0,
-     "url": "https://www.carsensor.net/usedcar/detail/AU7284186457/index.html"
-    },
-    {
-     "source": "車選び",
-     "dealer": "アップル 青梅店",
-     "price_man": 930.0,
-     "url": "https://www.kurumaerabi.com/usedcar/detail/40028698-8683655/"
-    }
-   ],
-   "introduced": false
-  },
-  {
-   "rank": 19,
    "vehicle_id": "carsensor:AU7534507300",
    "model_year": 2023,
    "grade": "X-DYNAMIC HSE",
@@ -1090,7 +1043,7 @@
    "color": "黒Ｍ",
    "prefecture": "千葉県",
    "price_total_man": 798.7,
-   "fair_a4_man": 883.4,
+   "fair_a4_man": 883.6,
    "gap_pct": -9.6,
    "first_seen": "2026-12-04",
    "history": [
@@ -1146,6 +1099,53 @@
    "introduced": false
   },
   {
+   "rank": 19,
+   "vehicle_id": "carsensor:AU7284186457",
+   "model_year": 2025,
+   "grade": "その他の特別仕様車",
+   "powertrain": null,
+   "mileage_km": 10000,
+   "color": "銀Ｍ",
+   "prefecture": "東京都",
+   "price_total_man": 930.0,
+   "fair_a4_man": 1028.9,
+   "gap_pct": -9.6,
+   "first_seen": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "price_man": 930.0
+    }
+   ],
+   "warranty": "販売店保証 2028年3月・100,000km",
+   "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": true
+   },
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7284186457",
+    "kurumaerabi:40028698-8683655"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "カーセンサー",
+     "dealer": "アップル　青梅店",
+     "price_man": 930.0,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7284186457/index.html"
+    },
+    {
+     "source": "車選び",
+     "dealer": "アップル 青梅店",
+     "price_man": 930.0,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/40028698-8683655/"
+    }
+   ],
+   "introduced": false
+  },
+  {
    "rank": 20,
    "vehicle_id": "carsensor:AU7225576195",
    "model_year": 2023,
@@ -1155,7 +1155,7 @@
    "color": "黒Ｍ",
    "prefecture": "神奈川県",
    "price_total_man": 835.6,
-   "fair_a4_man": 923.0,
+   "fair_a4_man": 923.2,
    "gap_pct": -9.5,
    "first_seen": "2026-12-04",
    "history": [
@@ -1202,6 +1202,60 @@
   },
   {
    "rank": 21,
+   "vehicle_id": "carsensor:AU7567670996",
+   "model_year": 2025,
+   "grade": "X-DYNAMIC HSE",
+   "powertrain": "D350",
+   "mileage_km": 4000,
+   "color": "深灰Ｍ",
+   "prefecture": "神奈川県",
+   "price_total_man": 985.8,
+   "fair_a4_man": 1086.7,
+   "gap_pct": -9.3,
+   "first_seen": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "price_man": 985.8
+    }
+   ],
+   "warranty": "販売店保証 1ヵ月・無制限",
+   "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": true
+   },
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7567670996",
+    "goonet:941026120200504367003",
+    "gulliver:55821384"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "カーセンサー",
+     "dealer": "ガリバー １６号相模大野店",
+     "price_man": 985.8,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7567670996/index.html"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "ガリバー１６号相模大野店（株）ＩＤＯＭ",
+     "price_man": 985.8,
+     "url": "https://www.webcg.net/feature/used/details/941026120200504367003"
+    },
+    {
+     "source": "ガリバー",
+     "dealer": "ガリバー16号相模大野店",
+     "price_man": 985.8,
+     "url": "https://221616.com/search/landrover/defender/detail_55821384/"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 22,
    "vehicle_id": "landrover_approved:122350",
    "model_year": 2025,
    "grade": "X-DYNAMIC SE",
@@ -1210,7 +1264,7 @@
    "color": "パンゲアグリーン",
    "prefecture": "栃木県",
    "price_total_man": 972.5,
-   "fair_a4_man": 1072.0,
+   "fair_a4_man": 1072.5,
    "gap_pct": -9.3,
    "first_seen": "2026-12-04",
    "history": [
@@ -1274,7 +1328,7 @@
    "introduced": false
   },
   {
-   "rank": 22,
+   "rank": 23,
    "vehicle_id": "landrover_approved:92030",
    "model_year": 2025,
    "grade": "S",
@@ -1283,8 +1337,8 @@
    "color": "サントリーニブラック",
    "prefecture": "広島県",
    "price_total_man": 815.2,
-   "fair_a4_man": 898.8,
-   "gap_pct": -9.3,
+   "fair_a4_man": 897.7,
+   "gap_pct": -9.2,
    "first_seen": "2026-12-04",
    "history": [
     {
@@ -1339,61 +1393,87 @@
    "introduced": false
   },
   {
-   "rank": 23,
-   "vehicle_id": "carsensor:AU7567670996",
-   "model_year": 2025,
-   "grade": "X-DYNAMIC HSE",
+   "rank": 24,
+   "vehicle_id": "landrover_approved:123074",
+   "model_year": 2026,
+   "grade": "S",
    "powertrain": "D350",
-   "mileage_km": 4000,
-   "color": "深灰Ｍ",
-   "prefecture": "神奈川県",
-   "price_total_man": 985.8,
-   "fair_a4_man": 1086.1,
-   "gap_pct": -9.2,
-   "first_seen": "2026-12-04",
+   "mileage_km": 20,
+   "color": "カルパチアングレイ",
+   "prefecture": "群馬県",
+   "price_total_man": 908.0,
+   "fair_a4_man": 995.5,
+   "gap_pct": -8.8,
+   "first_seen": "2026-12-10",
    "history": [
     {
-     "date": "2026-12-04",
-     "price_man": 985.8
+     "date": "2026-12-10",
+     "price_man": 908.0
     }
    ],
-   "warranty": "販売店保証 1ヵ月・無制限",
+   "warranty": "認定中古車保証 2年・距離無制限",
    "sold": false,
    "screen": {
-    "inch": "11.4",
-    "estimated": true
+    "inch": "13.1",
+    "estimated": false
    },
    "introduced_dates": [],
    "keys": [
-    "carsensor:AU7567670996",
-    "goonet:941026120200504367003",
-    "gulliver:55821384"
+    "landrover_approved:123074"
    ],
    "is_today_pick": false,
    "listings": [
     {
-     "source": "カーセンサー",
-     "dealer": "ガリバー １６号相模大野店",
-     "price_man": 985.8,
-     "url": "https://www.carsensor.net/usedcar/detail/AU7567670996/index.html"
-    },
-    {
-     "source": "グーネット",
-     "dealer": "ガリバー１６号相模大野店（株）ＩＤＯＭ",
-     "price_man": 985.8,
-     "url": "https://www.webcg.net/feature/used/details/941026120200504367003"
-    },
-    {
-     "source": "ガリバー",
-     "dealer": "ガリバー16号相模大野店",
-     "price_man": 985.8,
-     "url": "https://221616.com/search/landrover/defender/detail_55821384/"
+     "source": "公式認定",
+     "dealer": "ジャガー・ランドローバー前橋 - JAGUAR LAND ROVER MAEBASHI",
+     "price_man": 908.0,
+     "url": "https://osa.landrover.co.jp/showroom/approved-defender-110-2025-d350-at-123074"
     }
    ],
    "introduced": false
   },
   {
-   "rank": 24,
+   "rank": 25,
+   "vehicle_id": "carsensor:AU7590776338",
+   "model_year": 2024,
+   "grade": "SE",
+   "powertrain": "P300",
+   "mileage_km": 11000,
+   "color": "深灰Ｍ",
+   "prefecture": "東京都",
+   "price_total_man": 824.8,
+   "fair_a4_man": 904.7,
+   "gap_pct": -8.8,
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "price_man": 824.8
+    }
+   ],
+   "warranty": "ディーラー保証 2年・無制限",
+   "sold": false,
+   "screen": {
+    "inch": "10",
+    "estimated": true
+   },
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7590776338"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "カーセンサー",
+     "dealer": "ウイルプラスエンハンス（株） ジャガー・ランドローバー・アプルーブド世田谷",
+     "price_man": 824.8,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7590776338/index.html"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 26,
    "vehicle_id": "landrover_approved:124278",
    "model_year": 2025,
    "grade": "S",
@@ -1402,8 +1482,8 @@
    "color": "カルパチアングレイ",
    "prefecture": "三重県",
    "price_total_man": 794.9,
-   "fair_a4_man": 872.3,
-   "gap_pct": -8.9,
+   "fair_a4_man": 872.0,
+   "gap_pct": -8.8,
    "first_seen": "2026-12-22",
    "history": [
     {
@@ -1469,7 +1549,61 @@
    "introduced": false
   },
   {
-   "rank": 25,
+   "rank": 27,
+   "vehicle_id": "carsensor:AU7415683202",
+   "model_year": 2023,
+   "grade": "イースナー エディション",
+   "powertrain": "D300",
+   "mileage_km": 18000,
+   "color": "灰Ｍ",
+   "prefecture": "北海道",
+   "price_total_man": 827.0,
+   "fair_a4_man": 906.1,
+   "gap_pct": -8.7,
+   "first_seen": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "price_man": 827.0
+    }
+   ],
+   "warranty": "販売店保証 1ヵ月・無制限",
+   "sold": false,
+   "screen": {
+    "inch": "10",
+    "estimated": true
+   },
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7415683202",
+    "goonet:700030183230261009001",
+    "kurumaerabi:40033845-9038719"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "カーセンサー",
+     "dealer": "ＭＩＤ．α　ＧＲＯＵＰ ＭＩＤ　Ｃａｒｓ　Ａｓａｈｉｋａｗａ／（株）ＭＩＤ北海道",
+     "price_man": 827.0,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7415683202/index.html"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "ＭＩＤ　ｃａｒｓ　ａｓａｈｉｋａｗａ",
+     "price_man": 827.0,
+     "url": "https://www.webcg.net/feature/used/details/700030183230261009001"
+    },
+    {
+     "source": "車選び",
+     "dealer": "MID.α GROUP MID Cars Asahikawa/(株)MID北海道",
+     "price_man": 827.0,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/40033845-9038719/"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 28,
    "vehicle_id": "landrover_approved:99450",
    "model_year": 2025,
    "grade": "S",
@@ -1478,8 +1612,8 @@
    "color": "サントリーニブラック",
    "prefecture": "愛知県",
    "price_total_man": 794.9,
-   "fair_a4_man": 872.0,
-   "gap_pct": -8.8,
+   "fair_a4_man": 871.0,
+   "gap_pct": -8.7,
    "first_seen": "2026-12-04",
    "history": [
     {
@@ -1556,140 +1690,6 @@
    "introduced": false
   },
   {
-   "rank": 26,
-   "vehicle_id": "landrover_approved:123074",
-   "model_year": 2026,
-   "grade": "S",
-   "powertrain": "D350",
-   "mileage_km": 20,
-   "color": "カルパチアングレイ",
-   "prefecture": "群馬県",
-   "price_total_man": 908.0,
-   "fair_a4_man": 995.2,
-   "gap_pct": -8.8,
-   "first_seen": "2026-12-10",
-   "history": [
-    {
-     "date": "2026-12-10",
-     "price_man": 908.0
-    }
-   ],
-   "warranty": "認定中古車保証 2年・距離無制限",
-   "sold": false,
-   "screen": {
-    "inch": "13.1",
-    "estimated": false
-   },
-   "introduced_dates": [],
-   "keys": [
-    "landrover_approved:123074"
-   ],
-   "is_today_pick": false,
-   "listings": [
-    {
-     "source": "公式認定",
-     "dealer": "ジャガー・ランドローバー前橋 - JAGUAR LAND ROVER MAEBASHI",
-     "price_man": 908.0,
-     "url": "https://osa.landrover.co.jp/showroom/approved-defender-110-2025-d350-at-123074"
-    }
-   ],
-   "introduced": false
-  },
-  {
-   "rank": 27,
-   "vehicle_id": "carsensor:AU7415683202",
-   "model_year": 2023,
-   "grade": "イースナー エディション",
-   "powertrain": "D300",
-   "mileage_km": 18000,
-   "color": "灰Ｍ",
-   "prefecture": "北海道",
-   "price_total_man": 827.0,
-   "fair_a4_man": 906.0,
-   "gap_pct": -8.7,
-   "first_seen": "2026-12-04",
-   "history": [
-    {
-     "date": "2026-12-04",
-     "price_man": 827.0
-    }
-   ],
-   "warranty": "販売店保証 1ヵ月・無制限",
-   "sold": false,
-   "screen": {
-    "inch": "10",
-    "estimated": true
-   },
-   "introduced_dates": [],
-   "keys": [
-    "carsensor:AU7415683202",
-    "goonet:700030183230261009001",
-    "kurumaerabi:40033845-9038719"
-   ],
-   "is_today_pick": false,
-   "listings": [
-    {
-     "source": "カーセンサー",
-     "dealer": "ＭＩＤ．α　ＧＲＯＵＰ ＭＩＤ　Ｃａｒｓ　Ａｓａｈｉｋａｗａ／（株）ＭＩＤ北海道",
-     "price_man": 827.0,
-     "url": "https://www.carsensor.net/usedcar/detail/AU7415683202/index.html"
-    },
-    {
-     "source": "グーネット",
-     "dealer": "ＭＩＤ　ｃａｒｓ　ａｓａｈｉｋａｗａ",
-     "price_man": 827.0,
-     "url": "https://www.webcg.net/feature/used/details/700030183230261009001"
-    },
-    {
-     "source": "車選び",
-     "dealer": "MID.α GROUP MID Cars Asahikawa/(株)MID北海道",
-     "price_man": 827.0,
-     "url": "https://www.kurumaerabi.com/usedcar/detail/40033845-9038719/"
-    }
-   ],
-   "introduced": false
-  },
-  {
-   "rank": 28,
-   "vehicle_id": "carsensor:AU7590776338",
-   "model_year": 2024,
-   "grade": "SE",
-   "powertrain": "P300",
-   "mileage_km": 11000,
-   "color": "深灰Ｍ",
-   "prefecture": "東京都",
-   "price_total_man": 824.8,
-   "fair_a4_man": 903.0,
-   "gap_pct": -8.7,
-   "first_seen": "2026-12-11",
-   "history": [
-    {
-     "date": "2026-12-11",
-     "price_man": 824.8
-    }
-   ],
-   "warranty": "ディーラー保証 2年・無制限",
-   "sold": false,
-   "screen": {
-    "inch": "10",
-    "estimated": true
-   },
-   "introduced_dates": [],
-   "keys": [
-    "carsensor:AU7590776338"
-   ],
-   "is_today_pick": false,
-   "listings": [
-    {
-     "source": "カーセンサー",
-     "dealer": "ウイルプラスエンハンス（株） ジャガー・ランドローバー・アプルーブド世田谷",
-     "price_man": 824.8,
-     "url": "https://www.carsensor.net/usedcar/detail/AU7590776338/index.html"
-    }
-   ],
-   "introduced": false
-  },
-  {
    "rank": 29,
    "vehicle_id": "carsensor:AU7442174201",
    "model_year": 2023,
@@ -1699,7 +1699,7 @@
    "color": "深灰Ｍ",
    "prefecture": "神奈川県",
    "price_total_man": 829.7,
-   "fair_a4_man": 906.3,
+   "fair_a4_man": 906.9,
    "gap_pct": -8.5,
    "first_seen": "2026-12-04",
    "history": [
@@ -1750,8 +1750,8 @@
    "color": "アイガーグレイ",
    "prefecture": "広島県",
    "price_total_man": 884.9,
-   "fair_a4_man": 965.8,
-   "gap_pct": -8.4,
+   "fair_a4_man": 966.7,
+   "gap_pct": -8.5,
    "first_seen": "2026-12-04",
    "history": [
     {
@@ -1819,7 +1819,7 @@
    "color": "黒Ｍ",
    "prefecture": "山形県",
    "price_total_man": 824.8,
-   "fair_a4_man": 899.5,
+   "fair_a4_man": 899.7,
    "gap_pct": -8.3,
    "first_seen": "2026-12-04",
    "history": [
@@ -1884,7 +1884,7 @@
    "color": "シリコンシルバー",
    "prefecture": "茨城県",
    "price_total_man": 863.2,
-   "fair_a4_man": 940.0,
+   "fair_a4_man": 940.4,
    "gap_pct": -8.2,
    "first_seen": "2026-12-04",
    "history": [
@@ -1938,7 +1938,7 @@
    "color": "ゴンドワナストーン",
    "prefecture": "群馬県",
    "price_total_man": 978.0,
-   "fair_a4_man": 1065.4,
+   "fair_a4_man": 1065.7,
    "gap_pct": -8.2,
    "first_seen": "2026-12-28",
    "history": [
@@ -1985,8 +1985,8 @@
    "color": "シリコンシルバー",
    "prefecture": "静岡県",
    "price_total_man": 794.0,
-   "fair_a4_man": 863.4,
-   "gap_pct": -8.0,
+   "fair_a4_man": 862.4,
+   "gap_pct": -7.9,
    "first_seen": "2026-12-17",
    "history": [
     {
@@ -2046,60 +2046,6 @@
   },
   {
    "rank": 35,
-   "vehicle_id": "carsensor:AU7327941192",
-   "model_year": 2023,
-   "grade": "イースナー エディション",
-   "powertrain": "D300",
-   "mileage_km": 10000,
-   "color": "黒濃",
-   "prefecture": "北海道",
-   "price_total_man": 865.0,
-   "fair_a4_man": 939.0,
-   "gap_pct": -7.9,
-   "first_seen": "2026-12-04",
-   "history": [
-    {
-     "date": "2026-12-04",
-     "price_man": 865.0
-    }
-   ],
-   "warranty": "販売店保証 1ヵ月・無制限",
-   "sold": false,
-   "screen": {
-    "inch": "10",
-    "estimated": true
-   },
-   "introduced_dates": [],
-   "keys": [
-    "carsensor:AU7327941192",
-    "goonet:700030183230260828001",
-    "kurumaerabi:40033845-9037605"
-   ],
-   "is_today_pick": false,
-   "listings": [
-    {
-     "source": "カーセンサー",
-     "dealer": "ＭＩＤ．α　ＧＲＯＵＰ ＭＩＤ　Ｃａｒｓ　Ａｓａｈｉｋａｗａ／（株）ＭＩＤ北海道",
-     "price_man": 865.0,
-     "url": "https://www.carsensor.net/usedcar/detail/AU7327941192/index.html"
-    },
-    {
-     "source": "グーネット",
-     "dealer": "ＭＩＤ　ｃａｒｓ　ａｓａｈｉｋａｗａ",
-     "price_man": 865.0,
-     "url": "https://www.webcg.net/feature/used/details/700030183230260828001"
-    },
-    {
-     "source": "車選び",
-     "dealer": "MID.α GROUP MID Cars Asahikawa/(株)MID北海道",
-     "price_man": 865.0,
-     "url": "https://www.kurumaerabi.com/usedcar/detail/40033845-9037605/"
-    }
-   ],
-   "introduced": false
-  },
-  {
-   "rank": 36,
    "vehicle_id": "carsensor:AU7616229618",
    "model_year": 2025,
    "grade": "S",
@@ -2108,7 +2054,7 @@
    "color": "茶Ｍ",
    "prefecture": "東京都",
    "price_total_man": 810.5,
-   "fair_a4_man": 879.8,
+   "fair_a4_man": 880.2,
    "gap_pct": -7.9,
    "first_seen": "2026-12-21",
    "history": [
@@ -2153,6 +2099,60 @@
    "introduced": false
   },
   {
+   "rank": 36,
+   "vehicle_id": "carsensor:AU7327941192",
+   "model_year": 2023,
+   "grade": "イースナー エディション",
+   "powertrain": "D300",
+   "mileage_km": 10000,
+   "color": "黒濃",
+   "prefecture": "北海道",
+   "price_total_man": 865.0,
+   "fair_a4_man": 938.7,
+   "gap_pct": -7.8,
+   "first_seen": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "price_man": 865.0
+    }
+   ],
+   "warranty": "販売店保証 1ヵ月・無制限",
+   "sold": false,
+   "screen": {
+    "inch": "10",
+    "estimated": true
+   },
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7327941192",
+    "goonet:700030183230260828001",
+    "kurumaerabi:40033845-9037605"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "カーセンサー",
+     "dealer": "ＭＩＤ．α　ＧＲＯＵＰ ＭＩＤ　Ｃａｒｓ　Ａｓａｈｉｋａｗａ／（株）ＭＩＤ北海道",
+     "price_man": 865.0,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7327941192/index.html"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "ＭＩＤ　ｃａｒｓ　ａｓａｈｉｋａｗａ",
+     "price_man": 865.0,
+     "url": "https://www.webcg.net/feature/used/details/700030183230260828001"
+    },
+    {
+     "source": "車選び",
+     "dealer": "MID.α GROUP MID Cars Asahikawa/(株)MID北海道",
+     "price_man": 865.0,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/40033845-9037605/"
+    }
+   ],
+   "introduced": false
+  },
+  {
    "rank": 37,
    "vehicle_id": "carsensor:AU7037137272",
    "model_year": 2023,
@@ -2162,7 +2162,7 @@
    "color": "茶Ｍ",
    "prefecture": "愛知県",
    "price_total_man": 819.0,
-   "fair_a4_man": 888.1,
+   "fair_a4_man": 888.3,
    "gap_pct": -7.8,
    "first_seen": "2026-12-04",
    "history": [
@@ -2209,7 +2209,7 @@
    "color": "サントリーニブラック",
    "prefecture": "愛知県",
    "price_total_man": 839.4,
-   "fair_a4_man": 909.7,
+   "fair_a4_man": 909.9,
    "gap_pct": -7.7,
    "first_seen": "2026-12-04",
    "history": [
@@ -2289,8 +2289,8 @@
    "color": "黒",
    "prefecture": "兵庫県",
    "price_total_man": 801.3,
-   "fair_a4_man": 867.8,
-   "gap_pct": -7.7,
+   "fair_a4_man": 866.4,
+   "gap_pct": -7.5,
    "first_seen": "2026-12-13",
    "history": [
     {
@@ -2340,8 +2340,8 @@
    "color": "灰Ｍ",
    "prefecture": "神奈川県",
    "price_total_man": 812.3,
-   "fair_a4_man": 877.8,
-   "gap_pct": -7.5,
+   "fair_a4_man": 877.7,
+   "gap_pct": -7.4,
    "first_seen": "2026-12-15",
    "history": [
     {
@@ -2384,6 +2384,53 @@
   },
   {
    "rank": 41,
+   "vehicle_id": "carsensor:AU7616062514",
+   "model_year": 2023,
+   "grade": "X-DYNAMIC HSE",
+   "powertrain": "D300",
+   "mileage_km": 42000,
+   "color": "黒Ｍ",
+   "prefecture": "兵庫県",
+   "price_total_man": 789.9,
+   "fair_a4_man": 851.7,
+   "gap_pct": -7.3,
+   "first_seen": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "price_man": 789.9
+    }
+   ],
+   "warranty": "販売店保証 1ヵ月・1,000km",
+   "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": true
+   },
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7616062514",
+    "goonet:700973100230261220004"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "カーセンサー",
+     "dealer": "買取専門店　株式会社エスエスオート",
+     "price_man": 789.9,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7616062514/index.html"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "買取専門店　株式会社エスエスオート",
+     "price_man": 789.9,
+     "url": "https://www.webcg.net/feature/used/details/700973100230261220004"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 42,
    "vehicle_id": "carsensor:AU7505091288",
    "model_year": 2021,
    "grade": "トロフィー エディション",
@@ -2392,8 +2439,8 @@
    "color": "黒Ｍ",
    "prefecture": "千葉県",
    "price_total_man": 803.8,
-   "fair_a4_man": 867.0,
-   "gap_pct": -7.3,
+   "fair_a4_man": 865.7,
+   "gap_pct": -7.1,
    "first_seen": "2026-12-04",
    "history": [
     {
@@ -2452,53 +2499,6 @@
    "introduced": false
   },
   {
-   "rank": 42,
-   "vehicle_id": "carsensor:AU7616062514",
-   "model_year": 2023,
-   "grade": "X-DYNAMIC HSE",
-   "powertrain": "D300",
-   "mileage_km": 42000,
-   "color": "黒Ｍ",
-   "prefecture": "兵庫県",
-   "price_total_man": 789.9,
-   "fair_a4_man": 851.6,
-   "gap_pct": -7.2,
-   "first_seen": "2026-12-21",
-   "history": [
-    {
-     "date": "2026-12-21",
-     "price_man": 789.9
-    }
-   ],
-   "warranty": "販売店保証 1ヵ月・1,000km",
-   "sold": false,
-   "screen": {
-    "inch": "11.4",
-    "estimated": true
-   },
-   "introduced_dates": [],
-   "keys": [
-    "carsensor:AU7616062514",
-    "goonet:700973100230261220004"
-   ],
-   "is_today_pick": false,
-   "listings": [
-    {
-     "source": "カーセンサー",
-     "dealer": "買取専門店　株式会社エスエスオート",
-     "price_man": 789.9,
-     "url": "https://www.carsensor.net/usedcar/detail/AU7616062514/index.html"
-    },
-    {
-     "source": "グーネット",
-     "dealer": "買取専門店　株式会社エスエスオート",
-     "price_man": 789.9,
-     "url": "https://www.webcg.net/feature/used/details/700973100230261220004"
-    }
-   ],
-   "introduced": false
-  },
-  {
    "rank": 43,
    "vehicle_id": "landrover_approved:112146",
    "model_year": 2023,
@@ -2508,7 +2508,7 @@
    "color": "Santorini Black",
    "prefecture": "大阪府",
    "price_total_man": 829.9,
-   "fair_a4_man": 893.3,
+   "fair_a4_man": 892.9,
    "gap_pct": -7.1,
    "first_seen": "2026-12-04",
    "history": [
@@ -2552,8 +2552,8 @@
    "color": "シリコンシルバー",
    "prefecture": "愛知県",
    "price_total_man": 866.6,
-   "fair_a4_man": 932.2,
-   "gap_pct": -7.0,
+   "fair_a4_man": 931.3,
+   "gap_pct": -6.9,
    "first_seen": "2026-12-04",
    "history": [
     {
@@ -2635,8 +2635,8 @@
    "color": "灰",
    "prefecture": "奈良県",
    "price_total_man": 889.0,
-   "fair_a4_man": 953.8,
-   "gap_pct": -6.8,
+   "fair_a4_man": 954.5,
+   "gap_pct": -6.9,
    "first_seen": "2026-12-22",
    "history": [
     {
@@ -2679,7 +2679,7 @@
    "color": "サントリーニブラック",
    "prefecture": "福岡県",
    "price_total_man": 950.2,
-   "fair_a4_man": 1018.4,
+   "fair_a4_man": 1018.9,
    "gap_pct": -6.7,
    "first_seen": "2026-12-04",
    "history": [
@@ -2725,6 +2725,78 @@
   },
   {
    "rank": 47,
+   "vehicle_id": "carsensor:AU7619970215",
+   "model_year": 2024,
+   "grade": "X-DYNAMIC HSE",
+   "powertrain": "D300",
+   "mileage_km": 14000,
+   "color": "濃灰Ｍ",
+   "prefecture": "愛知県",
+   "price_total_man": 909.4,
+   "fair_a4_man": 972.2,
+   "gap_pct": -6.5,
+   "first_seen": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "price_man": 909.9
+    },
+    {
+     "date": "2026-12-23",
+     "price_man": 909.4
+    }
+   ],
+   "warranty": "24ヶ月・走行無制限",
+   "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": true
+   },
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7619970215",
+    "goonet:965026122300207980001",
+    "kurumaerabi:40032261-1545095",
+    "kurumaerabi:40032839-9048022",
+    "nextage:5482331"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "グーネット",
+     "dealer": "ジャガー・ランドローバー　天白",
+     "price_man": 909.4,
+     "url": "https://www.webcg.net/feature/used/details/965026122300207980001"
+    },
+    {
+     "source": "車選び",
+     "dealer": "ボルボ・カー鎌倉",
+     "price_man": 909.4,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/40032261-1545095/"
+    },
+    {
+     "source": "ネクステージ",
+     "dealer": "ジャガー・ランドローバー 天白",
+     "price_man": 909.4,
+     "url": "https://www.nextage.jp/stockcar/land_rover/defender/3ca-le72wcb/5482331/"
+    },
+    {
+     "source": "カーセンサー",
+     "dealer": "ジャガー・ランドローバー 天白",
+     "price_man": 909.4,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7619970215/index.html"
+    },
+    {
+     "source": "車選び",
+     "dealer": "ジャガー・ランドローバー 天白",
+     "price_man": 909.4,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/40032839-9048022/"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 48,
    "vehicle_id": "landrover_approved:116723",
    "model_year": 2025,
    "grade": "X-DYNAMIC SE",
@@ -2733,8 +2805,8 @@
    "color": "カルパチアングレイ",
    "prefecture": "大阪府",
    "price_total_man": 969.9,
-   "fair_a4_man": 1036.4,
-   "gap_pct": -6.4,
+   "fair_a4_man": 1035.0,
+   "gap_pct": -6.3,
    "first_seen": "2026-12-04",
    "history": [
     {
@@ -2807,7 +2879,7 @@
    "introduced": false
   },
   {
-   "rank": 48,
+   "rank": 49,
    "vehicle_id": "landrover_approved:106509",
    "model_year": 2025,
    "grade": "S",
@@ -2816,8 +2888,8 @@
    "color": "サントリーニブラック",
    "prefecture": "鹿児島県",
    "price_total_man": 853.3,
-   "fair_a4_man": 912.1,
-   "gap_pct": -6.4,
+   "fair_a4_man": 910.7,
+   "gap_pct": -6.3,
    "first_seen": "2026-12-04",
    "history": [
     {
@@ -2861,94 +2933,29 @@
    "introduced": false
   },
   {
-   "rank": 49,
-   "vehicle_id": "landrover_approved:105883",
-   "model_year": 2025,
-   "grade": "S",
-   "powertrain": "D350",
-   "mileage_km": 99,
-   "color": "サントリーニブラック",
-   "prefecture": "東京都",
-   "price_total_man": 871.0,
-   "fair_a4_man": 928.6,
+   "rank": 50,
+   "vehicle_id": "carsensor:AU7162513164",
+   "model_year": 2024,
+   "grade": "X-DYNAMIC HSE",
+   "powertrain": "D300",
+   "mileage_km": 40000,
+   "color": "黒",
+   "prefecture": "福岡県",
+   "price_total_man": 839.6,
+   "fair_a4_man": 895.1,
    "gap_pct": -6.2,
    "first_seen": "2026-12-04",
    "history": [
     {
      "date": "2026-12-04",
-     "price_man": 971.0
+     "price_man": 859.6
     },
     {
-     "date": "2026-12-29",
-     "price_man": 871.0
+     "date": "2026-12-25",
+     "price_man": 839.6
     }
    ],
-   "warranty": "ディーラー保証 2年・無制限",
-   "sold": false,
-   "screen": {
-    "inch": "11.4",
-    "estimated": false
-   },
-   "introduced_dates": [],
-   "keys": [
-    "carsensor:AU7175155138",
-    "goonet:700950015230260716004",
-    "kurumaerabi:40033806-9036694",
-    "landrover_approved:105883"
-   ],
-   "is_today_pick": false,
-   "listings": [
-    {
-     "source": "公式認定",
-     "dealer": "ジャガー・ランドローバー東京ベイ有明 - JAGUAR LAND ROVER TOKYO BAY ARIAKE",
-     "price_man": 871.0,
-     "url": "https://osa.landrover.co.jp/showroom/approved-defender-110-2025-d350-at-105883"
-    },
-    {
-     "source": "カーセンサー",
-     "dealer": "ジャガー・ランドローバー東京ベイ有明",
-     "price_man": 871.0,
-     "url": "https://www.carsensor.net/usedcar/detail/AU7175155138/index.html"
-    },
-    {
-     "source": "グーネット",
-     "dealer": "ジャガー・ランドローバー東京ベイ有明",
-     "price_man": 871.0,
-     "url": "https://www.webcg.net/feature/used/details/700950015230260716004"
-    },
-    {
-     "source": "車選び",
-     "dealer": "ジャガー・ランドローバー東京ベイ有明",
-     "price_man": 871.0,
-     "url": "https://www.kurumaerabi.com/usedcar/detail/40033806-9036694/"
-    }
-   ],
-   "introduced": false
-  },
-  {
-   "rank": 50,
-   "vehicle_id": "carsensor:AU7619970215",
-   "model_year": 2024,
-   "grade": "X-DYNAMIC HSE",
-   "powertrain": "D300",
-   "mileage_km": 14000,
-   "color": "濃灰Ｍ",
-   "prefecture": "愛知県",
-   "price_total_man": 909.4,
-   "fair_a4_man": 969.6,
-   "gap_pct": -6.2,
-   "first_seen": "2026-12-22",
-   "history": [
-    {
-     "date": "2026-12-22",
-     "price_man": 909.9
-    },
-    {
-     "date": "2026-12-23",
-     "price_man": 909.4
-    }
-   ],
-   "warranty": "24ヶ月・走行無制限",
+   "warranty": "販売店保証 1ヵ月・1,000km",
    "sold": false,
    "screen": {
     "inch": "11.4",
@@ -2956,43 +2963,29 @@
    },
    "introduced_dates": [],
    "keys": [
-    "carsensor:AU7619970215",
-    "goonet:965026122300207980001",
-    "kurumaerabi:40032261-1545095",
-    "kurumaerabi:40032839-9048022",
-    "nextage:5482331"
+    "carsensor:AU7162513164",
+    "goonet:700080365430261111001",
+    "kurumaerabi:20002279-352"
    ],
    "is_today_pick": false,
    "listings": [
     {
-     "source": "グーネット",
-     "dealer": "ジャガー・ランドローバー　天白",
-     "price_man": 909.4,
-     "url": "https://www.webcg.net/feature/used/details/965026122300207980001"
-    },
-    {
-     "source": "車選び",
-     "dealer": "ボルボ・カー鎌倉",
-     "price_man": 909.4,
-     "url": "https://www.kurumaerabi.com/usedcar/detail/40032261-1545095/"
-    },
-    {
-     "source": "ネクステージ",
-     "dealer": "ジャガー・ランドローバー 天白",
-     "price_man": 909.4,
-     "url": "https://www.nextage.jp/stockcar/land_rover/defender/3ca-le72wcb/5482331/"
-    },
-    {
      "source": "カーセンサー",
-     "dealer": "ジャガー・ランドローバー 天白",
-     "price_man": 909.4,
-     "url": "https://www.carsensor.net/usedcar/detail/AU7619970215/index.html"
+     "dealer": "ナンバーワングループ 福岡",
+     "price_man": 839.6,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7162513164/index.html"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "ナンバーワングループ　福岡",
+     "price_man": 840.0,
+     "url": "https://www.webcg.net/feature/used/details/700080365430261111001"
     },
     {
      "source": "車選び",
-     "dealer": "ジャガー・ランドローバー 天白",
-     "price_man": 909.4,
-     "url": "https://www.kurumaerabi.com/usedcar/detail/40032839-9048022/"
+     "dealer": "ナンバーワングループ福岡",
+     "price_man": 839.6,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/20002279-352/"
     }
    ],
    "introduced": false
@@ -3009,7 +3002,7 @@
    "color": "サントリーニブラック",
    "prefecture": "神奈川県",
    "price_total_man": 869.5,
-   "fair_a4_man": 962.3,
+   "fair_a4_man": 961.7,
    "gap_pct": -9.6,
    "first_seen": "2026-12-04",
    "history": [
@@ -3049,7 +3042,7 @@
    "color": "タスマンブルー",
    "prefecture": "兵庫県",
    "price_total_man": 914.3,
-   "fair_a4_man": 981.9,
+   "fair_a4_man": 982.0,
    "gap_pct": -6.9,
    "first_seen": "2026-12-04",
    "history": [
@@ -3129,8 +3122,8 @@
    "color": "Santorini Black",
    "prefecture": "大阪府",
    "price_total_man": 879.3,
-   "fair_a4_man": 911.1,
-   "gap_pct": -3.5,
+   "fair_a4_man": 909.7,
+   "gap_pct": -3.3,
    "first_seen": "2026-12-04",
    "history": [
     {
@@ -3169,8 +3162,8 @@
    "color": "ゴンドワナストーン",
    "prefecture": "兵庫県",
    "price_total_man": 983.9,
-   "fair_a4_man": 1004.5,
-   "gap_pct": -2.0,
+   "fair_a4_man": 1005.1,
+   "gap_pct": -2.1,
    "first_seen": "2026-12-04",
    "history": [
     {
@@ -3209,7 +3202,7 @@
    "color": "サントリーニブラック",
    "prefecture": "大阪府",
    "price_total_man": 939.7,
-   "fair_a4_man": 957.5,
+   "fair_a4_man": 957.9,
    "gap_pct": -1.9,
    "first_seen": "2026-12-04",
    "history": [
@@ -3249,7 +3242,7 @@
    "color": "Santorini Black",
    "prefecture": "神奈川県",
    "price_total_man": 868.9,
-   "fair_a4_man": 867.5,
+   "fair_a4_man": 867.1,
    "gap_pct": 0.2,
    "first_seen": "2026-12-04",
    "history": [
@@ -3289,8 +3282,8 @@
    "color": "ゴンドワナストーン",
    "prefecture": "神奈川県",
    "price_total_man": 929.0,
-   "fair_a4_man": 913.0,
-   "gap_pct": 1.8,
+   "fair_a4_man": 914.2,
+   "gap_pct": 1.6,
    "first_seen": "2026-12-04",
    "history": [
     {
@@ -3329,7 +3322,7 @@
    "color": "サントリーニブラック",
    "prefecture": "神奈川県",
    "price_total_man": 791.7,
-   "fair_a4_man": 775.4,
+   "fair_a4_man": 775.1,
    "gap_pct": 2.1,
    "first_seen": "2026-12-04",
    "history": [
@@ -3369,7 +3362,7 @@
    "color": "サントリーニブラック",
    "prefecture": "神奈川県",
    "price_total_man": 823.5,
-   "fair_a4_man": 796.8,
+   "fair_a4_man": 796.5,
    "gap_pct": 3.4,
    "first_seen": "2026-12-04",
    "history": [
@@ -3435,8 +3428,8 @@
    "color": "灰",
    "prefecture": "千葉県",
    "price_total_man": 867.7,
-   "fair_a4_man": 982.3,
-   "gap_pct": -11.7,
+   "fair_a4_man": 981.9,
+   "gap_pct": -11.6,
    "listings": [
     {
      "source": "カーセンサー",
@@ -3451,7 +3444,7 @@
      "url": "https://www.webcg.net/feature/used/details/700950006030261010001"
     }
    ],
-   "today_rank": 7,
+   "today_rank": 8,
    "screen": {
     "inch": "11.4",
     "estimated": true
@@ -3484,8 +3477,8 @@
    "color": "黒Ｍ",
    "prefecture": "愛知県",
    "price_total_man": 799.8,
-   "fair_a4_man": 913.7,
-   "gap_pct": -12.5,
+   "fair_a4_man": 913.0,
+   "gap_pct": -12.4,
    "listings": [
     {
      "source": "カーセンサー",
@@ -3500,7 +3493,7 @@
      "url": "https://www.webcg.net/feature/used/details/988026122100127516006"
     }
    ],
-   "today_rank": 3,
+   "today_rank": 4,
    "screen": {
     "inch": "11.4",
     "estimated": false
@@ -3532,8 +3525,8 @@
    "color": "Fuji White",
    "prefecture": "神奈川県",
    "price_total_man": 997.0,
-   "fair_a4_man": 1152.5,
-   "gap_pct": -13.5,
+   "fair_a4_man": 1153.4,
+   "gap_pct": -13.6,
    "listings": [
     {
      "source": "公式認定",
@@ -3583,7 +3576,7 @@
    "color": "灰",
    "prefecture": "愛知県",
    "price_total_man": 900.0,
-   "fair_a4_man": 1037.6,
+   "fair_a4_man": 1037.7,
    "gap_pct": -13.3,
    "listings": [
     {
@@ -3643,8 +3636,8 @@
    "color": "フジホワイト",
    "prefecture": "東京都",
    "price_total_man": 901.0,
-   "fair_a4_man": 1039.0,
-   "gap_pct": -13.3,
+   "fair_a4_man": 1038.0,
+   "gap_pct": -13.2,
    "listings": [
     {
      "source": "公式認定",
@@ -3701,8 +3694,8 @@
    "color": "深灰Ｍ",
    "prefecture": "埼玉県",
    "price_total_man": 899.9,
-   "fair_a4_man": 1044.0,
-   "gap_pct": -13.8,
+   "fair_a4_man": 1044.6,
+   "gap_pct": -13.9,
    "listings": [
     {
      "source": "カーセンサー",
@@ -3809,7 +3802,7 @@
    "color": "Santorini Black",
    "prefecture": "北海道",
    "price_total_man": 842.0,
-   "fair_a4_man": 998.1,
+   "fair_a4_man": 997.4,
    "gap_pct": -15.6,
    "listings": [
     {
@@ -3872,8 +3865,8 @@
    "color": "フジホワイト",
    "prefecture": "神奈川県",
    "price_total_man": 829.9,
-   "fair_a4_man": 991.9,
-   "gap_pct": -16.3,
+   "fair_a4_man": 992.3,
+   "gap_pct": -16.4,
    "listings": [
     {
      "source": "公式認定",
@@ -3918,8 +3911,8 @@
    "color": "青",
    "prefecture": "千葉県",
    "price_total_man": 798.0,
-   "fair_a4_man": 997.7,
-   "gap_pct": -20.0,
+   "fair_a4_man": 998.7,
+   "gap_pct": -20.1,
    "listings": [
     {
      "source": "カーセンサー",
@@ -3964,8 +3957,8 @@
    "color": "ライトゴールド",
    "prefecture": "大分県",
    "price_total_man": 938.0,
-   "fair_a4_man": 1172.4,
-   "gap_pct": -20.0,
+   "fair_a4_man": 1173.5,
+   "gap_pct": -20.1,
    "listings": [
     {
      "source": "グーネット",
