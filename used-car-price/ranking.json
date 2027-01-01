@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T13:34:42+09:00",
+ "generated_at": "2027-01-01T13:40:31+09:00",
  "criteria": "110・修復歴なし・グレードS以上・支払総額780〜1020万円・白系の色を除く・色名に「白」「ホワイト」を含む色（薄灰白など）を除く・グレードXを除く・離島を除く・2027-01-01 に掲載中",
  "pick": {
   "vehicle_id": "carsensor:AU7401711405",
@@ -3558,7 +3558,12 @@
     "inch": "11.4",
     "estimated": true
    },
-   "in_cond": false
+   "in_cond": false,
+   "why_out": [
+    "売却済み",
+    "白除外",
+    "X除外"
+   ]
   },
   {
    "introduced_dates": [
@@ -3676,7 +3681,10 @@
     "inch": "11.4",
     "estimated": false
    },
-   "in_cond": false
+   "in_cond": false,
+   "why_out": [
+    "白除外"
+   ]
   },
   {
    "introduced_dates": [
@@ -3779,7 +3787,10 @@
     "inch": "13.1",
     "estimated": true
    },
-   "in_cond": false
+   "in_cond": false,
+   "why_out": [
+    "白除外"
+   ]
   },
   {
    "introduced_dates": [
@@ -3842,7 +3853,10 @@
     "inch": "11.4",
     "estimated": true
    },
-   "in_cond": false
+   "in_cond": false,
+   "why_out": [
+    "X除外"
+   ]
   },
   {
    "introduced_dates": [
@@ -3884,7 +3898,11 @@
     "inch": "11.4",
     "estimated": false
    },
-   "in_cond": false
+   "in_cond": false,
+   "why_out": [
+    "売却済み",
+    "白除外"
+   ]
   },
   {
    "introduced_dates": [
@@ -3926,7 +3944,10 @@
     "inch": "11.4",
     "estimated": true
    },
-   "in_cond": false
+   "in_cond": false,
+   "why_out": [
+    "X除外"
+   ]
   },
   {
    "introduced_dates": [
@@ -3969,7 +3990,10 @@
     "inch": "11.4",
     "estimated": true
    },
-   "in_cond": false
+   "in_cond": false,
+   "why_out": [
+    "X除外"
+   ]
   }
  ],
  "counts": {
