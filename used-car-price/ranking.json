@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T12:50:02+09:00",
+ "generated_at": "2027-01-01T13:10:50+09:00",
  "criteria": "110・修復歴なし・グレードS以上・支払総額780〜1020万円・白系の色を除く・色名に「白」「ホワイト」を含む色（薄灰白など）を除く・グレードXを除く・離島を除く・2027-01-01 に掲載中",
  "pick": {
   "vehicle_id": "carsensor:AU7401711405",
@@ -50,9 +50,17 @@
     "url": "https://www.webcg.net/feature/used/details/700950006030261010001",
     "key": "goonet:700950006030261010001"
    }
-  ]
+  ],
+  "screen": {
+   "inch": "11.4",
+   "estimated": true
+  }
  },
- "rank1_note": "1位は変わらず（2025年 X-DYNAMIC HSE D350・899.9万円・A4差 -13.8%）。紹介済みのため、未紹介の中の1位を出しています。",
+ "rank1": {
+  "label": "2025年 X-DYNAMIC HSE D350",
+  "price_total_man": 899.9,
+  "gap_pct": -13.8
+ },
  "n_matched": 214,
  "n_sold_matched": 14,
  "top": [
@@ -77,6 +85,10 @@
    ],
    "warranty": "なし",
    "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": true
+   },
    "introduced_dates": [
     "2026-12-28"
    ],
@@ -126,6 +138,10 @@
    ],
    "warranty": "販売店保証 2027年1月・無制限",
    "sold": false,
+   "screen": {
+    "inch": "10〜11.4",
+    "estimated": true
+   },
    "introduced_dates": [
     "2026-12-30"
    ],
@@ -178,6 +194,10 @@
    ],
    "warranty": "販売店保証 1ヵ月・1,000km",
    "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": false
+   },
    "introduced_dates": [
     "2026-12-31"
    ],
@@ -231,6 +251,10 @@
    ],
    "warranty": "販売店保証 3ヵ月・3,000km",
    "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": true
+   },
    "introduced_dates": [
     "2027-01-01"
    ],
@@ -280,6 +304,10 @@
    ],
    "warranty": "ディーラー保証 2年・無制限",
    "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7566709103",
@@ -323,6 +351,10 @@
    ],
    "warranty": "販売店保証 1ヵ月・無制限",
    "sold": false,
+   "screen": {
+    "inch": "10〜11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7630513474",
@@ -370,6 +402,10 @@
    ],
    "warranty": "販売店保証 2年・無制限",
    "sold": false,
+   "screen": {
+    "inch": "13.1",
+    "estimated": false
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7557485667",
@@ -424,6 +460,10 @@
    ],
    "warranty": "ディーラー保証 2年・無制限",
    "sold": false,
+   "screen": {
+    "inch": "13.1",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7614149796",
@@ -486,6 +526,10 @@
    ],
    "warranty": "販売店保証 3ヵ月・3,000km",
    "sold": false,
+   "screen": {
+    "inch": "10〜11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7439108025",
@@ -537,6 +581,10 @@
    ],
    "warranty": "ディーラー保証 2年・無制限",
    "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7485685693",
@@ -602,6 +650,10 @@
    ],
    "warranty": "認定中古車保証 2年・距離無制限",
    "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": false
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7593979714",
@@ -677,6 +729,10 @@
    ],
    "warranty": "販売店保証 12ヵ月・無制限",
    "sold": false,
+   "screen": {
+    "inch": "10〜11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7417826557"
@@ -721,6 +777,10 @@
    ],
    "warranty": "販売店保証 3ヵ月・3,000km",
    "sold": false,
+   "screen": {
+    "inch": "10〜11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7175000819",
@@ -772,6 +832,10 @@
    ],
    "warranty": "なし",
    "sold": false,
+   "screen": {
+    "inch": "10〜11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7511921810"
@@ -812,6 +876,10 @@
    ],
    "warranty": "販売店保証 1ヵ月・1,000km",
    "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7549886402",
@@ -871,6 +939,10 @@
    ],
    "warranty": "販売店保証 1ヵ月・無制限",
    "sold": false,
+   "screen": {
+    "inch": "10〜11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7407555909",
@@ -928,6 +1000,10 @@
    ],
    "warranty": "販売店保証 6ヵ月・無制限",
    "sold": false,
+   "screen": {
+    "inch": "10〜11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU6746621500",
@@ -978,6 +1054,10 @@
    ],
    "warranty": "販売店保証 1ヵ月・無制限",
    "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7567670996",
@@ -1032,6 +1112,10 @@
    ],
    "warranty": "販売店保証 1ヵ月・無制限",
    "sold": false,
+   "screen": {
+    "inch": "10〜11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7534507300",
@@ -1093,6 +1177,10 @@
    ],
    "warranty": "ディーラー保証 2年・無制限",
    "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": false
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7246401143",
@@ -1158,6 +1246,10 @@
    ],
    "warranty": "24ヶ月・走行無制限",
    "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": false
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7620195513",
@@ -1222,6 +1314,10 @@
    ],
    "warranty": "認定中古車保証 2年・距離無制限",
    "sold": false,
+   "screen": {
+    "inch": "13.1",
+    "estimated": false
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7635601533",
@@ -1265,6 +1361,10 @@
    ],
    "warranty": "ディーラー保証 2年・無制限",
    "sold": false,
+   "screen": {
+    "inch": "10〜11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7590776338"
@@ -1309,6 +1409,10 @@
    ],
    "warranty": "販売店保証 6ヵ月・無制限",
    "sold": false,
+   "screen": {
+    "inch": "10〜11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7225576195",
@@ -1352,6 +1456,10 @@
    ],
    "warranty": "販売店保証 2028年3月・100,000km",
    "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7284186457",
@@ -1403,6 +1511,10 @@
    ],
    "warranty": "ディーラー保証 2年・無制限",
    "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": false
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7558705818",
@@ -1460,6 +1572,10 @@
    ],
    "warranty": "販売店保証 3ヵ月・10,000km",
    "sold": false,
+   "screen": {
+    "inch": "10",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7277013800",
@@ -1515,6 +1631,10 @@
    ],
    "warranty": "販売店保証 24ヵ月・無制限",
    "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": false
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7063880465",
@@ -1598,6 +1718,10 @@
    ],
    "warranty": "ディーラー保証 2年・無制限",
    "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": false
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7561615353",
@@ -1655,6 +1779,10 @@
    ],
    "warranty": "販売店保証 1ヵ月・無制限",
    "sold": false,
+   "screen": {
+    "inch": "10〜11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7415683202",
@@ -1705,6 +1833,10 @@
    ],
    "warranty": "販売店保証 2028年5月・100,000km",
    "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7616229618",
@@ -1759,6 +1891,10 @@
    ],
    "warranty": "販売店保証 6ヵ月・無制限",
    "sold": false,
+   "screen": {
+    "inch": "10〜11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7442174201",
@@ -1802,6 +1938,10 @@
    ],
    "warranty": "販売店保証 3ヵ月・3,000km",
    "sold": false,
+   "screen": {
+    "inch": "10〜11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7037137272",
@@ -1853,6 +1993,10 @@
    ],
    "warranty": "ディーラー保証 2年・無制限",
    "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": false
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7605510180",
@@ -1910,6 +2054,10 @@
    ],
    "warranty": "ディーラー保証 2年・無制限",
    "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": false
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7140257694",
@@ -1964,6 +2112,10 @@
    ],
    "warranty": "販売店保証 1ヵ月・無制限",
    "sold": false,
+   "screen": {
+    "inch": "10〜11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7539388082",
@@ -2021,6 +2173,10 @@
    ],
    "warranty": "認定中古車保証 2年・距離無制限",
    "sold": false,
+   "screen": {
+    "inch": "13.1",
+    "estimated": false
+   },
    "introduced_dates": [],
    "keys": [
     "landrover_approved:123074"
@@ -2069,6 +2225,10 @@
    ],
    "warranty": "販売店保証 24ヵ月・無制限",
    "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": false
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7448589703",
@@ -2133,6 +2293,10 @@
    ],
    "warranty": "販売店保証 1ヵ月・無制限",
    "sold": false,
+   "screen": {
+    "inch": "10〜11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7327941192",
@@ -2195,6 +2359,10 @@
    ],
    "warranty": "販売店保証 1ヵ月・1,000km",
    "sold": false,
+   "screen": {
+    "inch": "10〜11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7602763102"
@@ -2239,6 +2407,10 @@
    ],
    "warranty": "販売店保証 24ヵ月・無制限",
    "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": false
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7478750182",
@@ -2318,6 +2490,10 @@
    ],
    "warranty": "販売店保証 24ヵ月・無制限",
    "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": false
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7397378719",
@@ -2393,6 +2569,10 @@
    ],
    "warranty": "認定中古車保証 2年・距離無制限",
    "sold": false,
+   "screen": {
+    "inch": "10〜11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "landrover_approved:112146"
@@ -2429,6 +2609,10 @@
    ],
    "warranty": "販売店保証 1ヵ月・1,000km",
    "sold": false,
+   "screen": {
+    "inch": "10〜11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7616062514",
@@ -2476,6 +2660,10 @@
    ],
    "warranty": "24ヶ月・走行無制限",
    "sold": false,
+   "screen": {
+    "inch": "10〜11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7619970215",
@@ -2544,6 +2732,10 @@
    ],
    "warranty": "ディーラー保証 2年・無制限",
    "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7466892736",
@@ -2594,6 +2786,10 @@
    ],
    "warranty": "ディーラー保証 24ヵ月・無制限",
    "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": false
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7566724806",
@@ -2648,6 +2844,10 @@
    ],
    "warranty": "販売店保証 3年・無制限",
    "sold": false,
+   "screen": {
+    "inch": "10〜11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7619140217"
@@ -2688,6 +2888,10 @@
    ],
    "warranty": "ディーラー保証 2年・無制限",
    "sold": false,
+   "screen": {
+    "inch": "11.4",
+    "estimated": false
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7492063875",
@@ -2757,6 +2961,10 @@
    ],
    "warranty": "販売店保証 24ヵ月・無制限",
    "sold": false,
+   "screen": {
+    "inch": "10〜11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "carsensor:AU7579909417",
@@ -2823,6 +3031,10 @@
    ],
    "warranty": "認定中古車保証 2年・距離無制限",
    "sold": true,
+   "screen": {
+    "inch": "13.1",
+    "estimated": false
+   },
    "introduced_dates": [],
    "keys": [
     "landrover_approved:115673"
@@ -2859,6 +3071,10 @@
    ],
    "warranty": "認定中古車保証 2年・距離無制限",
    "sold": true,
+   "screen": {
+    "inch": "11.4",
+    "estimated": false
+   },
    "introduced_dates": [],
    "keys": [
     "landrover_approved:102373"
@@ -2895,6 +3111,10 @@
    ],
    "warranty": "認定中古車保証 2年・距離無制限",
    "sold": true,
+   "screen": {
+    "inch": "10",
+    "estimated": false
+   },
    "introduced_dates": [],
    "keys": [
     "landrover_approved:115892"
@@ -2931,6 +3151,10 @@
    ],
    "warranty": "認定中古車保証 2年・距離無制限",
    "sold": true,
+   "screen": {
+    "inch": "11.4",
+    "estimated": false
+   },
    "introduced_dates": [],
    "keys": [
     "landrover_approved:91193"
@@ -2967,6 +3191,10 @@
    ],
    "warranty": "認定中古車保証 2年・距離無制限",
    "sold": true,
+   "screen": {
+    "inch": "11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "landrover_approved:117006"
@@ -3003,6 +3231,10 @@
    ],
    "warranty": "認定中古車保証 2年・距離無制限",
    "sold": true,
+   "screen": {
+    "inch": "11.4",
+    "estimated": false
+   },
    "introduced_dates": [],
    "keys": [
     "landrover_approved:107025"
@@ -3039,6 +3271,10 @@
    ],
    "warranty": "認定中古車保証 2年・距離無制限",
    "sold": true,
+   "screen": {
+    "inch": "10〜11.4",
+    "estimated": true
+   },
    "introduced_dates": [],
    "keys": [
     "landrover_approved:107061"
@@ -3075,6 +3311,10 @@
    ],
    "warranty": "認定中古車保証 2年・距離無制限",
    "sold": true,
+   "screen": {
+    "inch": "11.4",
+    "estimated": false
+   },
    "introduced_dates": [],
    "keys": [
     "landrover_approved:110538"
@@ -3111,6 +3351,10 @@
    ],
    "warranty": "認定中古車保証 2年・距離無制限",
    "sold": true,
+   "screen": {
+    "inch": "10",
+    "estimated": false
+   },
    "introduced_dates": [],
    "keys": [
     "landrover_approved:114206"
@@ -3147,6 +3391,10 @@
    ],
    "warranty": "認定中古車保証 2年・距離無制限",
    "sold": true,
+   "screen": {
+    "inch": "10",
+    "estimated": false
+   },
    "introduced_dates": [],
    "keys": [
     "landrover_approved:111782"
@@ -3214,7 +3462,12 @@
      "url": "https://www.webcg.net/feature/used/details/700950006030261010001"
     }
    ],
-   "today_rank": 4
+   "today_rank": 4,
+   "screen": {
+    "inch": "11.4",
+    "estimated": true
+   },
+   "in_cond": true
   },
   {
    "introduced_dates": [
@@ -3258,7 +3511,12 @@
      "url": "https://www.webcg.net/feature/used/details/988026122100127516006"
     }
    ],
-   "today_rank": 3
+   "today_rank": 3,
+   "screen": {
+    "inch": "11.4",
+    "estimated": false
+   },
+   "in_cond": true
   },
   {
    "introduced_dates": [
@@ -3295,7 +3553,12 @@
      "url": "https://osa.landrover.co.jp/showroom/approved-defender-110-2024-3-0-litre-i6d-at-fuji-white-111812"
     }
    ],
-   "today_rank": null
+   "today_rank": null,
+   "screen": {
+    "inch": "11.4",
+    "estimated": true
+   },
+   "in_cond": false
   },
   {
    "introduced_dates": [
@@ -3348,7 +3611,12 @@
      "url": "https://www.kurumaerabi.com/usedcar/detail/17101-2051/"
     }
    ],
-   "today_rank": 2
+   "today_rank": 2,
+   "screen": {
+    "inch": "10〜11.4",
+    "estimated": true
+   },
+   "in_cond": true
   },
   {
    "introduced_dates": [
@@ -3403,7 +3671,12 @@
      "url": "https://www.webcg.net/feature/used/details/700950015230260718002"
     }
    ],
-   "today_rank": null
+   "today_rank": null,
+   "screen": {
+    "inch": "11.4",
+    "estimated": false
+   },
+   "in_cond": false
   },
   {
    "introduced_dates": [
@@ -3447,7 +3720,12 @@
      "url": "https://www.webcg.net/feature/used/details/700040472530261221002"
     }
    ],
-   "today_rank": 1
+   "today_rank": 1,
+   "screen": {
+    "inch": "11.4",
+    "estimated": true
+   },
+   "in_cond": true
   },
   {
    "introduced_dates": [
@@ -3496,7 +3774,12 @@
      "price_man": 949.8,
      "url": "https://www.carsensor.net/usedcar/detail/AU7534338060/index.html"
     }
-   ]
+   ],
+   "screen": {
+    "inch": "13.1",
+    "estimated": true
+   },
+   "in_cond": false
   },
   {
    "introduced_dates": [
@@ -3554,7 +3837,12 @@
      "url": "https://www.kurumaerabi.com/usedcar/detail/40033831-9043532/"
     }
    ],
-   "today_rank": null
+   "today_rank": null,
+   "screen": {
+    "inch": "10〜11.4",
+    "estimated": true
+   },
+   "in_cond": false
   },
   {
    "introduced_dates": [
@@ -3591,7 +3879,12 @@
      "url": "https://osa.landrover.co.jp/showroom/approved-defender-110-2025-p300-at-120852"
     }
    ],
-   "today_rank": null
+   "today_rank": null,
+   "screen": {
+    "inch": "11.4",
+    "estimated": false
+   },
+   "in_cond": false
   },
   {
    "introduced_dates": [
@@ -3628,7 +3921,12 @@
      "url": "https://www.carsensor.net/usedcar/detail/AU7415461751/index.html"
     }
    ],
-   "today_rank": null
+   "today_rank": null,
+   "screen": {
+    "inch": "10〜11.4",
+    "estimated": true
+   },
+   "in_cond": false
   },
   {
    "introduced_dates": [
@@ -3666,7 +3964,12 @@
      "url": "https://www.webcg.net/feature/used/details/700080312930261202001"
     }
    ],
-   "today_rank": null
+   "today_rank": null,
+   "screen": {
+    "inch": "11.4",
+    "estimated": true
+   },
+   "in_cond": false
   }
  ],
  "counts": {
