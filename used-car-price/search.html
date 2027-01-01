@@ -56,19 +56,53 @@ nav.exidx{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:.4rem 0}nav.
 details.ex li.hit{background:var(--warnbg);border-radius:6px}table.gt+p.sm{margin-top:.4rem}
 footer{color:var(--mut);font-size:.76rem;margin-top:1rem}
 
-.qf{display:flex;flex-wrap:wrap;gap:6px;margin:.5rem 0}.qf input{flex:1 1 9rem;min-width:0}
-input,select{font:inherit;font-size:16px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);padding:0 .6rem}
-.tg-btn{font:inherit;font-size:.88rem;font-weight:600;min-height:44px;min-width:44px;padding:0 .7rem;border:1px solid var(--line);border-radius:10px;background:var(--grey);color:var(--fg);cursor:pointer}
+html,body{height:100%}body{font-size:12px;line-height:1.35}
+main.s{max-width:none;height:100%;padding:0 8px;display:flex;flex-direction:column}
+.top{display:flex;flex-wrap:wrap;gap:2px 12px;align-items:center;padding:6px 60px 4px 0;min-height:52px}.top h1{font-size:15px;margin:0}.top .sub{color:var(--mut);font-size:11.5px}
+.top details{position:relative}.top summary{cursor:pointer;color:var(--acc);font-size:12px}
+.top .pop{position:absolute;left:0;top:20px;z-index:20;width:min(860px,92vw);max-height:70vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.3);padding:6px 12px}
+.top .pop p{margin:.35rem 0}
+.count{font-weight:800;font-size:14px}.count small{font-size:11px;font-weight:400;color:var(--mut);margin-left:6px}
+.fl-row{display:flex;flex-wrap:wrap;gap:3px 14px;align-items:center;padding:2px 0}.fbox .fl-row{padding:1px 0}
+.fg{display:inline-flex;flex-wrap:wrap;gap:2px;align-items:center}.fg>b{font-size:11px;color:var(--mut);font-weight:600;margin-right:2px}
+.tg-btn{font:inherit;font-size:11.5px;min-height:23px;padding:0 6px;border:1px solid var(--line);border-radius:5px;background:var(--grey);color:var(--fg);cursor:pointer}
 .tg-btn[aria-pressed=true]{background:var(--btn);border-color:var(--btn);color:#fff}
-.colors{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin:.2rem 0 .4rem}
-.cbtn{font:inherit;font-size:.9rem;font-weight:700;min-width:0;min-height:44px;border-radius:10px;border:1px solid rgba(128,128,128,.6);cursor:pointer;padding:0}
-.cbtn[aria-pressed=true]{outline:3px solid var(--acc);outline-offset:1px}.cbtn[aria-pressed=true]::before{content:"✓"}
-.fg{margin:.5rem 0}.fg b{display:block;font-size:.8rem;color:var(--mut);margin-bottom:.2rem}.fg .opts{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.fg input{width:7.5rem}
-.bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between;background:var(--bg);padding:6px 0;border-bottom:1px solid var(--line)}
-.bar .n{font-weight:800;font-size:1.05rem}.bar .n small{font-size:.74rem;font-weight:400;color:var(--mut);display:block}.bar select{max-width:58%}
+.cbtn{font:inherit;font-size:11.5px;font-weight:700;min-width:27px;min-height:23px;border-radius:5px;border:1px solid rgba(128,128,128,.6);cursor:pointer;padding:0 3px}
+.cbtn[aria-pressed=true]{outline:2px solid var(--acc);outline-offset:0}.cbtn[aria-pressed=true]::before{content:"✓"}
+input,select{font:inherit;font-size:11.5px;height:23px;border:1px solid var(--line);border-radius:5px;background:var(--bg);color:var(--fg);padding:0 3px}
+input[data-in=q]{width:240px}input.n{width:52px}
+label.col{font-size:11.5px;white-space:nowrap;cursor:pointer}label.col input{height:auto;vertical-align:-2px;margin:0 2px 0 0}
+.fbox>summary{display:none}
+.wrap{flex:1 1 0;min-height:0;overflow:auto;border:1px solid var(--line);margin:3px 0 4px}
+table.dt{border-collapse:separate;border-spacing:0;font-size:11px;line-height:1.28;white-space:nowrap;width:100%}
+.dt th,.dt td{padding:1px 3px;border-bottom:1px solid var(--line);border-right:1px solid var(--line);vertical-align:top;background:var(--bg)}
+.dt thead th{position:sticky;top:0;z-index:3;background:var(--grey);font-size:10.5px;text-align:left;vertical-align:bottom;font-weight:600}
+.dt .c0{position:sticky;left:0;z-index:2;text-align:left;width:160px;min-width:160px;max-width:160px;white-space:normal;border-right:2px solid var(--line)}
+.dt thead .c0{z-index:4}
+.dt tbody tr:nth-child(even)>*{background:var(--card)}.dt tbody tr:hover>*{background:var(--hover)}
+:root{--hover:#fff3c4}@media(prefers-color-scheme:dark){:root{--hover:#2b2a14}}
+.c0 .t1{font-weight:700;font-size:11.5px}.c0 .t2{display:flex;flex-wrap:wrap;gap:1px 2px}.bdy{color:var(--mut);font-weight:600;font-size:11px}
+.dt .s{color:var(--mut)}.num{text-align:right;font-variant-numeric:tabular-nums}
+.dt .pr{font-size:12.5px;margin:0}.dt small{font-size:10px;color:var(--mut)}
+.dt i{font-style:normal;color:var(--mut);opacity:.55}
+.fl{text-align:center;width:17px;min-width:17px;padding-left:1px!important;padding-right:1px!important}.dt thead .fl{text-align:center;line-height:1.1}.dt .v{display:inline-block;writing-mode:vertical-rl;margin-top:2px}.dt thead .fl .q{margin:0}.fl b{color:var(--acc);font-size:12px}.fl s{text-decoration:none;color:var(--mut)}
+.dt .bd{font-size:10px;padding:0 3px}.dt .ch{font-size:10px}.dt .ch.cc{display:inline-block;max-width:10em;white-space:normal;line-height:1.25;border-radius:7px;vertical-align:bottom}.dt .gap{font-size:11px}
+.ell{display:inline-block;max-width:7em;overflow:hidden;text-overflow:ellipsis;vertical-align:bottom}
+.opt .ell{max-width:8em}.dl2 .ell{max-width:8em}
+.wr{white-space:normal!important}.wr .cl{width:7.2em;max-height:2.6em;overflow:hidden;font-size:10.5px;line-height:1.28}
+.dn{color:var(--good)}.up,.bad{color:var(--bad)}
+.lk a{display:inline-block;border:1px solid var(--line);border-radius:4px;padding:0 3px;margin:0 2px 1px 0;text-decoration:none;font-size:10.5px;background:var(--grey)}
+.lk>div:first-child{white-space:normal;width:6.6em}
+.so{cursor:pointer;user-select:none}.so:hover{color:var(--acc)}.so.on{color:var(--acc)}.so.on.asc::after{content:"▲"}.so.on.desc::after{content:"▼"}
+.q{display:inline-block;font-size:9px;line-height:11px;width:11px;text-align:center;border:1px solid var(--mut);border-radius:99px;text-decoration:none;color:var(--mut);margin-left:2px}
+.hide-price .g-price,.hide-car .g-car,.hide-look .g-look,.hide-eq .g-eq,.hide-spec .g-spec,.hide-hist .g-hist,.hide-sale .g-sale{display:none}
 .msg{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.7rem .8rem;margin:.6rem 0}.msg .tg-btn{margin:.3rem .3rem 0 0}
-.more-btn{width:100%;margin:.5rem 0}
-details.row[open] .det{word-break:break-word}
+@media(max-width:700px){
+  main.s{height:auto;display:block;padding:0 6px}.wrap{height:78vh;flex:none}
+  .fbox>summary{display:block;cursor:pointer;color:var(--acc);min-height:36px;padding-top:8px}
+  .tg-btn,.cbtn{min-height:34px}.cbtn{min-width:34px}input,select{height:34px;font-size:16px}input[data-in=q]{width:100%}
+  .dt .c0{width:128px;min-width:128px;max-width:128px}
+}
 </style><style id="nv-css">
 .nv{--nv-bg:#fff;--nv-fg:#1f2328;--nv-mut:#59636e;--nv-line:#d0d7de;--nv-acc:#0a58c9;--nv-on:#eaf2ff}
 @media(prefers-color-scheme:dark){.nv{--nv-bg:#161b22;--nv-fg:#e6edf3;--nv-mut:#9198a1;--nv-line:#30363d;--nv-acc:#58a6ff;--nv-on:#0c2d6b}}
@@ -84,24 +118,23 @@ details.row[open] .det{word-break:break-word}
 .nv-panel a[aria-current=page] small{color:var(--nv-fg)}
 .nv-panel .t{padding:.3rem .7rem 0;color:var(--nv-mut);font-size:.74rem}
 h1{padding-right:56px}
-</style></head><body><div class="nv"><button class="nv-btn" type="button" aria-expanded="false" aria-controls="nv-panel" aria-label="メニューを開く"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="b" d="M4 7h16M4 12h16M4 17h16"/><path class="x" d="M6 6l12 12M18 6L6 18"/></svg></button><nav class="nv-panel" id="nv-panel" aria-label="車のページ" hidden><div class="t">車のページ</div><a href="ranking.html">今日の順位<small>上位20台・紹介済み・売れた車</small></a><a href="search.html" aria-current="page">条件で検索<small>全部の車を色・価格などで絞り込む</small></a><a href="daily-pick.html">今日の1台<small>毎朝の1台のおすすめ</small></a><a href="ranking-20270101-snapshot.html">順位の断面（旧モデル）<small>2027-01-01時点のバックアップ・更新なし</small></a><a href="./">値落ちと相場<small>ディフェンダー中古車の値落ち</small></a><a href="../car-news-report/">車の最新情報レポート<small>2週間ごとの新車・中古の動き</small></a><a href="../car-journal/">車選びジャーナル<small>DRIVE THE POSSIBILITY</small></a></nav></div><main>
-<header><h1>ディフェンダー 検索</h1><div class="sub" id="sub">読み込み中…</div>
-<div class="tools"><details class="cond"><summary>条件・見かた</summary><p><b>今の条件</b>: <span id="crit">110・修復歴なし・グレードS以上・支払総額780〜1020万円・白系の色を除く・色名に「白」「ホワイト」を含む色（薄灰白など）を除く・グレードXを除く・離島を除く・2027-01-01 に掲載中</span></p><p><b>見かた</b> −11.7%＝相場比（小さいほど割安）／ 認定＝ランドローバー認定／ 初 m/d＝初めて見た日（12/4 は取得を始めた日）／ ↓−30万＝初出からの値下げ／ 11.4"＝画面サイズ（?は推定）／ 済＝紹介済み／ 売済＝公式の売却済み表示／ 終了 〜m/d＝どのサイトにも載らなくなった車と、最後に見た日（売れた可能性。取り下げもあり得る）／ 赤い印＝今の条件に合わない理由（ボディは90・130のときだけ表示）。グレード名・印・チップ・詳細の装備名をタップすると解説（順位ページ）が開きます。</p><p>色ボタンの「茶」は茶・ストーン・ブロンズ・金などです。キーワードは、掲載の文言から拾った装備名（パノラマ・HUD・エアサス・マトリックス・MERIDIAN・3列など）、色名、グレード、県、店名で探せます。装備は掲載に書かれているものだけが対象で、書かれていない車は「付いていない」とは限りません。空白で区切ると、すべてを含む車に絞ります。掲載終了と価格応談の車には相場比がありません。</p><p><b>相場比</b> ＝ 同じような車の相場の目安との差（−が割安）。目安は経過年数・走行・ボディ・エンジン・販売元・グレード・色で、掲載 約870台から毎朝推定し直し、その車自身は除いています。<b>同じ条件でも価格は平均約 6.4% ばらつく</b>（900万円で約60万円）ので、1〜2% の差や数位の違いに意味はなく、−10% 超でも「割安の候補」止まりで、売れやすさも表しません。装備・状態・保証は入っていません（検証の数字は 2027-01-01 時点で、毎朝は更新されません）。<a class='gl' href='ranking.html#ex-ratio'>くわしい読みかた →</a></p></details></div></header>
+</style></head><body><div class="nv"><button class="nv-btn" type="button" aria-expanded="false" aria-controls="nv-panel" aria-label="メニューを開く"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="b" d="M4 7h16M4 12h16M4 17h16"/><path class="x" d="M6 6l12 12M18 6L6 18"/></svg></button><nav class="nv-panel" id="nv-panel" aria-label="車のページ" hidden><div class="t">車のページ</div><a href="ranking.html">今日の順位<small>上位20台・紹介済み・売れた車</small></a><a href="search.html" aria-current="page">条件で検索<small>全部の車を色・価格などで絞り込む</small></a><a href="daily-pick.html">今日の1台<small>毎朝の1台のおすすめ</small></a><a href="ranking-20270101-snapshot.html">順位の断面（旧モデル）<small>2027-01-01時点のバックアップ・更新なし</small></a><a href="./">値落ちと相場<small>ディフェンダー中古車の値落ち</small></a><a href="../car-news-report/">車の最新情報レポート<small>2週間ごとの新車・中古の動き</small></a><a href="../car-journal/">車選びジャーナル<small>DRIVE THE POSSIBILITY</small></a></nav></div><main class="s">
+<header class="top"><h1>ディフェンダー 検索</h1><span class="sub" id="sub">読み込み中…</span>
+<details><summary>条件・見かた</summary><div class="pop"><p><b>今の条件</b>: <span id="crit">110・修復歴なし・グレードS以上・支払総額780〜1020万円・白系の色を除く・色名に「白」「ホワイト」を含む色（薄灰白など）を除く・グレードXを除く・離島を除く・2027-01-01 に掲載中</span></p><p><b>見かた</b>　装備の ● ＝掲載の記載にあり／ × ＝認定中古車の装備一覧に無い／ − ＝記載がなく不明（付いていないとは限りません）。画面の ? は推定。「年0.8万?」は初度登録が分からず年式から推定。初出は取得で初めて見た日で、掲載日数の ≥ は取得を始めた日（12/4・12/6）より前から載っていた可能性があるもの。相場比は小さいほど割安。値下げは初出からの幅（万円）。「差」はサイトごとの掲載価格の開き。終了 〜m/d はどのサイトにも載らなくなった車と最後に見た日（売れた可能性。取り下げもあり得ます）。赤い印は今の条件に合わない理由。列見出しの項目名をクリックすると並べ替え、もう一度で逆順。? は用語の解説。行の掲載先ボタンにマウスを乗せると、そのサイトの価格と販売店が出ます。</p><p><b>サイトによって取れない項目</b>　初度登録・内装・オプション額・主なオプション・新車価格・残価率・前の使用（個人／法人）は、公式認定の掲載がある車だけです。装備の × を出せるのも認定車だけです。ワンオーナー・禁煙・記録簿は主にカーセンサーと車選びの記載で、印が無いことは「いいえ」を意味しません。鑑定はカーセンサーとグーネットだけです。掲載終了の車と価格応談・改造車には、相場比と目安がありません。</p><p>キーワードは空白区切りで、すべてを含む車に絞ります。先頭に - を付けると除きます（例: <code>パノラマ 大阪 -法人</code>）。対象は、装備名、公式のオプション名、色名、内装、グレード、県、販売店、掲載サイトなどです。</p><p><b>相場比</b> ＝ 同じような車の相場の目安との差（−が割安）。目安は経過年数・走行・ボディ・エンジン・販売元・グレード・色で、掲載 約870台から毎朝推定し直し、その車自身は除いています。<b>同じ条件でも価格は平均約 6.4% ばらつく</b>（900万円で約60万円）ので、1〜2% の差や数位の違いに意味はなく、−10% 超でも「割安の候補」止まりで、売れやすさも表しません。装備・状態・保証は入っていません（検証の数字は 2027-01-01 時点で、毎朝は更新されません）。<a class='gl' target='_blank' rel='noopener' href='ranking.html#ex-ratio'>くわしい読みかた →</a></p></div></details>
+<span class="count" id="count" aria-live="polite"></span></header>
 <noscript><p class="msg">このページは JavaScript を使います。</p></noscript>
-<form class="qf" id="qform" role="search"><button type="button" class="tg-btn" data-k="cond" data-v="1" aria-pressed="true">今の条件</button>
-<input data-in="q" type="search" placeholder="キーワード（例: パノラマ 大阪）" aria-label="キーワード" enterkeyhint="search"></form>
-<div class="colors" role="group" aria-label="色"><button type='button' class='cbtn' data-k='col' data-v='green' aria-pressed='false' style='background:#4b6b55;color:#fff'>緑</button><button type='button' class='cbtn' data-k='col' data-v='black' aria-pressed='false' style='background:#1c1c1e;color:#fff'>黒</button><button type='button' class='cbtn' data-k='col' data-v='gray' aria-pressed='false' style='background:#8a8f95;color:#000'>灰</button><button type='button' class='cbtn' data-k='col' data-v='silver' aria-pressed='false' style='background:#c3c7cb;color:#000'>銀</button><button type='button' class='cbtn' data-k='col' data-v='white' aria-pressed='false' style='background:#f1f1ee;color:#000'>白</button><button type='button' class='cbtn' data-k='col' data-v='blue' aria-pressed='false' style='background:#3f6c9f;color:#fff'>青</button><button type='button' class='cbtn' data-k='col' data-v='earth' aria-pressed='false' style='background:#8a6d4f;color:#fff'>茶</button><button type='button' class='cbtn' data-k='col' data-v='other' aria-pressed='false' style='background:#9aa0a6;color:#000'>他</button></div>
-<details class="fold"><summary>絞り込み<span id="nf"></span></summary><div class='fg'><b>状態</b><div class='opts'><button type='button' class='tg-btn' data-k='st' data-v='live' aria-pressed='false'>掲載中</button><button type='button' class='tg-btn' data-k='st' data-v='sold' aria-pressed='false'>売却済み</button><button type='button' class='tg-btn' data-k='st' data-v='ended' aria-pressed='false'>掲載終了</button></div></div><div class='fg'><b>ボディ</b><div class='opts'><button type='button' class='tg-btn' data-k='body' data-v='90' aria-pressed='false'>90</button><button type='button' class='tg-btn' data-k='body' data-v='110' aria-pressed='false'>110</button><button type='button' class='tg-btn' data-k='body' data-v='130' aria-pressed='false'>130</button></div></div><div class='fg'><b>グレード</b><div class='opts'><button type='button' class='tg-btn' data-k='g' data-v='S' aria-pressed='false'>S</button><button type='button' class='tg-btn' data-k='g' data-v='SE' aria-pressed='false'>SE</button><button type='button' class='tg-btn' data-k='g' data-v='XD-SE' aria-pressed='false'>XD-SE</button><button type='button' class='tg-btn' data-k='g' data-v='HSE' aria-pressed='false'>HSE</button><button type='button' class='tg-btn' data-k='g' data-v='XD-HSE' aria-pressed='false'>XD-HSE</button><button type='button' class='tg-btn' data-k='g' data-v='X' aria-pressed='false'>X</button><button type='button' class='tg-btn' data-k='g' data-v='V8' aria-pressed='false'>V8</button><button type='button' class='tg-btn' data-k='g' data-v='OCTA' aria-pressed='false'>OCTA</button><button type='button' class='tg-btn' data-k='g' data-v='特別仕様車' aria-pressed='false'>特別仕様車</button><button type='button' class='tg-btn' data-k='g' data-v='その他' aria-pressed='false'>その他</button></div></div><div class='fg'><b>エンジン（D＝ディーゼル、P＝ガソリン）</b><div class='opts'><button type='button' class='tg-btn' data-k='e' data-v='D300' aria-pressed='false'>D300</button><button type='button' class='tg-btn' data-k='e' data-v='D350' aria-pressed='false'>D350</button><button type='button' class='tg-btn' data-k='e' data-v='P300' aria-pressed='false'>P300</button><button type='button' class='tg-btn' data-k='e' data-v='P400' aria-pressed='false'>P400</button><button type='button' class='tg-btn' data-k='e' data-v='V8' aria-pressed='false'>V8</button><button type='button' class='tg-btn' data-k='e' data-v='OCTA' aria-pressed='false'>OCTA</button><button type='button' class='tg-btn' data-k='e' data-v='不明' aria-pressed='false'>不明</button></div></div><div class='fg'><b>年式</b><div class='opts'><select data-in='y1' aria-label='年式の下限'><option value=''>下限なし</option><option value='2020'>2020年</option><option value='2021'>2021年</option><option value='2022'>2022年</option><option value='2023'>2023年</option><option value='2024'>2024年</option><option value='2025'>2025年</option><option value='2026'>2026年</option></select>〜<select data-in='y2' aria-label='年式の上限'><option value=''>上限なし</option><option value='2020'>2020年</option><option value='2021'>2021年</option><option value='2022'>2022年</option><option value='2023'>2023年</option><option value='2024'>2024年</option><option value='2025'>2025年</option><option value='2026'>2026年</option></select></div></div><div class='fg'><b>支払総額（万円）</b><div class='opts'><input data-in='p1' inputmode='numeric' placeholder='下限' aria-label='支払総額の下限（万円）'>〜<input data-in='p2' inputmode='numeric' placeholder='上限' aria-label='支払総額の上限（万円）'></div></div><div class='fg'><b>走行距離</b><div class='opts'><select data-in='km' aria-label='走行距離の上限'><option value=''>指定なし</option><option value='5000'>5千km以内</option><option value='10000'>1万km以内</option><option value='20000'>2万km以内</option><option value='30000'>3万km以内</option><option value='50000'>5万km以内</option><option value='80000'>8万km以内</option></select></div></div><div class='fg'><b>画面サイズ（推定を含む）</b><div class='opts'><button type='button' class='tg-btn' data-k='sc' data-v='10' aria-pressed='false'>10&quot;</button><button type='button' class='tg-btn' data-k='sc' data-v='11.4' aria-pressed='false'>11.4&quot;</button><button type='button' class='tg-btn' data-k='sc' data-v='13.1' aria-pressed='false'>13.1&quot;</button></div></div><div class='fg'><b>地域</b><div class='opts'><button type='button' class='tg-btn' data-k='r' data-v='北海道' aria-pressed='false'>北海道</button><button type='button' class='tg-btn' data-k='r' data-v='東北' aria-pressed='false'>東北</button><button type='button' class='tg-btn' data-k='r' data-v='関東' aria-pressed='false'>関東</button><button type='button' class='tg-btn' data-k='r' data-v='中部' aria-pressed='false'>中部</button><button type='button' class='tg-btn' data-k='r' data-v='近畿' aria-pressed='false'>近畿</button><button type='button' class='tg-btn' data-k='r' data-v='中国・四国' aria-pressed='false'>中国・四国</button><button type='button' class='tg-btn' data-k='r' data-v='九州・沖縄' aria-pressed='false'>九州・沖縄</button><button type='button' class='tg-btn' data-k='r' data-v='不明' aria-pressed='false'>不明</button></div></div><div class='fg'><b>認定・修復歴</b><div class='opts'><button type='button' class='tg-btn' data-k='cert' data-v='1' aria-pressed='false'>認定のみ</button><button type='button' class='tg-btn' data-k='rep' data-v='0' aria-pressed='false'>修復歴なし</button><button type='button' class='tg-btn' data-k='rep' data-v='1' aria-pressed='false'>修復歴あり</button></div></div><div class='fg opts'><button type='button' class='tg-btn' id='reset'>最初の状態に戻す</button> <button type='button' class='tg-btn' id='all'>全件を見る</button></div></details>
-<div class="bar"><div class="n" id="count" aria-live="polite"></div><select data-in="sort" aria-label="並べ替え"><option value='gap'>相場比が小さい順</option><option value='price'>支払総額が安い順</option><option value='priced'>支払総額が高い順</option><option value='km'>走行が少ない順</option><option value='year'>年式が新しい順</option><option value='first'>初出が新しい順</option><option value='drop'>値下げが大きい順</option></select></div>
+<form class="fl-row" id="qform" role="search"><button type="button" class="tg-btn" data-k="cond" data-v="1" aria-pressed="true">今の条件</button>
+<input data-in="q" type="search" placeholder="キーワード（例: パノラマ 大阪 -法人）" aria-label="キーワード" enterkeyhint="search"><span class="fg" role="group" aria-label="色"><b>色</b><button type='button' class='cbtn' data-k='col' data-v='green' aria-pressed='false' style='background:#4b6b55;color:#fff'>緑</button><button type='button' class='cbtn' data-k='col' data-v='black' aria-pressed='false' style='background:#1c1c1e;color:#fff'>黒</button><button type='button' class='cbtn' data-k='col' data-v='gray' aria-pressed='false' style='background:#8a8f95;color:#000'>灰</button><button type='button' class='cbtn' data-k='col' data-v='silver' aria-pressed='false' style='background:#c3c7cb;color:#000'>銀</button><button type='button' class='cbtn' data-k='col' data-v='white' aria-pressed='false' style='background:#f1f1ee;color:#000'>白</button><button type='button' class='cbtn' data-k='col' data-v='blue' aria-pressed='false' style='background:#3f6c9f;color:#fff'>青</button><button type='button' class='cbtn' data-k='col' data-v='earth' aria-pressed='false' style='background:#8a6d4f;color:#fff'>茶</button><button type='button' class='cbtn' data-k='col' data-v='other' aria-pressed='false' style='background:#9aa0a6;color:#000'>他</button></span></form>
+<details class="fbox" id="fbox" open><summary>絞り込み・列の表示<span id="nf"></span></summary>
+<div class="fl-row"><span class='fg'><b>状態</b><button type='button' class='tg-btn' data-k='st' data-v='live' aria-pressed='false'>掲載中</button><button type='button' class='tg-btn' data-k='st' data-v='sold' aria-pressed='false'>売却済み</button><button type='button' class='tg-btn' data-k='st' data-v='ended' aria-pressed='false'>掲載終了</button></span><span class='fg'><b>車体</b><button type='button' class='tg-btn' data-k='body' data-v='90' aria-pressed='false'>90</button><button type='button' class='tg-btn' data-k='body' data-v='110' aria-pressed='false'>110</button><button type='button' class='tg-btn' data-k='body' data-v='130' aria-pressed='false'>130</button></span><span class='fg'><b>グレード</b><button type='button' class='tg-btn' data-k='g' data-v='S' aria-pressed='false'>S</button><button type='button' class='tg-btn' data-k='g' data-v='SE' aria-pressed='false'>SE</button><button type='button' class='tg-btn' data-k='g' data-v='XD-SE' aria-pressed='false'>XD-SE</button><button type='button' class='tg-btn' data-k='g' data-v='HSE' aria-pressed='false'>HSE</button><button type='button' class='tg-btn' data-k='g' data-v='XD-HSE' aria-pressed='false'>XD-HSE</button><button type='button' class='tg-btn' data-k='g' data-v='X' aria-pressed='false'>X</button><button type='button' class='tg-btn' data-k='g' data-v='V8' aria-pressed='false'>V8</button><button type='button' class='tg-btn' data-k='g' data-v='OCTA' aria-pressed='false'>OCTA</button><button type='button' class='tg-btn' data-k='g' data-v='特別仕様車' aria-pressed='false'>特別仕様車</button><button type='button' class='tg-btn' data-k='g' data-v='その他' aria-pressed='false'>その他</button></span><span class='fg'><b>エンジン</b><button type='button' class='tg-btn' data-k='e' data-v='D300' aria-pressed='false'>D300</button><button type='button' class='tg-btn' data-k='e' data-v='D350' aria-pressed='false'>D350</button><button type='button' class='tg-btn' data-k='e' data-v='P300' aria-pressed='false'>P300</button><button type='button' class='tg-btn' data-k='e' data-v='P400' aria-pressed='false'>P400</button><button type='button' class='tg-btn' data-k='e' data-v='V8' aria-pressed='false'>V8</button><button type='button' class='tg-btn' data-k='e' data-v='OCTA' aria-pressed='false'>OCTA</button><button type='button' class='tg-btn' data-k='e' data-v='不明' aria-pressed='false'>不明</button></span><span class='fg'><b>装備あり</b><button type='button' class='tg-btn' data-k='eq' data-v='0' aria-pressed='false'>HUD</button><button type='button' class='tg-btn' data-k='eq' data-v='1' aria-pressed='false'>屋根ガラス</button><button type='button' class='tg-btn' data-k='eq' data-v='2' aria-pressed='false'>エアサス</button><button type='button' class='tg-btn' data-k='eq' data-v='3' aria-pressed='false'>マトリLED</button><button type='button' class='tg-btn' data-k='eq' data-v='4' aria-pressed='false'>MERIDIAN</button><button type='button' class='tg-btn' data-k='eq' data-v='5' aria-pressed='false'>ClearSight</button><button type='button' class='tg-btn' data-k='eq' data-v='6' aria-pressed='false'>3列</button></span><span class='fg'><b>年式</b><select data-in='y1' aria-label='年式の下限'><option value=''>下限</option><option value='2020'>2020</option><option value='2021'>2021</option><option value='2022'>2022</option><option value='2023'>2023</option><option value='2024'>2024</option><option value='2025'>2025</option><option value='2026'>2026</option></select>〜<select data-in='y2' aria-label='年式の上限'><option value=''>上限</option><option value='2020'>2020</option><option value='2021'>2021</option><option value='2022'>2022</option><option value='2023'>2023</option><option value='2024'>2024</option><option value='2025'>2025</option><option value='2026'>2026</option></select></span><span class='fg'><b>総額</b><input class='n' data-in='p1' inputmode='numeric' placeholder='下限' aria-label='支払総額の下限（万円）'>〜<input class='n' data-in='p2' inputmode='numeric' placeholder='上限' aria-label='支払総額の上限（万円）'>万</span><span class='fg'><b>走行</b><select data-in='km' aria-label='走行距離の上限'><option value=''>指定なし</option><option value='5000'>5千km以内</option><option value='10000'>1万km以内</option><option value='20000'>2万km以内</option><option value='30000'>3万km以内</option><option value='50000'>5万km以内</option><option value='80000'>8万km以内</option></select></span><span class='fg'><b>相場比</b><select data-in='gm' aria-label='相場比の上限'><option value=''>指定なし</option><option value='0'>0%以下</option><option value='-5'>−5%以下</option><option value='-10'>−10%以下</option></select></span><span class='fg'><b>画面</b><button type='button' class='tg-btn' data-k='sc' data-v='10' aria-pressed='false'>10″</button><button type='button' class='tg-btn' data-k='sc' data-v='11.4' aria-pressed='false'>11.4″</button><button type='button' class='tg-btn' data-k='sc' data-v='13.1' aria-pressed='false'>13.1″</button></span><span class='fg'><b>地域</b><button type='button' class='tg-btn' data-k='r' data-v='北海道' aria-pressed='false'>北海道</button><button type='button' class='tg-btn' data-k='r' data-v='東北' aria-pressed='false'>東北</button><button type='button' class='tg-btn' data-k='r' data-v='関東' aria-pressed='false'>関東</button><button type='button' class='tg-btn' data-k='r' data-v='中部' aria-pressed='false'>中部</button><button type='button' class='tg-btn' data-k='r' data-v='近畿' aria-pressed='false'>近畿</button><button type='button' class='tg-btn' data-k='r' data-v='中国・四国' aria-pressed='false'>中国・四国</button><button type='button' class='tg-btn' data-k='r' data-v='九州・沖縄' aria-pressed='false'>九州・沖縄</button><button type='button' class='tg-btn' data-k='r' data-v='不明' aria-pressed='false'>不明</button></span><span class='fg'><b>来歴</b><button type='button' class='tg-btn' data-k='cert' data-v='1' aria-pressed='false'>認定のみ</button><button type='button' class='tg-btn' data-k='rep' data-v='0' aria-pressed='false'>修復歴なし</button><button type='button' class='tg-btn' data-k='rep' data-v='1' aria-pressed='false'>あり</button><button type='button' class='tg-btn' data-k='one' data-v='1' aria-pressed='false'>1オーナー</button><button type='button' class='tg-btn' data-k='wm' data-v='12' aria-pressed='false'>保証1年以上</button><button type='button' class='tg-btn' data-k='wm' data-v='24' aria-pressed='false'>2年</button></span><span class='fg'><b>表示する列</b><label class='col'><input type='checkbox' data-col='price' checked>目安・本体・値下げ</label> <label class='col'><input type='checkbox' data-col='car' checked>走行・登録・車検</label> <label class='col'><input type='checkbox' data-col='look' checked>色・画面</label> <label class='col'><input type='checkbox' data-col='eq' checked>装備</label> <label class='col'><input type='checkbox' data-col='spec' checked>認定車の諸元</label> <label class='col'><input type='checkbox' data-col='hist' checked>保証・来歴</label> <label class='col'><input type='checkbox' data-col='sale' checked>販売・掲載</label> </span><span class='fg'><button type='button' class='tg-btn' id='reset'>最初の状態に戻す</button><button type='button' class='tg-btn' id='all'>全件（掲載終了も）を見る</button></span></div></details>
 <div class="msg" id="error" hidden><b>データを読み込めませんでした。</b><br>通信状態を確認して、もう一度お試しください。<br><button type="button" class="tg-btn" id="retry">再読み込み</button></div>
 <div class="msg" id="empty" hidden><span id="emptytext"></span><br><button type="button" class="tg-btn" id="e-cond">今の条件を外す</button><button type="button" class="tg-btn" id="e-reset">最初の状態に戻す</button></div>
-<div id="list"></div>
-<button type="button" class="tg-btn more-btn" id="more" hidden></button>
-<footer>購入をすすめるものではありません。価格・掲載状況は取得時点のものです。装備・状態は現車と掲載元で確認してください。</footer>
+<div class="wrap" id="wrap"><table class="dt" id="tbl"><thead><tr><th class='c0' scope='col'><div>車（<span class='so' data-s='year'>年式</span>・グレード）<a class='q' href='ranking.html#gd-eng' target='_blank' rel='noopener' title='解説'>?</a></div><div>印・条件外の理由</div></th><th class='num' scope='col'><div><span class='so' data-s='price'>総額</span><a class='q' href='ranking.html#ex-ratio' target='_blank' rel='noopener' title='解説'>?</a></div><div><span class='so' data-s='gap'>相場比</span></div></th><th class='g-sale' scope='col'><div>掲載先</div><div>価格差</div></th><th class='num g-price' scope='col'><div><span class='so' data-s='fair'>目安</span></div><div><span class='so' data-s='diff'>差</span></div></th><th class='num g-price' scope='col'><div><span class='so' data-s='base'>本体</span></div><div><span class='so' data-s='fee'>諸費</span></div></th><th class='num g-price' scope='col'><div><span class='so' data-s='drop'>値下げ</span> <span class='so' data-s='dn'>回</span><a class='q' href='ranking.html#t-drop' target='_blank' rel='noopener' title='解説'>?</a></div><div>推移</div></th><th class='num g-sale' scope='col'><div><span class='so' data-s='first'>初出</span><a class='q' href='ranking.html#t-first' target='_blank' rel='noopener' title='解説'>?</a></div><div><span class='so' data-s='days'>日数</span></div></th><th class='num g-car' scope='col'><div><span class='so' data-s='km'>走行</span></div><div><span class='so' data-s='kmy'>年平均</span></div></th><th class='num g-car' scope='col'><div><span class='so' data-s='reg'>登録</span></div><div><span class='so' data-s='insp'>車検</span></div></th><th class='g-look' scope='col'><div><span class='so' data-s='color'>外装色</span><a class='q' href='ranking.html#t-color' target='_blank' rel='noopener' title='解説'>?</a></div><div>内装</div></th><th class='num g-look' scope='col'><div><span class='so' data-s='sc'>画面</span><a class='q' href='ranking.html#ex-screen' target='_blank' rel='noopener' title='解説'>?</a></div></th><th class='g-sale' scope='col'><div><span class='so' data-s='dealer'>販売店</span></div><div><span class='so' data-s='r'>県・地域</span></div></th><th class='fl g-eq' scope='col' title='HUD'><a class='q' href='ranking.html#ex-hud' target='_blank' rel='noopener' title='解説'>?</a><br><span class='v'><span class='so' data-s='eq0'>HUD</span></span></th><th class='fl g-eq' scope='col' title='パノラミックルーフ'><a class='q' href='ranking.html#ex-roof' target='_blank' rel='noopener' title='解説'>?</a><br><span class='v'><span class='so' data-s='eq1'>屋根</span></span></th><th class='fl g-eq' scope='col' title='エアサス'><a class='q' href='ranking.html#ex-air' target='_blank' rel='noopener' title='解説'>?</a><br><span class='v'><span class='so' data-s='eq2'>エアサス</span></span></th><th class='fl g-eq' scope='col' title='マトリックスLED'><a class='q' href='ranking.html#ex-light' target='_blank' rel='noopener' title='解説'>?</a><br><span class='v'><span class='so' data-s='eq3'>M-LED</span></span></th><th class='fl g-eq' scope='col' title='MERIDIAN'><a class='q' href='ranking.html#ex-sound' target='_blank' rel='noopener' title='解説'>?</a><br><span class='v'><span class='so' data-s='eq4'>MERI</span></span></th><th class='fl g-eq' scope='col' title='ClearSight'><a class='q' href='ranking.html#ex-adas' target='_blank' rel='noopener' title='解説'>?</a><br><span class='v'><span class='so' data-s='eq5'>CSミラー</span></span></th><th class='fl g-eq' scope='col' title='3列シート'><a class='q' href='ranking.html#ex-body' target='_blank' rel='noopener' title='解説'>?</a><br><span class='v'><span class='so' data-s='eq6'>3列席</span></span></th><th class='g-eq' scope='col'><div>その他装備</div></th><th class='g-spec' scope='col'><div><span class='so' data-s='opt'>OP額</span><a class='q' href='ranking.html#ex-packs' target='_blank' rel='noopener' title='解説'>?</a></div><div>主なOP</div></th><th class='num g-spec' scope='col'><div><span class='so' data-s='newp'>新車</span><a class='q' href='ranking.html#ex-surcharge' target='_blank' rel='noopener' title='解説'>?</a></div><div><span class='so' data-s='ratio'>残価</span></div></th><th class='g-hist' scope='col'><div><span class='so' data-s='wm'>保証</span><a class='q' href='ranking.html#ex-approved' target='_blank' rel='noopener' title='解説'>?</a></div><div>整備</div></th><th class='g-hist' scope='col'><div>1オーナー</div><div>記録簿</div></th><th class='g-hist' scope='col'><div>修復歴<a class='q' href='ranking.html#ex-repair' target='_blank' rel='noopener' title='解説'>?</a></div><div>鑑定</div></th></tr></thead><tbody id="rows"></tbody></table></div>
 </main><script>
 (function(){
-var DEF={cond:'1',st:'live',col:'',body:'',g:'',e:'',y1:'',y2:'',p1:'',p2:'',km:'',sc:'',r:'',cert:'',rep:'',q:'',sort:'gap'};
-var PAGE=50,S={},D=null,shown=PAGE;
+var DEF={cond:'1',st:'live',col:'',body:'',g:'',e:'',eq:'',y1:'',y2:'',p1:'',p2:'',km:'',gm:'',sc:'',r:'',cert:'',rep:'',one:'',wm:'',q:'',sort:'gap',dir:'',hide:''};
+var ASC={gap:1,price:1,fair:1,diff:1,base:1,fee:1,km:1,kmy:1,color:1,dealer:1,r:1};  // ほかの項目は、最初のクリックで大きい順・新しい順
+var S={},D=null;
 var $=function(s){return document.querySelector(s)},$$=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
 function read(){var u=new URLSearchParams(location.search);for(var k in DEF)S[k]=u.has(k)?u.get(k):DEF[k];}
 function write(){var u=new URLSearchParams();for(var k in DEF)if(S[k]!==DEF[k])u.set(k,S[k]);var q=u.toString();history.replaceState(null,'',location.pathname+(q?'?'+q:''));}
@@ -112,28 +145,35 @@ function match(c,cond){
   if(cond&&!c['in'])return false;
   var st=list('st');if(st.length&&st.indexOf(c.st)<0)return false;
   var col=list('col');if(col.length&&!c.fam.some(function(f){return col.indexOf(f)>=0}))return false;
-  var pairs=[['body',c.body],['g',c.g],['e',c.e],['sc',c.sc],['r',c.r]];
+  var pairs=[['body',c.body],['g',c.g],['e',c.e],['sc',c.sc===null?'':String(c.sc)],['r',c.r]];
   for(var i=0;i<pairs.length;i++){var v=list(pairs[i][0]);if(v.length&&v.indexOf(pairs[i][1])<0)return false;}
-  var y1=num(S.y1),y2=num(S.y2),p1=num(S.p1),p2=num(S.p2),km=num(S.km);
+  if(!list('eq').every(function(x){return c.eq.indexOf(+x)>=0}))return false;
+  var y1=num(S.y1),y2=num(S.y2),p1=num(S.p1),p2=num(S.p2),km=num(S.km),gm=num(S.gm),wm=num(S.wm);
   if(y1!==null&&!(c.y>=y1))return false;if(y2!==null&&!(c.y<=y2))return false;
   if(p1!==null&&!(c.p!==null&&c.p>=p1))return false;if(p2!==null&&!(c.p!==null&&c.p<=p2))return false;
   if(km!==null&&!(c.k!==null&&c.k<=km))return false;
-  if(S.cert==='1'&&!c.cert)return false;
+  if(gm!==null&&!(c.gap!==null&&c.gap<=gm))return false;
+  if(wm!==null&&!(c.wm!==null&&c.wm>=wm))return false;
+  if(S.cert==='1'&&!c.cert)return false;if(S.one==='1'&&!c.one)return false;
   if(S.rep==='0'&&c.rep)return false;if(S.rep==='1'&&!c.rep)return false;
   var words=norm(S.q).split(/\s+/).filter(Boolean);
-  for(var j=0;j<words.length;j++)if(c.q.indexOf(words[j])<0)return false;
+  for(var j=0;j<words.length;j++){var w=words[j];
+    if(w.charAt(0)==='-'&&w.length>1){if(c.q.indexOf(w.slice(1))>=0)return false;}else if(c.q.indexOf(w)<0)return false;}
   return true;
 }
-var KEY={gap:[function(c){return c.gap},1],price:[function(c){return c.p},1],priced:[function(c){return c.p},-1],km:[function(c){return c.k},1],
-  year:[function(c){return c.y},-1],first:[function(c){return c.first},-1],drop:[function(c){return c.drop||null},-1]};
-function sorted(a){var k=KEY[S.sort]||KEY.gap,f=k[0],d=k[1];
-  return a.map(function(c,i){return [c,i]}).sort(function(x,y){var u=f(x[0]),v=f(y[0]);
+function val(c,k){if(k.slice(0,2)==='eq'&&k.length===3)return c.eqv[+k.charAt(2)];if(k==='year')return c.y;if(k==='price')return c.p;if(k==='km')return c.k;return c[k];}
+function dir(){return S.dir?+S.dir:(ASC[S.sort]?1:-1);}
+function sorted(a){var k=S.sort,d=dir();
+  return a.map(function(c,i){return [val(c,k),i,c]}).sort(function(x,y){var u=x[0],v=y[0];
     var un=u===null||u===undefined,vn=v===null||v===undefined;if(un||vn)return un&&vn?x[1]-y[1]:(un?1:-1);
-    return u<v?-d:u>v?d:x[1]-y[1];}).map(function(p){return p[0]});}
+    return u<v?-d:u>v?d:x[1]-y[1];}).map(function(p){return p[2]});}
 function syncUI(){
-  $$('[data-k]').forEach(function(b){var k=b.dataset.k,v=b.dataset.v,on=k==='cond'||k==='cert'?S[k]==='1':k==='rep'?S.rep===v:list(k).indexOf(v)>=0;b.setAttribute('aria-pressed',on?'true':'false');});
+  $$('[data-k]').forEach(function(b){var k=b.dataset.k,v=b.dataset.v,on=k==='cond'||k==='cert'||k==='one'?S[k]==='1':k==='rep'||k==='wm'?S[k]===v:list(k).indexOf(v)>=0;b.setAttribute('aria-pressed',on?'true':'false');});
   $$('[data-in]').forEach(function(i){if(document.activeElement!==i)i.value=S[i.dataset.in];});
-  var n=0;for(var k in DEF)if(['cond','sort','q','col'].indexOf(k)<0&&S[k]!==DEF[k])n++;
+  var hide=list('hide');$$('[data-col]').forEach(function(c){c.checked=hide.indexOf(c.dataset.col)<0;});
+  $('#tbl').className='dt '+hide.map(function(h){return 'hide-'+h}).join(' ');
+  $$('.so').forEach(function(s){var on=s.dataset.s===S.sort;s.className='so'+(on?' on '+(dir()>0?'asc':'desc'):'');});
+  var n=0;for(var k in DEF)if(['cond','sort','dir','hide','q','col'].indexOf(k)<0&&S[k]!==DEF[k])n++;
   $('#nf').textContent=n?'（'+n+'）':'';
 }
 function render(){
@@ -141,23 +181,22 @@ function render(){
   var cond=S.cond==='1',hit=sorted(D.cars.filter(function(c){return match(c,cond)}));
   var all=cond?D.cars.filter(function(c){return match(c,false)}).length:hit.length;
   $('#count').innerHTML='該当 '+hit.length+'台'+(cond?'<small>今の条件を外すと '+all+'台</small>':'<small>今の条件は外しています</small>');
-  $('#list').innerHTML=hit.slice(0,shown).map(function(c){return c.h}).join('');
-  var rest=hit.length-Math.min(shown,hit.length);
-  $('#more').hidden=rest<=0;$('#more').textContent='さらに表示（残り '+rest+'台）';
+  $('#rows').innerHTML=hit.map(function(c){return c.h}).join('');
+  $('#wrap').hidden=!hit.length;
   var empty=$('#empty');empty.hidden=hit.length>0;
-  if(!hit.length){$('#emptytext').textContent=cond&&all?'今の条件に合う車はありません。条件を外すと '+all+'台あります。':'この絞り込みに合う車はありません。';
-    $('#e-cond').hidden=!cond;}
+  if(!hit.length){$('#emptytext').textContent=cond&&all?'今の条件に合う車はありません。条件を外すと '+all+'台あります。':'この絞り込みに合う車はありません。';$('#e-cond').hidden=!(cond&&all);}
 }
-function change(){shown=PAGE;write();render();}
-function reset(all){var keep=S.sort;for(var k in DEF)S[k]=DEF[k];S.sort=keep;if(all){S.cond='0';}change();}
+function change(){write();render();$('#wrap').scrollTop=0;}
+function reset(all){var keep=[S.sort,S.dir,S.hide];for(var k in DEF)S[k]=DEF[k];S.sort=keep[0];S.dir=keep[1];S.hide=keep[2];if(all){S.cond='0';S.st='';}change();}
 document.addEventListener('click',function(ev){
+  var s=ev.target.closest&&ev.target.closest('.so');
+  if(s){var key=s.dataset.s;if(S.sort===key)S.dir=String(-dir());else{S.sort=key;S.dir='';}change();return;}
   var b=ev.target.closest&&ev.target.closest('button');if(!b)return;
   if(b.dataset.k){var k=b.dataset.k,v=b.dataset.v;
-    if(k==='cond'||k==='cert')S[k]=S[k]==='1'?(k==='cond'?'0':''):'1';
-    else if(k==='rep')S.rep=S.rep===v?'':v;
+    if(k==='cond'||k==='cert'||k==='one')S[k]=S[k]==='1'?(k==='cond'?'0':''):'1';
+    else if(k==='rep'||k==='wm')S[k]=S[k]===v?'':v;
     else{var a=list(k),i=a.indexOf(v);if(i<0)a.push(v);else a.splice(i,1);S[k]=a.join(',');}
     change();}
-  else if(b.id==='more'){shown+=PAGE;render();}
   else if(b.id==='reset'||b.id==='e-reset')reset(false);
   else if(b.id==='all')reset(true);
   else if(b.id==='e-cond'){S.cond='0';change();}
@@ -165,21 +204,16 @@ document.addEventListener('click',function(ev){
 });
 var timer=null;
 $$('[data-in]').forEach(function(i){i.addEventListener(i.tagName==='SELECT'?'change':'input',function(){S[i.dataset.in]=i.value.trim();clearTimeout(timer);timer=setTimeout(change,i.tagName==='SELECT'?0:250);});});
-var form=$('#qform');form.addEventListener('submit',function(ev){ev.preventDefault();document.activeElement.blur();});
-// 解説ページや掲載サイトから戻ったとき、同じ位置に戻す
-if('scrollRestoration' in history)history.scrollRestoration='manual';
-addEventListener('pagehide',function(){try{sessionStorage.setItem('search-pos',JSON.stringify({u:location.search,y:scrollY,n:shown}));}catch(e){}});
+$$('[data-col]').forEach(function(c){c.addEventListener('change',function(){var h=list('hide'),i=h.indexOf(c.dataset.col);if(c.checked&&i>=0)h.splice(i,1);else if(!c.checked&&i<0)h.push(c.dataset.col);S.hide=h.join(',');write();syncUI();});});
+$('#qform').addEventListener('submit',function(ev){ev.preventDefault();document.activeElement.blur();});
+if(matchMedia('(max-width:700px)').matches)$('#fbox').open=false;
 read();syncUI();
 fetch('search.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(j){
   if(!j||!j.cars||!j.cars.length)throw new Error('empty');D=j;
   $('#sub').textContent=(+j.date.slice(5,7))+'/'+(+j.date.slice(8,10))+' 取得・掲載中 '+j.counts.live+'台・売却済 '+j.counts.sold+'台・終了 '+j.counts.ended+'台';
   $('#crit').textContent=j.criteria;
-  var pos=null;try{pos=JSON.parse(sessionStorage.getItem('search-pos'));}catch(e){}
-  var nav=performance.getEntriesByType('navigation')[0];
-  var back=pos&&pos.u===location.search&&nav&&nav.type!=='navigate';
-  if(back)shown=pos.n||PAGE;
-  render();if(back)scrollTo(0,pos.y);
-}).catch(function(){$('#sub').textContent='';$('#count').textContent='';$('#error').hidden=false;});
+  render();
+}).catch(function(){$('#sub').textContent='';$('#count').textContent='';$('#wrap').hidden=true;$('#error').hidden=false;});
 })();
 </script><script id="nv-js">(function(){var b=document.querySelector('.nv-btn'),p=document.getElementById('nv-panel');if(!b||!p)return;
 function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'メニューを閉じる':'メニューを開く');}
