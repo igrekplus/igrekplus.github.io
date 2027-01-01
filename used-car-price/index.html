@@ -79,8 +79,23 @@ select { background: var(--surface); border: 1px solid var(--axis); border-radiu
 .mark:focus-visible circle.dot, .mark:focus-visible path { stroke: var(--ink); stroke-width: 2; }
 @media (max-width: 560px) { .hero .num { font-size: 2.75rem; } main { padding-top: 20px; } select { min-width: 96px; } }
 </style>
-</head>
-<body>
+<style id="nv-css">
+.nv{--nv-bg:#fff;--nv-fg:#1f2328;--nv-mut:#59636e;--nv-line:#d0d7de;--nv-acc:#0a58c9;--nv-on:#eaf2ff}
+@media(prefers-color-scheme:dark){.nv{--nv-bg:#161b22;--nv-fg:#e6edf3;--nv-mut:#9198a1;--nv-line:#30363d;--nv-acc:#58a6ff;--nv-on:#0c2d6b}}
+.nv{position:absolute;top:6px;right:8px;z-index:30;font:16px/1.4 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
+.nv-btn{width:44px;height:44px;display:flex;align-items:center;justify-content:center;border:1px solid var(--nv-line);border-radius:10px;background:var(--nv-bg);color:var(--nv-fg);cursor:pointer;padding:0}
+.nv-btn svg{width:22px;height:22px;stroke:currentColor;stroke-width:2;stroke-linecap:round;fill:none}
+.nv-btn .x{display:none}.nv-btn[aria-expanded=true] .b{display:none}.nv-btn[aria-expanded=true] .x{display:block}
+.nv-panel{position:absolute;top:50px;right:0;width:min(86vw,300px);background:var(--nv-bg);color:var(--nv-fg);border:1px solid var(--nv-line);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.25);padding:4px}
+.nv-panel[hidden]{display:none}
+.nv-panel a{display:flex;flex-direction:column;justify-content:center;min-height:48px;padding:.3rem .7rem;border-radius:8px;color:var(--nv-fg);text-decoration:none}
+.nv-panel a small{color:var(--nv-mut);font-size:.76rem;font-weight:400}
+.nv-panel a[aria-current=page]{background:var(--nv-on);color:var(--nv-acc);font-weight:700}
+.nv-panel a[aria-current=page] small{color:var(--nv-mut)}
+.nv-panel .t{padding:.3rem .7rem 0;color:var(--nv-mut);font-size:.74rem}
+h1{padding-right:56px}
+</style></head>
+<body><div class="nv"><button class="nv-btn" type="button" aria-expanded="false" aria-controls="nv-panel" aria-label="メニューを開く"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="b" d="M4 7h16M4 12h16M4 17h16"/><path class="x" d="M6 6l12 12M18 6L6 18"/></svg></button><nav class="nv-panel" id="nv-panel" aria-label="車のページ" hidden><div class="t">車のページ</div><a href="ranking.html">今日の順位<small>上位20台・紹介済み・売れた車</small></a><a href="daily-pick.html">今日の1台<small>毎朝の1台のおすすめ</small></a><a href="./" aria-current="page">値落ちと相場<small>ディフェンダー中古車の値落ち</small></a><a href="../car-news-report/">車の最新情報レポート<small>2週間ごとの新車・中古の動き</small></a><a href="../car-journal/">車選びジャーナル<small>DRIVE THE POSSIBILITY</small></a></nav></div>
 <div class="viz-root"><main>
 <h1>ディフェンダー（2020年〜）中古車の値落ちと相場</h1>
 <p class="sub" id="sub"></p>
@@ -481,5 +496,9 @@ select { background: var(--surface); border: 1px solid var(--axis); border-radiu
   if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
 })();
 </script>
-</body>
+<script id="nv-js">(function(){var b=document.querySelector('.nv-btn'),p=document.getElementById('nv-panel');if(!b||!p)return;
+function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'メニューを閉じる':'メニューを開く');}
+b.addEventListener('click',function(e){e.stopPropagation();set(p.hidden);});
+document.addEventListener('click',function(e){if(!p.hidden&&!p.contains(e.target))set(false);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!p.hidden){set(false);b.focus();}});})();</script></body>
 </html>
