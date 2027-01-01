@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T13:10:50+09:00",
+ "generated_at": "2027-01-01T13:34:42+09:00",
  "criteria": "110・修復歴なし・グレードS以上・支払総額780〜1020万円・白系の色を除く・色名に「白」「ホワイト」を含む色（薄灰白など）を除く・グレードXを除く・離島を除く・2027-01-01 に掲載中",
  "pick": {
   "vehicle_id": "carsensor:AU7401711405",
@@ -139,7 +139,7 @@
    "warranty": "販売店保証 2027年1月・無制限",
    "sold": false,
    "screen": {
-    "inch": "10〜11.4",
+    "inch": "11.4",
     "estimated": true
    },
    "introduced_dates": [
@@ -352,7 +352,7 @@
    "warranty": "販売店保証 1ヵ月・無制限",
    "sold": false,
    "screen": {
-    "inch": "10〜11.4",
+    "inch": "11.4",
     "estimated": true
    },
    "introduced_dates": [],
@@ -527,7 +527,7 @@
    "warranty": "販売店保証 3ヵ月・3,000km",
    "sold": false,
    "screen": {
-    "inch": "10〜11.4",
+    "inch": "11.4",
     "estimated": true
    },
    "introduced_dates": [],
@@ -730,7 +730,7 @@
    "warranty": "販売店保証 12ヵ月・無制限",
    "sold": false,
    "screen": {
-    "inch": "10〜11.4",
+    "inch": "10",
     "estimated": true
    },
    "introduced_dates": [],
@@ -778,7 +778,7 @@
    "warranty": "販売店保証 3ヵ月・3,000km",
    "sold": false,
    "screen": {
-    "inch": "10〜11.4",
+    "inch": "11.4",
     "estimated": true
    },
    "introduced_dates": [],
@@ -833,7 +833,7 @@
    "warranty": "なし",
    "sold": false,
    "screen": {
-    "inch": "10〜11.4",
+    "inch": "11.4",
     "estimated": true
    },
    "introduced_dates": [],
@@ -940,7 +940,7 @@
    "warranty": "販売店保証 1ヵ月・無制限",
    "sold": false,
    "screen": {
-    "inch": "10〜11.4",
+    "inch": "11.4",
     "estimated": true
    },
    "introduced_dates": [],
@@ -1001,7 +1001,7 @@
    "warranty": "販売店保証 6ヵ月・無制限",
    "sold": false,
    "screen": {
-    "inch": "10〜11.4",
+    "inch": "10",
     "estimated": true
    },
    "introduced_dates": [],
@@ -1113,7 +1113,7 @@
    "warranty": "販売店保証 1ヵ月・無制限",
    "sold": false,
    "screen": {
-    "inch": "10〜11.4",
+    "inch": "11.4",
     "estimated": true
    },
    "introduced_dates": [],
@@ -1362,7 +1362,7 @@
    "warranty": "ディーラー保証 2年・無制限",
    "sold": false,
    "screen": {
-    "inch": "10〜11.4",
+    "inch": "10",
     "estimated": true
    },
    "introduced_dates": [],
@@ -1410,7 +1410,7 @@
    "warranty": "販売店保証 6ヵ月・無制限",
    "sold": false,
    "screen": {
-    "inch": "10〜11.4",
+    "inch": "11.4",
     "estimated": true
    },
    "introduced_dates": [],
@@ -1780,7 +1780,7 @@
    "warranty": "販売店保証 1ヵ月・無制限",
    "sold": false,
    "screen": {
-    "inch": "10〜11.4",
+    "inch": "10",
     "estimated": true
    },
    "introduced_dates": [],
@@ -1892,7 +1892,7 @@
    "warranty": "販売店保証 6ヵ月・無制限",
    "sold": false,
    "screen": {
-    "inch": "10〜11.4",
+    "inch": "11.4",
     "estimated": true
    },
    "introduced_dates": [],
@@ -1939,7 +1939,7 @@
    "warranty": "販売店保証 3ヵ月・3,000km",
    "sold": false,
    "screen": {
-    "inch": "10〜11.4",
+    "inch": "10",
     "estimated": true
    },
    "introduced_dates": [],
@@ -2113,7 +2113,7 @@
    "warranty": "販売店保証 1ヵ月・無制限",
    "sold": false,
    "screen": {
-    "inch": "10〜11.4",
+    "inch": "11.4",
     "estimated": true
    },
    "introduced_dates": [],
@@ -2294,7 +2294,7 @@
    "warranty": "販売店保証 1ヵ月・無制限",
    "sold": false,
    "screen": {
-    "inch": "10〜11.4",
+    "inch": "10",
     "estimated": true
    },
    "introduced_dates": [],
@@ -2360,7 +2360,7 @@
    "warranty": "販売店保証 1ヵ月・1,000km",
    "sold": false,
    "screen": {
-    "inch": "10〜11.4",
+    "inch": "10",
     "estimated": true
    },
    "introduced_dates": [],
@@ -2570,7 +2570,7 @@
    "warranty": "認定中古車保証 2年・距離無制限",
    "sold": false,
    "screen": {
-    "inch": "10〜11.4",
+    "inch": "11.4",
     "estimated": true
    },
    "introduced_dates": [],
@@ -2610,7 +2610,7 @@
    "warranty": "販売店保証 1ヵ月・1,000km",
    "sold": false,
    "screen": {
-    "inch": "10〜11.4",
+    "inch": "11.4",
     "estimated": true
    },
    "introduced_dates": [],
@@ -2661,7 +2661,7 @@
    "warranty": "24ヶ月・走行無制限",
    "sold": false,
    "screen": {
-    "inch": "10〜11.4",
+    "inch": "11.4",
     "estimated": true
    },
    "introduced_dates": [],
@@ -2845,7 +2845,7 @@
    "warranty": "販売店保証 3年・無制限",
    "sold": false,
    "screen": {
-    "inch": "10〜11.4",
+    "inch": "11.4",
     "estimated": true
    },
    "introduced_dates": [],
@@ -2962,7 +2962,7 @@
    "warranty": "販売店保証 24ヵ月・無制限",
    "sold": false,
    "screen": {
-    "inch": "10〜11.4",
+    "inch": "11.4",
     "estimated": true
    },
    "introduced_dates": [],
@@ -3272,7 +3272,7 @@
    "warranty": "認定中古車保証 2年・距離無制限",
    "sold": true,
    "screen": {
-    "inch": "10〜11.4",
+    "inch": "11.4",
     "estimated": true
    },
    "introduced_dates": [],
@@ -3613,7 +3613,7 @@
    ],
    "today_rank": 2,
    "screen": {
-    "inch": "10〜11.4",
+    "inch": "11.4",
     "estimated": true
    },
    "in_cond": true
@@ -3839,7 +3839,7 @@
    ],
    "today_rank": null,
    "screen": {
-    "inch": "10〜11.4",
+    "inch": "11.4",
     "estimated": true
    },
    "in_cond": false
@@ -3923,7 +3923,7 @@
    ],
    "today_rank": null,
    "screen": {
-    "inch": "10〜11.4",
+    "inch": "11.4",
     "estimated": true
    },
    "in_cond": false
