@@ -1,135 +1,148 @@
 {
- "date": "2027-01-01",
- "generated_at": "2027-01-01T06:29:23+09:00",
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T06:33:20+09:00",
  "coverage": [
   {
    "source": "公式認定",
    "count": 412,
-   "prev_day": "2026-12-31",
+   "prev_day": "2027-01-01",
    "prev_count": 412,
    "status": "ok"
   },
   {
    "source": "カーセンサー",
-   "count": 786,
-   "prev_day": "2026-12-31",
-   "prev_count": 785,
+   "count": 777,
+   "prev_day": "2027-01-01",
+   "prev_count": 786,
    "status": "ok"
   },
   {
    "source": "グーネット",
-   "count": 630,
-   "prev_day": "2026-12-31",
-   "prev_count": 645,
+   "count": 629,
+   "prev_day": "2027-01-01",
+   "prev_count": 630,
    "status": "ok"
   },
   {
    "source": "車選び",
-   "count": 440,
-   "prev_day": "2026-12-31",
+   "count": 442,
+   "prev_day": "2027-01-01",
    "prev_count": 440,
    "status": "ok"
   },
   {
    "source": "ネクステージ",
    "count": 85,
-   "prev_day": "2026-12-31",
+   "prev_day": "2027-01-01",
    "prev_count": 85,
    "status": "ok"
   },
   {
    "source": "ガリバー",
-   "count": 20,
-   "prev_day": "2026-12-31",
-   "prev_count": 21,
+   "count": 19,
+   "prev_day": "2027-01-01",
+   "prev_count": 20,
    "status": "ok"
   }
  ],
- "criteria": "110・修復歴なし・グレードS以上・支払総額780〜1020万円・白系の色を除く・離島を除く・2027-01-01 に掲載中",
+ "criteria": "110・修復歴なし・グレードS以上・支払総額780〜1020万円・白系の色を除く・色名に「白」「ホワイト」を含む色（薄灰白など）を除く・グレードXを除く・離島を除く・2027-01-02 に掲載中",
  "ranking": "A4（グレード・色込み）の目安との差（%）が小さい順で、まだ紹介していない車の中の1位（紹介済みの車は出さない。1位が紹介済みの日は「1位は変わらず」と添える）",
  "pick": {
-  "vehicle_id": "carsensor:AU7401711405",
-  "model_year": 2025,
+  "vehicle_id": "carsensor:AU7614149796",
+  "model_year": 2026,
   "grade": "X-DYNAMIC SE",
   "powertrain": "D350",
-  "mileage_km": 14000,
-  "color": "灰",
-  "prefecture": "千葉県",
-  "price_total_man": 867.7,
-  "fair_a4_man": 983.1,
-  "gap_man": -115.4,
-  "gap_pct": -11.7,
-  "first_seen": "2026-12-04",
+  "mileage_km": 51,
+  "color": "緑Ｍ",
+  "prefecture": "栃木県",
+  "price_total_man": 982.5,
+  "fair_a4_man": 1120.6,
+  "gap_man": -138.1,
+  "gap_pct": -12.3,
+  "first_seen": "2026-12-20",
   "history": [
    {
-    "date": "2026-12-04",
-    "price_man": 868.7
-   },
-   {
-    "date": "2026-12-08",
-    "price_man": 868.2
+    "date": "2026-12-20",
+    "price_man": 1002.5
    },
    {
     "date": "2026-12-29",
-    "price_man": 867.7
+    "price_man": 982.5
    }
   ],
-  "warranty": "販売店保証 3ヵ月・3,000km",
-  "ai_verdict": "本命",
-  "ai_reason": "X-DYNAMIC SE D350、2025年・1.4万km・カルパチアングレイ・ワンオーナー（AVIX鎌ヶ谷）。アダプティブダイナミクス・黒革14ウェイ・クーラーボックス。保証3か月/3,000km。外観もきれい。 グーネット鑑定は外装4・内装5。",
-  "url": "https://www.carsensor.net/usedcar/detail/AU7401711405/index.html",
+  "warranty": "ディーラー保証 2年・無制限",
+  "ai_verdict": null,
+  "ai_reason": "",
+  "url": "https://www.carsensor.net/usedcar/detail/AU7614149796/index.html",
   "source": "カーセンサー",
-  "dealer": "（株）アビックスコーポレーション ＡＶＩＸ　ＩＭＰＯＲＴ　鎌ヶ谷店",
+  "dealer": "ジャガー・ランドローバー宇都宮",
   "listings": [
    {
     "source": "カーセンサー",
-    "dealer": "（株）アビックスコーポレーション ＡＶＩＸ　ＩＭＰＯＲＴ　鎌ヶ谷店",
-    "price_man": 867.7,
-    "url": "https://www.carsensor.net/usedcar/detail/AU7401711405/index.html"
+    "dealer": "ジャガー・ランドローバー宇都宮",
+    "price_man": 982.5,
+    "url": "https://www.carsensor.net/usedcar/detail/AU7614149796/index.html",
+    "key": "carsensor:AU7614149796"
+   },
+   {
+    "source": "車選び",
+    "dealer": "ジャガー・ランドローバー宇都宮",
+    "price_man": 982.5,
+    "url": "https://www.kurumaerabi.com/usedcar/detail/40017007-9032205/",
+    "key": "kurumaerabi:40017007-9032205"
    },
    {
     "source": "グーネット",
-    "dealer": "ＡＶＩＸ　ＩＭＰＯＲＴ　鎌ヶ谷店　（株）アビックスコーポレーション",
-    "price_man": 867.7,
-    "url": "https://www.webcg.net/feature/used/details/700950006030261010001"
+    "dealer": "ジャガー・ランドローバー宇都宮　ミッドランズ株式会社",
+    "price_man": 982.5,
+    "url": "https://www.webcg.net/feature/used/details/700957250430261221002",
+    "key": "goonet:700957250430261221002"
    }
   ]
  },
  "rank1_unchanged": {
-  "label": "2025年 X D350",
-  "vehicle_id": "goonet:700080312930261202001",
+  "label": "2025年 X-DYNAMIC HSE D350",
+  "vehicle_id": "carsensor:AU7621143494",
   "model_year": 2025,
-  "grade": "X",
+  "grade": "X-DYNAMIC HSE",
   "powertrain": "D350",
-  "mileage_km": 2000,
-  "color": "ライトゴールド",
-  "prefecture": "大分県",
-  "price_total_man": 938.0,
-  "fair_a4_man": 1175.1,
-  "gap_man": -237.1,
-  "gap_pct": -20.2,
-  "first_seen": "2026-12-10",
+  "mileage_km": 15000,
+  "color": "深灰Ｍ",
+  "prefecture": "埼玉県",
+  "price_total_man": 899.9,
+  "fair_a4_man": 1044.0,
+  "gap_man": -144.1,
+  "gap_pct": -13.8,
+  "first_seen": "2026-12-23",
   "history": [
    {
-    "date": "2026-12-10",
-    "price_man": 938.0
+    "date": "2026-12-23",
+    "price_man": 899.9
    }
   ],
   "warranty": "なし",
   "ai_verdict": null,
   "ai_reason": "",
-  "url": "https://www.webcg.net/feature/used/details/700080312930261202001",
-  "source": "グーネット",
-  "dealer": "有限会社　上野自動車",
+  "url": "https://www.carsensor.net/usedcar/detail/AU7621143494/index.html",
+  "source": "カーセンサー",
+  "dealer": "ＡＫＡＬＡＦＵＬ　熊谷店",
   "listings": [
    {
+    "source": "カーセンサー",
+    "dealer": "ＡＫＡＬＡＦＵＬ　熊谷店",
+    "price_man": 899.9,
+    "url": "https://www.carsensor.net/usedcar/detail/AU7621143494/index.html",
+    "key": "carsensor:AU7621143494"
+   },
+   {
     "source": "グーネット",
-    "dealer": "有限会社　上野自動車",
-    "price_man": 938.0,
-    "url": "https://www.webcg.net/feature/used/details/700080312930261202001"
+    "dealer": "株式会社ＡＫＡＬＡＦＵＬ　アカラフル熊谷店",
+    "price_man": 899.9,
+    "url": "https://www.webcg.net/feature/used/details/700040472530261221002",
+    "key": "goonet:700040472530261221002"
    }
   ]
  },
- "n_matched": 265,
+ "n_matched": 214,
  "status": "ok"
 }
