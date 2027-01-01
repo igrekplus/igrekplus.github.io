@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,">
+<title>ディフェンダー 条件で検索（2027-01-01）</title><style>
+:root{--bg:#fff;--fg:#1f2328;--mut:#59636e;--card:#f6f8fa;--line:#d0d7de;--acc:#0969da;--good:#1a7f37;--goodbg:#dafbe1;--warn:#7d4e00;--warnbg:#fff8c5;--bad:#b3261e;--badbg:#ffebe9;--grey:#eaeef2;--btn:#0a58c9}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1117;--fg:#e6edf3;--mut:#9198a1;--card:#161b22;--line:#30363d;--acc:#58a6ff;--good:#56d364;--goodbg:#12261e;--warn:#e3b341;--warnbg:#272115;--bad:#ff7b72;--badbg:#2d1619;--grey:#21262d;--btn:#1f6feb}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:640px;margin:0 auto;padding:0 12px 32px}
+header{padding:10px 0 2px}header h1{font-size:1.05rem;margin:0}header .sub{color:var(--mut);font-size:.8rem}
+.sm{color:var(--mut);font-size:.82rem;margin:.15rem 0}small{font-size:.6em;font-weight:normal;margin-left:.05em}
+a{color:var(--acc)}
+.tools{display:flex;flex-wrap:wrap;gap:0 1rem}
+details.cond{color:var(--mut);font-size:.86rem}details.cond[open]{flex:1 1 100%}details.cond summary{cursor:pointer;color:var(--acc);min-height:44px;display:flex;align-items:center}
+details.cond p{margin:.2rem 0 .5rem}
+.hero{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:.4rem 0}
+.hero h2{font-size:1.05rem;margin:.3rem 0 0;line-height:1.35}.pill{display:inline-block;background:#1a7f37;color:#fff;font-size:.75rem;font-weight:700;border-radius:99px;padding:0 .6rem}
+.big{font-size:2.1rem;font-weight:800;line-height:1.2;display:flex;align-items:baseline;flex-wrap:wrap;gap:.2rem .5rem}.big small{font-size:.45em}
+.pin{display:flex;flex-wrap:wrap;align-items:center;gap:.1rem .35rem;min-height:44px;margin-top:.1rem;font-size:.88rem;text-decoration:none;color:var(--acc)}.pin .pt{font-weight:600}.pin .tt{color:var(--fg);font-size:.9rem}.pin .pr{font-size:1rem;color:var(--fg)}
+details.more summary{cursor:pointer;color:var(--acc);min-height:44px;display:flex;align-items:center;font-size:.9rem}
+nav.tabs{position:sticky;top:0;z-index:5;display:flex;gap:6px;background:var(--bg);padding:6px 0;border-bottom:1px solid var(--line);margin-top:.4rem}
+nav.tabs a{flex:1;min-height:44px;display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;background:var(--grey);color:var(--fg);border-radius:8px;font-size:.9rem;font-weight:600}
+section.blk{scroll-margin-top:62px}.row,.gd{scroll-margin-top:62px}h2.sec{font-size:1rem;margin:1rem 0 .2rem;display:flex;align-items:baseline;gap:.5rem;flex-wrap:wrap}h2.sec .sm{font-weight:400;margin:0}
+details.row{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:.3rem 0;padding:0 .6rem}
+details.row summary{list-style:none;cursor:pointer;padding:.35rem 0;min-height:44px;display:flex;flex-direction:column;justify-content:center}details.row summary::-webkit-details-marker{display:none}
+.l1::after{content:"▾";color:var(--mut);font-size:.8rem;flex:none;margin-left:.15rem}details.row[open] .l1::after{content:"▴"}
+.l1{display:flex;gap:.3rem;align-items:baseline;font-weight:700;font-size:.95rem;line-height:1.3}.rk{min-width:1.3rem;color:var(--mut)}.tt{flex:0 1 auto;min-width:0}.tg{margin-left:auto;display:flex;gap:.2rem;align-items:center;white-space:nowrap;flex-shrink:0}
+a.gl{color:inherit;text-decoration:underline dotted var(--mut);text-underline-offset:3px}
+.l2{display:flex;flex-wrap:wrap;gap:.15rem .18rem;align-items:center;margin:.1rem 0 0;min-width:0}.pr{font-size:1.04rem;font-weight:800;white-space:nowrap;margin-right:.05rem}.pr small{font-size:.6em}
+.hero .l2{margin:.2rem 0;gap:.25rem}.hero .ch{font-size:.8rem;padding:0 .5rem}
+.ch .dn,.ch.dn{color:#116329;font-weight:700}@media(prefers-color-scheme:dark){.ch .dn,.ch.dn{color:var(--good)}}.bd.out{background:var(--badbg);color:var(--bad)}.bd.ok{background:var(--goodbg);color:var(--good)}
+.ch{background:var(--grey);border-radius:99px;padding:0 .3rem;font-size:.7rem;line-height:1.5;white-space:nowrap}.ch.cc{border:1px solid rgba(128,128,128,.55);font-weight:600;overflow:hidden;text-overflow:ellipsis;max-width:12.5em}
+.bd{font-size:.72rem;border-radius:5px;padding:0 .3rem;font-weight:600;line-height:1.45}.bd.pick{background:#1a7f37;color:#fff}.bd.intro{background:#ddf4ff;color:#0550ae}
+@media(prefers-color-scheme:dark){.bd.intro{background:#0c2d6b;color:#79c0ff}}
+.bd.plain{background:var(--grey);color:var(--mut)}.bd.st-live{background:var(--goodbg);color:var(--good)}.bd.st-sold{background:var(--warnbg);color:var(--warn)}.bd.st-ended{background:var(--badbg);color:var(--bad)}.bd.sold{background:var(--warnbg);color:var(--warn)}
+.gap{font-size:.74rem;font-weight:700;border-radius:5px;padding:0 .3rem;white-space:nowrap;line-height:1.5}.g-good{background:var(--goodbg);color:var(--good)}.g-mid{background:var(--grey);color:var(--fg)}
+.dl{font-size:.74rem;font-weight:700}.dl.up{color:var(--good)}.dl.down{color:var(--bad)}.dl.new{background:var(--warnbg);color:var(--warn);border-radius:5px;padding:0 .3rem}.dl.same{color:var(--mut)}
+.det{border-top:1px dashed var(--line);padding:.4rem 0 .5rem}.chg{color:var(--fg);font-weight:600}
+.btn{display:flex;align-items:center;justify-content:center;min-height:46px;background:var(--btn);color:#fff!important;text-decoration:none;font-weight:700;border-radius:10px;margin:.4rem 0 .2rem}
+.others{display:flex;flex-wrap:wrap;gap:.4rem;margin:.2rem 0}.btn2{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 .9rem;border:1px solid var(--line);border-radius:10px;background:var(--grey);color:var(--fg)!important;text-decoration:none;font-weight:600;font-size:.9rem}
+details.fold{margin:.3rem 0}details.fold>summary{cursor:pointer;min-height:44px;padding:.5rem .7rem;background:var(--grey);border-radius:10px;font-weight:700;font-size:.92rem;display:flex;align-items:center}
+details.fold>summary::-webkit-details-marker{display:none}details.fold[open]>summary{margin-bottom:.3rem}
+.guide{padding:.2rem 0}.gd{border:1px solid var(--line);border-radius:10px;padding:.35rem .6rem;margin:.4rem 0;background:var(--card);color:var(--fg)}
+.gd h3{font-size:.92rem;margin:0 0 .15rem;display:flex;justify-content:space-between;gap:.5rem;flex-wrap:wrap;align-items:baseline}.gd h3 span{font-size:.78rem;font-weight:400;color:var(--mut)}
+.gd dl{display:grid;grid-template-columns:4.2em 1fr;gap:.05rem .5rem;margin:0;font-size:.82rem}.gd dt{color:var(--mut)}.gd dd{margin:0}
+.gd.hit,details.ex.hit{outline:2px solid var(--acc)}
+table.gt{border-collapse:collapse;width:100%;font-size:.8rem}table.gt th{text-align:left;white-space:nowrap;padding:.15rem .4rem .15rem 0;vertical-align:top}table.gt td{padding:.15rem .3rem .15rem 0;vertical-align:top}
+table.np td{text-align:right;font-variant-numeric:tabular-nums}
+details.ex{border:1px solid var(--line);border-radius:10px;margin:.4rem 0;background:var(--card);color:var(--fg)}details.ex>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;padding:0 .7rem;font-weight:700;font-size:.9rem;list-style:none}
+details.ex>summary::-webkit-details-marker{display:none}details.ex>summary::after{content:"▾";margin-left:auto;color:var(--mut)}details.ex[open]>summary::after{content:"▴"}
+details.ex h4{margin:.6rem .7rem .1rem;font-size:.86rem}details.ex p,details.ex ul{margin:.15rem .7rem .3rem;font-size:.84rem;line-height:1.6;color:var(--fg)}details.ex ul{padding-left:1.1rem}details.ex li{margin:.2rem 0}
+.gd dt a.gl{text-decoration:underline dotted var(--mut);text-underline-offset:3px}.ex-wrap{margin:.4rem 0}
+details.ex,details.ex li,h3.exg{scroll-margin-top:62px}a.gl.gc{text-decoration:none;cursor:pointer}a.gl.gc:hover{text-decoration:underline dotted}
+h3.exg{font-size:.95rem;margin:.9rem 0 .2rem;padding-top:.3rem;border-top:1px solid var(--line)}.ex-wrap>h3.exg:first-child{border-top:0;margin-top:.4rem}
+nav.exidx{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:.4rem 0}nav.exidx a.gl{min-height:44px;display:flex;align-items:center;padding:.1rem .6rem;background:var(--grey);border-radius:8px;font-size:.84rem;text-decoration:none;color:var(--fg);line-height:1.3}
+details.ex li.hit{background:var(--warnbg);border-radius:6px}table.gt+p.sm{margin-top:.4rem}
+footer{color:var(--mut);font-size:.76rem;margin-top:1rem}
+
+.qf{display:flex;flex-wrap:wrap;gap:6px;margin:.5rem 0}.qf input{flex:1 1 9rem;min-width:0}
+input,select{font:inherit;font-size:16px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);padding:0 .6rem}
+.tg-btn{font:inherit;font-size:.88rem;font-weight:600;min-height:44px;min-width:44px;padding:0 .7rem;border:1px solid var(--line);border-radius:10px;background:var(--grey);color:var(--fg);cursor:pointer}
+.tg-btn[aria-pressed=true]{background:var(--btn);border-color:var(--btn);color:#fff}
+.colors{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin:.2rem 0 .4rem}
+.cbtn{font:inherit;font-size:.9rem;font-weight:700;min-width:0;min-height:44px;border-radius:10px;border:1px solid rgba(128,128,128,.6);cursor:pointer;padding:0}
+.cbtn[aria-pressed=true]{outline:3px solid var(--acc);outline-offset:1px}.cbtn[aria-pressed=true]::before{content:"✓"}
+.fg{margin:.5rem 0}.fg b{display:block;font-size:.8rem;color:var(--mut);margin-bottom:.2rem}.fg .opts{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.fg input{width:7.5rem}
+.bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between;background:var(--bg);padding:6px 0;border-bottom:1px solid var(--line)}
+.bar .n{font-weight:800;font-size:1.05rem}.bar .n small{font-size:.74rem;font-weight:400;color:var(--mut);display:block}.bar select{max-width:58%}
+.msg{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.7rem .8rem;margin:.6rem 0}.msg .tg-btn{margin:.3rem .3rem 0 0}
+.more-btn{width:100%;margin:.5rem 0}
+details.row[open] .det{word-break:break-word}
+</style><style id="nv-css">
+.nv{--nv-bg:#fff;--nv-fg:#1f2328;--nv-mut:#59636e;--nv-line:#d0d7de;--nv-acc:#0a58c9;--nv-on:#eaf2ff}
+@media(prefers-color-scheme:dark){.nv{--nv-bg:#161b22;--nv-fg:#e6edf3;--nv-mut:#9198a1;--nv-line:#30363d;--nv-acc:#58a6ff;--nv-on:#0c2d6b}}
+.nv{position:absolute;top:6px;right:8px;z-index:30;font:16px/1.4 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
+.nv-btn{width:44px;height:44px;display:flex;align-items:center;justify-content:center;border:1px solid var(--nv-line);border-radius:10px;background:var(--nv-bg);color:var(--nv-fg);cursor:pointer;padding:0}
+.nv-btn svg{width:22px;height:22px;stroke:currentColor;stroke-width:2;stroke-linecap:round;fill:none}
+.nv-btn .x{display:none}.nv-btn[aria-expanded=true] .b{display:none}.nv-btn[aria-expanded=true] .x{display:block}
+.nv-panel{position:absolute;top:50px;right:0;width:min(86vw,300px);background:var(--nv-bg);color:var(--nv-fg);border:1px solid var(--nv-line);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.25);padding:4px}
+.nv-panel[hidden]{display:none}
+.nv-panel a{display:flex;flex-direction:column;justify-content:center;min-height:48px;padding:.3rem .7rem;border-radius:8px;color:var(--nv-fg);text-decoration:none}
+.nv-panel a small{color:var(--nv-mut);font-size:.76rem;font-weight:400}
+.nv-panel a[aria-current=page]{background:var(--nv-on);color:var(--nv-acc);font-weight:700}
+.nv-panel a[aria-current=page] small{color:var(--nv-fg)}
+.nv-panel .t{padding:.3rem .7rem 0;color:var(--nv-mut);font-size:.74rem}
+h1{padding-right:56px}
+</style></head><body><div class="nv"><button class="nv-btn" type="button" aria-expanded="false" aria-controls="nv-panel" aria-label="メニューを開く"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="b" d="M4 7h16M4 12h16M4 17h16"/><path class="x" d="M6 6l12 12M18 6L6 18"/></svg></button><nav class="nv-panel" id="nv-panel" aria-label="車のページ" hidden><div class="t">車のページ</div><a href="ranking.html">今日の順位<small>上位20台・紹介済み・売れた車</small></a><a href="search.html" aria-current="page">条件で検索<small>全部の車を色・価格などで絞り込む</small></a><a href="daily-pick.html">今日の1台<small>毎朝の1台のおすすめ</small></a><a href="ranking-20270101-snapshot.html">順位の断面（旧モデル）<small>2027-01-01時点のバックアップ・更新なし</small></a><a href="./">値落ちと相場<small>ディフェンダー中古車の値落ち</small></a><a href="../car-news-report/">車の最新情報レポート<small>2週間ごとの新車・中古の動き</small></a><a href="../car-journal/">車選びジャーナル<small>DRIVE THE POSSIBILITY</small></a></nav></div><main>
+<header><h1>ディフェンダー 検索</h1><div class="sub" id="sub">読み込み中…</div>
+<div class="tools"><details class="cond"><summary>条件・見かた</summary><p><b>今の条件</b>: <span id="crit">110・修復歴なし・グレードS以上・支払総額780〜1020万円・白系の色を除く・色名に「白」「ホワイト」を含む色（薄灰白など）を除く・グレードXを除く・離島を除く・2027-01-01 に掲載中</span></p><p><b>見かた</b> −11.7%＝相場比（小さいほど割安）／ 認定＝ランドローバー認定／ 初 m/d＝初めて見た日（12/4 は取得を始めた日）／ ↓−30万＝初出からの値下げ／ 11.4"＝画面サイズ（?は推定）／ 済＝紹介済み／ 売済＝公式の売却済み表示／ 終了 〜m/d＝どのサイトにも載らなくなった車と、最後に見た日（売れた可能性。取り下げもあり得る）／ 赤い印＝今の条件に合わない理由（ボディは90・130のときだけ表示）。グレード名・印・チップ・詳細の装備名をタップすると解説（順位ページ）が開きます。</p><p>色ボタンの「茶」は茶・ストーン・ブロンズ・金などです。キーワードは、掲載の文言から拾った装備名（パノラマ・HUD・エアサス・マトリックス・MERIDIAN・3列など）、色名、グレード、県、店名で探せます。装備は掲載に書かれているものだけが対象で、書かれていない車は「付いていない」とは限りません。空白で区切ると、すべてを含む車に絞ります。掲載終了と価格応談の車には相場比がありません。</p><p><b>相場比</b> ＝ 同じような車の相場の目安との差（−が割安）。目安は経過年数・走行・ボディ・エンジン・販売元・グレード・色で、掲載 約870台から毎朝推定し直し、その車自身は除いています。<b>同じ条件でも価格は平均約 6.4% ばらつく</b>（900万円で約60万円）ので、1〜2% の差や数位の違いに意味はなく、−10% 超でも「割安の候補」止まりで、売れやすさも表しません。装備・状態・保証は入っていません（検証の数字は 2027-01-01 時点で、毎朝は更新されません）。<a class='gl' href='ranking.html#ex-ratio'>くわしい読みかた →</a></p></details></div></header>
+<noscript><p class="msg">このページは JavaScript を使います。</p></noscript>
+<form class="qf" id="qform" role="search"><button type="button" class="tg-btn" data-k="cond" data-v="1" aria-pressed="true">今の条件</button>
+<input data-in="q" type="search" placeholder="キーワード（例: パノラマ 大阪）" aria-label="キーワード" enterkeyhint="search"></form>
+<div class="colors" role="group" aria-label="色"><button type='button' class='cbtn' data-k='col' data-v='green' aria-pressed='false' style='background:#4b6b55;color:#fff'>緑</button><button type='button' class='cbtn' data-k='col' data-v='black' aria-pressed='false' style='background:#1c1c1e;color:#fff'>黒</button><button type='button' class='cbtn' data-k='col' data-v='gray' aria-pressed='false' style='background:#8a8f95;color:#000'>灰</button><button type='button' class='cbtn' data-k='col' data-v='silver' aria-pressed='false' style='background:#c3c7cb;color:#000'>銀</button><button type='button' class='cbtn' data-k='col' data-v='white' aria-pressed='false' style='background:#f1f1ee;color:#000'>白</button><button type='button' class='cbtn' data-k='col' data-v='blue' aria-pressed='false' style='background:#3f6c9f;color:#fff'>青</button><button type='button' class='cbtn' data-k='col' data-v='earth' aria-pressed='false' style='background:#8a6d4f;color:#fff'>茶</button><button type='button' class='cbtn' data-k='col' data-v='other' aria-pressed='false' style='background:#9aa0a6;color:#000'>他</button></div>
+<details class="fold"><summary>絞り込み<span id="nf"></span></summary><div class='fg'><b>状態</b><div class='opts'><button type='button' class='tg-btn' data-k='st' data-v='live' aria-pressed='false'>掲載中</button><button type='button' class='tg-btn' data-k='st' data-v='sold' aria-pressed='false'>売却済み</button><button type='button' class='tg-btn' data-k='st' data-v='ended' aria-pressed='false'>掲載終了</button></div></div><div class='fg'><b>ボディ</b><div class='opts'><button type='button' class='tg-btn' data-k='body' data-v='90' aria-pressed='false'>90</button><button type='button' class='tg-btn' data-k='body' data-v='110' aria-pressed='false'>110</button><button type='button' class='tg-btn' data-k='body' data-v='130' aria-pressed='false'>130</button></div></div><div class='fg'><b>グレード</b><div class='opts'><button type='button' class='tg-btn' data-k='g' data-v='S' aria-pressed='false'>S</button><button type='button' class='tg-btn' data-k='g' data-v='SE' aria-pressed='false'>SE</button><button type='button' class='tg-btn' data-k='g' data-v='XD-SE' aria-pressed='false'>XD-SE</button><button type='button' class='tg-btn' data-k='g' data-v='HSE' aria-pressed='false'>HSE</button><button type='button' class='tg-btn' data-k='g' data-v='XD-HSE' aria-pressed='false'>XD-HSE</button><button type='button' class='tg-btn' data-k='g' data-v='X' aria-pressed='false'>X</button><button type='button' class='tg-btn' data-k='g' data-v='V8' aria-pressed='false'>V8</button><button type='button' class='tg-btn' data-k='g' data-v='OCTA' aria-pressed='false'>OCTA</button><button type='button' class='tg-btn' data-k='g' data-v='特別仕様車' aria-pressed='false'>特別仕様車</button><button type='button' class='tg-btn' data-k='g' data-v='その他' aria-pressed='false'>その他</button></div></div><div class='fg'><b>エンジン（D＝ディーゼル、P＝ガソリン）</b><div class='opts'><button type='button' class='tg-btn' data-k='e' data-v='D300' aria-pressed='false'>D300</button><button type='button' class='tg-btn' data-k='e' data-v='D350' aria-pressed='false'>D350</button><button type='button' class='tg-btn' data-k='e' data-v='P300' aria-pressed='false'>P300</button><button type='button' class='tg-btn' data-k='e' data-v='P400' aria-pressed='false'>P400</button><button type='button' class='tg-btn' data-k='e' data-v='V8' aria-pressed='false'>V8</button><button type='button' class='tg-btn' data-k='e' data-v='OCTA' aria-pressed='false'>OCTA</button><button type='button' class='tg-btn' data-k='e' data-v='不明' aria-pressed='false'>不明</button></div></div><div class='fg'><b>年式</b><div class='opts'><select data-in='y1' aria-label='年式の下限'><option value=''>下限なし</option><option value='2020'>2020年</option><option value='2021'>2021年</option><option value='2022'>2022年</option><option value='2023'>2023年</option><option value='2024'>2024年</option><option value='2025'>2025年</option><option value='2026'>2026年</option></select>〜<select data-in='y2' aria-label='年式の上限'><option value=''>上限なし</option><option value='2020'>2020年</option><option value='2021'>2021年</option><option value='2022'>2022年</option><option value='2023'>2023年</option><option value='2024'>2024年</option><option value='2025'>2025年</option><option value='2026'>2026年</option></select></div></div><div class='fg'><b>支払総額（万円）</b><div class='opts'><input data-in='p1' inputmode='numeric' placeholder='下限' aria-label='支払総額の下限（万円）'>〜<input data-in='p2' inputmode='numeric' placeholder='上限' aria-label='支払総額の上限（万円）'></div></div><div class='fg'><b>走行距離</b><div class='opts'><select data-in='km' aria-label='走行距離の上限'><option value=''>指定なし</option><option value='5000'>5千km以内</option><option value='10000'>1万km以内</option><option value='20000'>2万km以内</option><option value='30000'>3万km以内</option><option value='50000'>5万km以内</option><option value='80000'>8万km以内</option></select></div></div><div class='fg'><b>画面サイズ（推定を含む）</b><div class='opts'><button type='button' class='tg-btn' data-k='sc' data-v='10' aria-pressed='false'>10&quot;</button><button type='button' class='tg-btn' data-k='sc' data-v='11.4' aria-pressed='false'>11.4&quot;</button><button type='button' class='tg-btn' data-k='sc' data-v='13.1' aria-pressed='false'>13.1&quot;</button></div></div><div class='fg'><b>地域</b><div class='opts'><button type='button' class='tg-btn' data-k='r' data-v='北海道' aria-pressed='false'>北海道</button><button type='button' class='tg-btn' data-k='r' data-v='東北' aria-pressed='false'>東北</button><button type='button' class='tg-btn' data-k='r' data-v='関東' aria-pressed='false'>関東</button><button type='button' class='tg-btn' data-k='r' data-v='中部' aria-pressed='false'>中部</button><button type='button' class='tg-btn' data-k='r' data-v='近畿' aria-pressed='false'>近畿</button><button type='button' class='tg-btn' data-k='r' data-v='中国・四国' aria-pressed='false'>中国・四国</button><button type='button' class='tg-btn' data-k='r' data-v='九州・沖縄' aria-pressed='false'>九州・沖縄</button><button type='button' class='tg-btn' data-k='r' data-v='不明' aria-pressed='false'>不明</button></div></div><div class='fg'><b>認定・修復歴</b><div class='opts'><button type='button' class='tg-btn' data-k='cert' data-v='1' aria-pressed='false'>認定のみ</button><button type='button' class='tg-btn' data-k='rep' data-v='0' aria-pressed='false'>修復歴なし</button><button type='button' class='tg-btn' data-k='rep' data-v='1' aria-pressed='false'>修復歴あり</button></div></div><div class='fg opts'><button type='button' class='tg-btn' id='reset'>最初の状態に戻す</button> <button type='button' class='tg-btn' id='all'>全件を見る</button></div></details>
+<div class="bar"><div class="n" id="count" aria-live="polite"></div><select data-in="sort" aria-label="並べ替え"><option value='gap'>相場比が小さい順</option><option value='price'>支払総額が安い順</option><option value='priced'>支払総額が高い順</option><option value='km'>走行が少ない順</option><option value='year'>年式が新しい順</option><option value='first'>初出が新しい順</option><option value='drop'>値下げが大きい順</option></select></div>
+<div class="msg" id="error" hidden><b>データを読み込めませんでした。</b><br>通信状態を確認して、もう一度お試しください。<br><button type="button" class="tg-btn" id="retry">再読み込み</button></div>
+<div class="msg" id="empty" hidden><span id="emptytext"></span><br><button type="button" class="tg-btn" id="e-cond">今の条件を外す</button><button type="button" class="tg-btn" id="e-reset">最初の状態に戻す</button></div>
+<div id="list"></div>
+<button type="button" class="tg-btn more-btn" id="more" hidden></button>
+<footer>購入をすすめるものではありません。価格・掲載状況は取得時点のものです。装備・状態は現車と掲載元で確認してください。</footer>
+</main><script>
+(function(){
+var DEF={cond:'1',st:'live',col:'',body:'',g:'',e:'',y1:'',y2:'',p1:'',p2:'',km:'',sc:'',r:'',cert:'',rep:'',q:'',sort:'gap'};
+var PAGE=50,S={},D=null,shown=PAGE;
+var $=function(s){return document.querySelector(s)},$$=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+function read(){var u=new URLSearchParams(location.search);for(var k in DEF)S[k]=u.has(k)?u.get(k):DEF[k];}
+function write(){var u=new URLSearchParams();for(var k in DEF)if(S[k]!==DEF[k])u.set(k,S[k]);var q=u.toString();history.replaceState(null,'',location.pathname+(q?'?'+q:''));}
+function list(k){return S[k]?S[k].split(','):[]}
+function norm(s){return (s||'').normalize('NFKC').toUpperCase()}
+function num(v){var n=parseFloat(norm(v).replace(/[,万円]/g,''));return isNaN(n)?null:n}
+function match(c,cond){
+  if(cond&&!c['in'])return false;
+  var st=list('st');if(st.length&&st.indexOf(c.st)<0)return false;
+  var col=list('col');if(col.length&&!c.fam.some(function(f){return col.indexOf(f)>=0}))return false;
+  var pairs=[['body',c.body],['g',c.g],['e',c.e],['sc',c.sc],['r',c.r]];
+  for(var i=0;i<pairs.length;i++){var v=list(pairs[i][0]);if(v.length&&v.indexOf(pairs[i][1])<0)return false;}
+  var y1=num(S.y1),y2=num(S.y2),p1=num(S.p1),p2=num(S.p2),km=num(S.km);
+  if(y1!==null&&!(c.y>=y1))return false;if(y2!==null&&!(c.y<=y2))return false;
+  if(p1!==null&&!(c.p!==null&&c.p>=p1))return false;if(p2!==null&&!(c.p!==null&&c.p<=p2))return false;
+  if(km!==null&&!(c.k!==null&&c.k<=km))return false;
+  if(S.cert==='1'&&!c.cert)return false;
+  if(S.rep==='0'&&c.rep)return false;if(S.rep==='1'&&!c.rep)return false;
+  var words=norm(S.q).split(/\s+/).filter(Boolean);
+  for(var j=0;j<words.length;j++)if(c.q.indexOf(words[j])<0)return false;
+  return true;
+}
+var KEY={gap:[function(c){return c.gap},1],price:[function(c){return c.p},1],priced:[function(c){return c.p},-1],km:[function(c){return c.k},1],
+  year:[function(c){return c.y},-1],first:[function(c){return c.first},-1],drop:[function(c){return c.drop||null},-1]};
+function sorted(a){var k=KEY[S.sort]||KEY.gap,f=k[0],d=k[1];
+  return a.map(function(c,i){return [c,i]}).sort(function(x,y){var u=f(x[0]),v=f(y[0]);
+    var un=u===null||u===undefined,vn=v===null||v===undefined;if(un||vn)return un&&vn?x[1]-y[1]:(un?1:-1);
+    return u<v?-d:u>v?d:x[1]-y[1];}).map(function(p){return p[0]});}
+function syncUI(){
+  $$('[data-k]').forEach(function(b){var k=b.dataset.k,v=b.dataset.v,on=k==='cond'||k==='cert'?S[k]==='1':k==='rep'?S.rep===v:list(k).indexOf(v)>=0;b.setAttribute('aria-pressed',on?'true':'false');});
+  $$('[data-in]').forEach(function(i){if(document.activeElement!==i)i.value=S[i.dataset.in];});
+  var n=0;for(var k in DEF)if(['cond','sort','q','col'].indexOf(k)<0&&S[k]!==DEF[k])n++;
+  $('#nf').textContent=n?'（'+n+'）':'';
+}
+function render(){
+  syncUI();if(!D)return;
+  var cond=S.cond==='1',hit=sorted(D.cars.filter(function(c){return match(c,cond)}));
+  var all=cond?D.cars.filter(function(c){return match(c,false)}).length:hit.length;
+  $('#count').innerHTML='該当 '+hit.length+'台'+(cond?'<small>今の条件を外すと '+all+'台</small>':'<small>今の条件は外しています</small>');
+  $('#list').innerHTML=hit.slice(0,shown).map(function(c){return c.h}).join('');
+  var rest=hit.length-Math.min(shown,hit.length);
+  $('#more').hidden=rest<=0;$('#more').textContent='さらに表示（残り '+rest+'台）';
+  var empty=$('#empty');empty.hidden=hit.length>0;
+  if(!hit.length){$('#emptytext').textContent=cond&&all?'今の条件に合う車はありません。条件を外すと '+all+'台あります。':'この絞り込みに合う車はありません。';
+    $('#e-cond').hidden=!cond;}
+}
+function change(){shown=PAGE;write();render();}
+function reset(all){var keep=S.sort;for(var k in DEF)S[k]=DEF[k];S.sort=keep;if(all){S.cond='0';}change();}
+document.addEventListener('click',function(ev){
+  var b=ev.target.closest&&ev.target.closest('button');if(!b)return;
+  if(b.dataset.k){var k=b.dataset.k,v=b.dataset.v;
+    if(k==='cond'||k==='cert')S[k]=S[k]==='1'?(k==='cond'?'0':''):'1';
+    else if(k==='rep')S.rep=S.rep===v?'':v;
+    else{var a=list(k),i=a.indexOf(v);if(i<0)a.push(v);else a.splice(i,1);S[k]=a.join(',');}
+    change();}
+  else if(b.id==='more'){shown+=PAGE;render();}
+  else if(b.id==='reset'||b.id==='e-reset')reset(false);
+  else if(b.id==='all')reset(true);
+  else if(b.id==='e-cond'){S.cond='0';change();}
+  else if(b.id==='retry')location.reload();
+});
+var timer=null;
+$$('[data-in]').forEach(function(i){i.addEventListener(i.tagName==='SELECT'?'change':'input',function(){S[i.dataset.in]=i.value.trim();clearTimeout(timer);timer=setTimeout(change,i.tagName==='SELECT'?0:250);});});
+var form=$('#qform');form.addEventListener('submit',function(ev){ev.preventDefault();document.activeElement.blur();});
+// 解説ページや掲載サイトから戻ったとき、同じ位置に戻す
+if('scrollRestoration' in history)history.scrollRestoration='manual';
+addEventListener('pagehide',function(){try{sessionStorage.setItem('search-pos',JSON.stringify({u:location.search,y:scrollY,n:shown}));}catch(e){}});
+read();syncUI();
+fetch('search.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(j){
+  if(!j||!j.cars||!j.cars.length)throw new Error('empty');D=j;
+  $('#sub').textContent=(+j.date.slice(5,7))+'/'+(+j.date.slice(8,10))+' 取得・掲載中 '+j.counts.live+'台・売却済 '+j.counts.sold+'台・終了 '+j.counts.ended+'台';
+  $('#crit').textContent=j.criteria;
+  var pos=null;try{pos=JSON.parse(sessionStorage.getItem('search-pos'));}catch(e){}
+  var nav=performance.getEntriesByType('navigation')[0];
+  var back=pos&&pos.u===location.search&&nav&&nav.type!=='navigate';
+  if(back)shown=pos.n||PAGE;
+  render();if(back)scrollTo(0,pos.y);
+}).catch(function(){$('#sub').textContent='';$('#count').textContent='';$('#error').hidden=false;});
+})();
+</script><script id="nv-js">(function(){var b=document.querySelector('.nv-btn'),p=document.getElementById('nv-panel');if(!b||!p)return;
+function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'メニューを閉じる':'メニューを開く');}
+b.addEventListener('click',function(e){e.stopPropagation();set(p.hidden);});
+document.addEventListener('click',function(e){if(!p.hidden&&!p.contains(e.target))set(false);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!p.hidden){set(false);b.focus();}});})();</script></body></html>
