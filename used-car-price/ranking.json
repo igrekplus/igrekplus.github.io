@@ -1,8 +1,8 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T10:38:49+09:00",
- "criteria": "110・修復歴なし・グレードS以上・支払総額780〜1020万円・白系の色を除く・グレードXを除く・離島を除く・2027-01-01 に掲載中",
- "n_matched": 215,
+ "generated_at": "2027-01-01T12:38:32+09:00",
+ "criteria": "110・修復歴なし・グレードS以上・支払総額780〜1020万円・白系の色を除く・色名に「白」「ホワイト」を含む色（薄灰白など）を除く・グレードXを除く・離島を除く・2027-01-01 に掲載中",
+ "n_matched": 214,
  "n_sold_matched": 14,
  "top": [
   {
@@ -28,6 +28,10 @@
    "sold": false,
    "introduced_dates": [
     "2026-12-28"
+   ],
+   "keys": [
+    "carsensor:AU7621143494",
+    "goonet:700040472530261221002"
    ],
    "is_today_pick": false,
    "listings": [
@@ -73,6 +77,11 @@
    "sold": false,
    "introduced_dates": [
     "2026-12-30"
+   ],
+   "keys": [
+    "carsensor:AU7492819547",
+    "goonet:700920041920261103002",
+    "kurumaerabi:17101-2051"
    ],
    "is_today_pick": false,
    "listings": [
@@ -120,6 +129,10 @@
    "sold": false,
    "introduced_dates": [
     "2026-12-31"
+   ],
+   "keys": [
+    "carsensor:AU7616060459",
+    "goonet:988026122100127516006"
    ],
    "is_today_pick": false,
    "listings": [
@@ -170,6 +183,10 @@
    "introduced_dates": [
     "2027-01-01"
    ],
+   "keys": [
+    "carsensor:AU7401711405",
+    "goonet:700950006030261010001"
+   ],
    "is_today_pick": true,
    "listings": [
     {
@@ -189,45 +206,6 @@
   },
   {
    "rank": 5,
-   "vehicle_id": "carsensor:AU7634032374",
-   "model_year": 2026,
-   "grade": "X-DYNAMIC SE",
-   "powertrain": "D350",
-   "mileage_km": 500,
-   "color": "薄灰白",
-   "prefecture": "神奈川県",
-   "price_total_man": 1007.9,
-   "fair_a4_man": 1139.5,
-   "gap_pct": -11.5,
-   "first_seen": "2026-12-27",
-   "history": [
-    {
-     "date": "2026-12-27",
-     "price_man": 1007.9
-    }
-   ],
-   "warranty": "販売店保証 2029年11月・100,000km",
-   "sold": false,
-   "introduced_dates": [],
-   "is_today_pick": false,
-   "listings": [
-    {
-     "source": "カーセンサー",
-     "dealer": "ランドローバー専門店　ザ・グッドネイバーカーズ",
-     "price_man": 1007.9,
-     "url": "https://www.carsensor.net/usedcar/detail/AU7634032374/index.html"
-    },
-    {
-     "source": "グーネット",
-     "dealer": "ランドローバー専門店　ザ・グッドネイバーカーズ",
-     "price_man": 1007.9,
-     "url": "https://www.webcg.net/feature/used/details/700954023730261226001"
-    }
-   ],
-   "introduced": false
-  },
-  {
-   "rank": 6,
    "vehicle_id": "landrover_approved:122846",
    "model_year": 2025,
    "grade": "X-DYNAMIC SE",
@@ -252,6 +230,10 @@
    "warranty": "ディーラー保証 2年・無制限",
    "sold": false,
    "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7566709103",
+    "landrover_approved:122846"
+   ],
    "is_today_pick": false,
    "listings": [
     {
@@ -270,7 +252,7 @@
    "introduced": false
   },
   {
-   "rank": 7,
+   "rank": 6,
    "vehicle_id": "carsensor:AU7630513474",
    "model_year": 2024,
    "grade": "X-DYNAMIC HSE",
@@ -291,6 +273,10 @@
    "warranty": "販売店保証 1ヵ月・無制限",
    "sold": false,
    "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7630513474",
+    "goonet:700957257430261225003"
+   ],
    "is_today_pick": false,
    "listings": [
     {
@@ -309,7 +295,7 @@
    "introduced": false
   },
   {
-   "rank": 8,
+   "rank": 7,
    "vehicle_id": "landrover_approved:122077",
    "model_year": 2026,
    "grade": "X-DYNAMIC HSE",
@@ -334,6 +320,11 @@
    "warranty": "販売店保証 2年・無制限",
    "sold": false,
    "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7557485667",
+    "kurumaerabi:40023464-8966509",
+    "landrover_approved:122077"
+   ],
    "is_today_pick": false,
    "listings": [
     {
@@ -358,7 +349,7 @@
    "introduced": false
   },
   {
-   "rank": 9,
+   "rank": 8,
    "vehicle_id": "carsensor:AU7614149796",
    "model_year": 2026,
    "grade": "X-DYNAMIC SE",
@@ -383,6 +374,11 @@
    "warranty": "ディーラー保証 2年・無制限",
    "sold": false,
    "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7614149796",
+    "goonet:700957250430261221002",
+    "kurumaerabi:40017007-9032205"
+   ],
    "is_today_pick": false,
    "listings": [
     {
@@ -407,7 +403,7 @@
    "introduced": false
   },
   {
-   "rank": 10,
+   "rank": 9,
    "vehicle_id": "carsensor:AU7439108025",
    "model_year": 2024,
    "grade": "X-DYNAMIC HSE",
@@ -440,6 +436,10 @@
    "warranty": "販売店保証 3ヵ月・3,000km",
    "sold": false,
    "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7439108025",
+    "goonet:700950006030261011002"
+   ],
    "is_today_pick": false,
    "listings": [
     {
@@ -458,7 +458,7 @@
    "introduced": false
   },
   {
-   "rank": 11,
+   "rank": 10,
    "vehicle_id": "landrover_approved:117082",
    "model_year": 2025,
    "grade": "その他の特別仕様車",
@@ -487,6 +487,12 @@
    "warranty": "ディーラー保証 2年・無制限",
    "sold": false,
    "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7485685693",
+    "goonet:700057079430261109003",
+    "kurumaerabi:40017008-8895105",
+    "landrover_approved:117082"
+   ],
    "is_today_pick": false,
    "listings": [
     {
@@ -517,7 +523,7 @@
    "introduced": false
   },
   {
-   "rank": 12,
+   "rank": 11,
    "vehicle_id": "landrover_approved:123294",
    "model_year": 2024,
    "grade": "X-DYNAMIC HSE",
@@ -546,6 +552,14 @@
    "warranty": "認定中古車保証 2年・距離無制限",
    "sold": false,
    "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7593979714",
+    "goonet:965026121300207980003",
+    "kurumaerabi:40032261-1538599",
+    "kurumaerabi:40032839-9011516",
+    "landrover_approved:123294",
+    "nextage:5442567"
+   ],
    "is_today_pick": false,
    "listings": [
     {
@@ -588,7 +602,7 @@
    "introduced": false
   },
   {
-   "rank": 13,
+   "rank": 12,
    "vehicle_id": "carsensor:AU7417826557",
    "model_year": 2023,
    "grade": "75th リミテッド",
@@ -613,6 +627,9 @@
    "warranty": "販売店保証 12ヵ月・無制限",
    "sold": false,
    "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7417826557"
+   ],
    "is_today_pick": false,
    "listings": [
     {
@@ -625,7 +642,7 @@
    "introduced": false
   },
   {
-   "rank": 14,
+   "rank": 13,
    "vehicle_id": "carsensor:AU7175000819",
    "model_year": 2023,
    "grade": "V8",
@@ -654,6 +671,10 @@
    "warranty": "販売店保証 3ヵ月・3,000km",
    "sold": false,
    "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7175000819",
+    "goonet:700950006030260716001"
+   ],
    "is_today_pick": false,
    "listings": [
     {
@@ -672,7 +693,7 @@
    "introduced": false
   },
   {
-   "rank": 15,
+   "rank": 14,
    "vehicle_id": "carsensor:AU7511921810",
    "model_year": 2024,
    "grade": "X-DYNAMIC HSE",
@@ -701,6 +722,9 @@
    "warranty": "なし",
    "sold": false,
    "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7511921810"
+   ],
    "is_today_pick": false,
    "listings": [
     {
@@ -713,7 +737,7 @@
    "introduced": false
   },
   {
-   "rank": 16,
+   "rank": 15,
    "vehicle_id": "carsensor:AU7549886402",
    "model_year": 2025,
    "grade": "X-DYNAMIC SE",
@@ -738,6 +762,10 @@
    "warranty": "販売店保証 1ヵ月・1,000km",
    "sold": false,
    "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7549886402",
+    "goonet:700957221730261123001"
+   ],
    "is_today_pick": false,
    "listings": [
     {
@@ -756,7 +784,7 @@
    "introduced": false
   },
   {
-   "rank": 17,
+   "rank": 16,
    "vehicle_id": "carsensor:AU7407555909",
    "model_year": 2023,
    "grade": "X-DYNAMIC HSE",
@@ -793,6 +821,12 @@
    "warranty": "販売店保証 1ヵ月・無制限",
    "sold": false,
    "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7407555909",
+    "goonet:700050792930261012002",
+    "gulliver:55740674",
+    "kurumaerabi:40030019-1055526"
+   ],
    "is_today_pick": false,
    "listings": [
     {
@@ -823,7 +857,7 @@
    "introduced": false
   },
   {
-   "rank": 18,
+   "rank": 17,
    "vehicle_id": "carsensor:AU6746621500",
    "model_year": 2023,
    "grade": "イースナー エディション",
@@ -844,6 +878,11 @@
    "warranty": "販売店保証 6ヵ月・無制限",
    "sold": false,
    "introduced_dates": [],
+   "keys": [
+    "carsensor:AU6746621500",
+    "goonet:700070892930260106002",
+    "kurumaerabi:20590-2168"
+   ],
    "is_today_pick": false,
    "listings": [
     {
@@ -868,7 +907,7 @@
    "introduced": false
   },
   {
-   "rank": 19,
+   "rank": 18,
    "vehicle_id": "carsensor:AU7567670996",
    "model_year": 2025,
    "grade": "X-DYNAMIC HSE",
@@ -889,6 +928,11 @@
    "warranty": "販売店保証 1ヵ月・無制限",
    "sold": false,
    "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7567670996",
+    "goonet:941026120200504367003",
+    "gulliver:55821384"
+   ],
    "is_today_pick": false,
    "listings": [
     {
@@ -913,7 +957,7 @@
    "introduced": false
   },
   {
-   "rank": 20,
+   "rank": 19,
    "vehicle_id": "carsensor:AU7534507300",
    "model_year": 2023,
    "grade": "X-DYNAMIC HSE",
@@ -938,6 +982,12 @@
    "warranty": "販売店保証 1ヵ月・無制限",
    "sold": false,
    "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7534507300",
+    "goonet:941026112300503421002",
+    "gulliver:55798636",
+    "kurumaerabi:40029995-1072164"
+   ],
    "is_today_pick": false,
    "listings": [
     {
@@ -966,6 +1016,1738 @@
     }
    ],
    "introduced": false
+  },
+  {
+   "rank": 20,
+   "vehicle_id": "landrover_approved:92030",
+   "model_year": 2025,
+   "grade": "S",
+   "powertrain": "D350",
+   "mileage_km": 6000,
+   "color": "サントリーニブラック",
+   "prefecture": "広島県",
+   "price_total_man": 815.2,
+   "fair_a4_man": 896.0,
+   "gap_pct": -9.0,
+   "first_seen": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "price_man": 814.8
+    },
+    {
+     "date": "2026-12-11",
+     "price_man": 805.2
+    }
+   ],
+   "warranty": "ディーラー保証 2年・無制限",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7246401143",
+    "goonet:700980034930260814001",
+    "kurumaerabi:40030621-8649009",
+    "landrover_approved:92030"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "公式認定",
+     "dealer": "ジャガー・ランドローバー広島 - JAGUAR LAND ROVER HIROSHIMA",
+     "price_man": 815.2,
+     "url": "https://osa.landrover.co.jp/showroom/approved-defender-110-2025-d350-at-92030"
+    },
+    {
+     "source": "カーセンサー",
+     "dealer": "ジャガー・ランドローバー広島",
+     "price_man": 805.2,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7246401143/index.html"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "ジャガー・ランドローバー広島",
+     "price_man": 805.2,
+     "url": "https://www.webcg.net/feature/used/details/700980034930260814001"
+    },
+    {
+     "source": "車選び",
+     "dealer": "ジャガー・ランドローバー広島",
+     "price_man": 805.2,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/40030621-8649009/"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 21,
+   "vehicle_id": "landrover_approved:124278",
+   "model_year": 2025,
+   "grade": "S",
+   "powertrain": "D350",
+   "mileage_km": 7700,
+   "color": "カルパチアングレイ",
+   "prefecture": "三重県",
+   "price_total_man": 794.9,
+   "fair_a4_man": 873.7,
+   "gap_pct": -9.0,
+   "first_seen": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "price_man": 795.8
+    },
+    {
+     "date": "2026-12-23",
+     "price_man": 795.3
+    },
+    {
+     "date": "2026-12-24",
+     "price_man": 794.9
+    }
+   ],
+   "warranty": "24ヶ月・走行無制限",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7620195513",
+    "goonet:965026122209200254002",
+    "kurumaerabi:40032833-9048099",
+    "landrover_approved:124278",
+    "nextage:5491327"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "公式認定",
+     "dealer": "ジャガー・ランドローバー鈴鹿 - JAGUAR LAND ROVER SUZUKA",
+     "price_man": 794.9,
+     "url": "https://osa.landrover.co.jp/showroom/approved-defender-110-2025-d350-at-124278"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "ジャガー・ランドローバー　鈴鹿",
+     "price_man": 794.9,
+     "url": "https://www.webcg.net/feature/used/details/965026122209200254002"
+    },
+    {
+     "source": "ネクステージ",
+     "dealer": "ジャガー・ランドローバー 鈴鹿",
+     "price_man": 794.9,
+     "url": "https://www.nextage.jp/stockcar/land_rover/defender/3ca-le72wab/5491327/"
+    },
+    {
+     "source": "カーセンサー",
+     "dealer": "ジャガー・ランドローバー 鈴鹿",
+     "price_man": 794.9,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7620195513/index.html"
+    },
+    {
+     "source": "車選び",
+     "dealer": "ジャガー・ランドローバー 鈴鹿",
+     "price_man": 794.9,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/40032833-9048099/"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 22,
+   "vehicle_id": "landrover_approved:124251",
+   "model_year": 2026,
+   "grade": "X-DYNAMIC HSE",
+   "powertrain": "D350",
+   "mileage_km": 11000,
+   "color": "ゴンドワナストーン",
+   "prefecture": "群馬県",
+   "price_total_man": 978.0,
+   "fair_a4_man": 1075.2,
+   "gap_pct": -9.0,
+   "first_seen": "2026-12-28",
+   "history": [
+    {
+     "date": "2026-12-28",
+     "price_man": 978.0
+    }
+   ],
+   "warranty": "認定中古車保証 2年・距離無制限",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7635601533",
+    "landrover_approved:124251"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "公式認定",
+     "dealer": "ジャガー・ランドローバー前橋 - JAGUAR LAND ROVER MAEBASHI",
+     "price_man": 978.0,
+     "url": "https://osa.landrover.co.jp/showroom/approved-defender-110-2025-d350-at-124251"
+    },
+    {
+     "source": "カーセンサー",
+     "dealer": "ジャガー・ランドローバー前橋",
+     "price_man": 978.0,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7635601533/index.html"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 23,
+   "vehicle_id": "carsensor:AU7590776338",
+   "model_year": 2024,
+   "grade": "SE",
+   "powertrain": "P300",
+   "mileage_km": 11000,
+   "color": "深灰Ｍ",
+   "prefecture": "東京都",
+   "price_total_man": 824.8,
+   "fair_a4_man": 905.7,
+   "gap_pct": -8.9,
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "price_man": 824.8
+    }
+   ],
+   "warranty": "ディーラー保証 2年・無制限",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7590776338"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "カーセンサー",
+     "dealer": "ウイルプラスエンハンス（株） ジャガー・ランドローバー・アプルーブド世田谷",
+     "price_man": 824.8,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7590776338/index.html"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 24,
+   "vehicle_id": "carsensor:AU7225576195",
+   "model_year": 2023,
+   "grade": "X-DYNAMIC HSE",
+   "powertrain": "D300",
+   "mileage_km": 20000,
+   "color": "黒Ｍ",
+   "prefecture": "神奈川県",
+   "price_total_man": 835.6,
+   "fair_a4_man": 916.6,
+   "gap_pct": -8.8,
+   "first_seen": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "price_man": 850.6
+    },
+    {
+     "date": "2026-12-08",
+     "price_man": 845.6
+    },
+    {
+     "date": "2026-12-20",
+     "price_man": 835.6
+    }
+   ],
+   "warranty": "販売店保証 6ヵ月・無制限",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7225576195",
+    "goonet:700954023730260804001"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "カーセンサー",
+     "dealer": "ランドローバー専門店　ザ・グッドネイバーカーズ",
+     "price_man": 835.6,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7225576195/index.html"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "ランドローバー専門店　ザ・グッドネイバーカーズ",
+     "price_man": 835.6,
+     "url": "https://www.webcg.net/feature/used/details/700954023730260804001"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 25,
+   "vehicle_id": "carsensor:AU7284186457",
+   "model_year": 2025,
+   "grade": "その他の特別仕様車",
+   "powertrain": null,
+   "mileage_km": 10000,
+   "color": "銀Ｍ",
+   "prefecture": "東京都",
+   "price_total_man": 930.0,
+   "fair_a4_man": 1019.8,
+   "gap_pct": -8.8,
+   "first_seen": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "price_man": 930.0
+    }
+   ],
+   "warranty": "販売店保証 2028年3月・100,000km",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7284186457",
+    "kurumaerabi:40028698-8683655"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "カーセンサー",
+     "dealer": "アップル　青梅店",
+     "price_man": 930.0,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7284186457/index.html"
+    },
+    {
+     "source": "車選び",
+     "dealer": "アップル 青梅店",
+     "price_man": 930.0,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/40028698-8683655/"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 26,
+   "vehicle_id": "landrover_approved:122339",
+   "model_year": 2024,
+   "grade": "X-DYNAMIC HSE",
+   "powertrain": "D300",
+   "mileage_km": 28000,
+   "color": "アイガーグレイ",
+   "prefecture": "広島県",
+   "price_total_man": 884.9,
+   "fair_a4_man": 969.0,
+   "gap_pct": -8.7,
+   "first_seen": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "price_man": 884.5
+    },
+    {
+     "date": "2026-12-11",
+     "price_man": 874.9
+    },
+    {
+     "date": "2027-01-01",
+     "price_man": 874.4
+    }
+   ],
+   "warranty": "ディーラー保証 2年・無制限",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7558705818",
+    "goonet:700980034930261128002",
+    "kurumaerabi:40030621-8967862",
+    "landrover_approved:122339"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "公式認定",
+     "dealer": "ジャガー・ランドローバー広島 - JAGUAR LAND ROVER HIROSHIMA",
+     "price_man": 884.9,
+     "url": "https://osa.landrover.co.jp/showroom/approved-defender-110-2024-d300-awd-at-at-122339"
+    },
+    {
+     "source": "カーセンサー",
+     "dealer": "ジャガー・ランドローバー広島",
+     "price_man": 874.9,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7558705818/index.html"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "ジャガー・ランドローバー広島",
+     "price_man": 874.4,
+     "url": "https://www.webcg.net/feature/used/details/700980034930261128002"
+    },
+    {
+     "source": "車選び",
+     "dealer": "ジャガー・ランドローバー広島",
+     "price_man": 874.9,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/40030621-8967862/"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 27,
+   "vehicle_id": "carsensor:AU7277013800",
+   "model_year": 2022,
+   "grade": "X-DYNAMIC HSE",
+   "powertrain": "D300",
+   "mileage_km": 20000,
+   "color": "灰緑Ｍ",
+   "prefecture": "埼玉県",
+   "price_total_man": 817.7,
+   "fair_a4_man": 894.2,
+   "gap_pct": -8.6,
+   "first_seen": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "price_man": 817.7
+    }
+   ],
+   "warranty": "販売店保証 3ヵ月・10,000km",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7277013800",
+    "goonet:700920051930260822001"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "カーセンサー",
+     "dealer": "レイブリック　三郷　ランドローバースペシャルショップ",
+     "price_man": 817.7,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7277013800/index.html"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "レイブリック　三郷　ランドローバースペシャルショップ",
+     "price_man": 817.7,
+     "url": "https://www.webcg.net/feature/used/details/700920051930260822001"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 28,
+   "vehicle_id": "landrover_approved:99450",
+   "model_year": 2025,
+   "grade": "S",
+   "powertrain": "D350",
+   "mileage_km": 12653,
+   "color": "サントリーニブラック",
+   "prefecture": "愛知県",
+   "price_total_man": 794.9,
+   "fair_a4_man": 869.7,
+   "gap_pct": -8.6,
+   "first_seen": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "price_man": 799.5
+    },
+    {
+     "date": "2026-12-18",
+     "price_man": 794.9
+    },
+    {
+     "date": "2026-12-23",
+     "price_man": 794.4
+    },
+    {
+     "date": "2026-12-25",
+     "price_man": 794.9
+    }
+   ],
+   "warranty": "販売店保証 24ヵ月・無制限",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7063880465",
+    "goonet:965026052400207980003",
+    "kurumaerabi:40032261-1413382",
+    "kurumaerabi:40032839-8490085",
+    "landrover_approved:99450",
+    "nextage:5148419"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "公式認定",
+     "dealer": "ジャガー・ランドローバー天白 - Jaguar Land Rover Tenpaku",
+     "price_man": 794.9,
+     "url": "https://osa.landrover.co.jp/showroom/approved-defender-110-2025-d350-at-99450"
+    },
+    {
+     "source": "カーセンサー",
+     "dealer": "ジャガー・ランドローバー 天白",
+     "price_man": 794.9,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7063880465/index.html"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "ジャガー・ランドローバー　天白",
+     "price_man": 794.9,
+     "url": "https://www.webcg.net/feature/used/details/965026052400207980003"
+    },
+    {
+     "source": "車選び",
+     "dealer": "ボルボ・カー鎌倉",
+     "price_man": 794.9,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/40032261-1413382/"
+    },
+    {
+     "source": "車選び",
+     "dealer": "ジャガー・ランドローバー 天白",
+     "price_man": 794.9,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/40032839-8490085/"
+    },
+    {
+     "source": "ネクステージ",
+     "dealer": "ジャガー・ランドローバー 天白",
+     "price_man": 794.9,
+     "url": "https://www.nextage.jp/stockcar/land_rover/defender/3ca-le72wab/5148419/"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 29,
+   "vehicle_id": "landrover_approved:122350",
+   "model_year": 2025,
+   "grade": "X-DYNAMIC SE",
+   "powertrain": "D350",
+   "mileage_km": 38,
+   "color": "パンゲアグリーン",
+   "prefecture": "栃木県",
+   "price_total_man": 972.5,
+   "fair_a4_man": 1062.7,
+   "gap_pct": -8.5,
+   "first_seen": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "price_man": 1082.5
+    },
+    {
+     "date": "2026-12-08",
+     "price_man": 1062.5
+    },
+    {
+     "date": "2026-12-11",
+     "price_man": 1022.5
+    },
+    {
+     "date": "2026-12-29",
+     "price_man": 972.5
+    }
+   ],
+   "warranty": "ディーラー保証 2年・無制限",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7561615353",
+    "goonet:700957250430261130003",
+    "kurumaerabi:40017007-8971085",
+    "landrover_approved:122350"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "公式認定",
+     "dealer": "ジャガー・ランドローバー宇都宮 - JAGUAR LAND ROVER UTSUNOMIYA",
+     "price_man": 972.5,
+     "url": "https://osa.landrover.co.jp/showroom/approved-defender-110-2025-d350-at-122350"
+    },
+    {
+     "source": "カーセンサー",
+     "dealer": "ジャガー・ランドローバー宇都宮",
+     "price_man": 972.5,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7561615353/index.html"
+    },
+    {
+     "source": "車選び",
+     "dealer": "ジャガー・ランドローバー宇都宮",
+     "price_man": 972.5,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/40017007-8971085/"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "ジャガー・ランドローバー宇都宮　ミッドランズ株式会社",
+     "price_man": 972.5,
+     "url": "https://www.webcg.net/feature/used/details/700957250430261130003"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 30,
+   "vehicle_id": "carsensor:AU7415683202",
+   "model_year": 2023,
+   "grade": "イースナー エディション",
+   "powertrain": "D300",
+   "mileage_km": 18000,
+   "color": "灰Ｍ",
+   "prefecture": "北海道",
+   "price_total_man": 827.0,
+   "fair_a4_man": 902.4,
+   "gap_pct": -8.4,
+   "first_seen": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "price_man": 827.0
+    }
+   ],
+   "warranty": "販売店保証 1ヵ月・無制限",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7415683202",
+    "goonet:700030183230261009001",
+    "kurumaerabi:40033845-9038719"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "カーセンサー",
+     "dealer": "ＭＩＤ．α　ＧＲＯＵＰ ＭＩＤ　Ｃａｒｓ　Ａｓａｈｉｋａｗａ／（株）ＭＩＤ北海道",
+     "price_man": 827.0,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7415683202/index.html"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "ＭＩＤ　ｃａｒｓ　ａｓａｈｉｋａｗａ",
+     "price_man": 827.0,
+     "url": "https://www.webcg.net/feature/used/details/700030183230261009001"
+    },
+    {
+     "source": "車選び",
+     "dealer": "MID.α GROUP MID Cars Asahikawa/(株)MID北海道",
+     "price_man": 827.0,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/40033845-9038719/"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 31,
+   "vehicle_id": "carsensor:AU7616229618",
+   "model_year": 2025,
+   "grade": "S",
+   "powertrain": "D350",
+   "mileage_km": 2000,
+   "color": "茶Ｍ",
+   "prefecture": "東京都",
+   "price_total_man": 810.5,
+   "fair_a4_man": 884.5,
+   "gap_pct": -8.4,
+   "first_seen": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "price_man": 810.5
+    }
+   ],
+   "warranty": "販売店保証 2028年5月・100,000km",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7616229618",
+    "goonet:700050256130261219002",
+    "kurumaerabi:13494-6606"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "カーセンサー",
+     "dealer": "ケーエムオートワークス 用賀店",
+     "price_man": 810.5,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7616229618/index.html"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "ケーエムオートワークス　東京用賀店",
+     "price_man": 810.5,
+     "url": "https://www.webcg.net/feature/used/details/700050256130261219002"
+    },
+    {
+     "source": "車選び",
+     "dealer": "ケーエムオートワークス 用賀店",
+     "price_man": 810.5,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/13494-6606/"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 32,
+   "vehicle_id": "carsensor:AU7442174201",
+   "model_year": 2023,
+   "grade": "X-DYNAMIC HSE",
+   "powertrain": "D300",
+   "mileage_km": 23000,
+   "color": "深灰Ｍ",
+   "prefecture": "神奈川県",
+   "price_total_man": 829.7,
+   "fair_a4_man": 904.0,
+   "gap_pct": -8.2,
+   "first_seen": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "price_man": 839.7
+    },
+    {
+     "date": "2026-12-09",
+     "price_man": 829.7
+    }
+   ],
+   "warranty": "販売店保証 6ヵ月・無制限",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7442174201",
+    "goonet:700954023730261021001"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "カーセンサー",
+     "dealer": "ランドローバー専門店　ザ・グッドネイバーカーズ",
+     "price_man": 829.7,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7442174201/index.html"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "ランドローバー専門店　ザ・グッドネイバーカーズ",
+     "price_man": 829.7,
+     "url": "https://www.webcg.net/feature/used/details/700954023730261021001"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 33,
+   "vehicle_id": "carsensor:AU7037137272",
+   "model_year": 2023,
+   "grade": "X-DYNAMIC SE",
+   "powertrain": "D300",
+   "mileage_km": 7000,
+   "color": "茶Ｍ",
+   "prefecture": "愛知県",
+   "price_total_man": 819.0,
+   "fair_a4_man": 891.4,
+   "gap_pct": -8.1,
+   "first_seen": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "price_man": 819.0
+    }
+   ],
+   "warranty": "販売店保証 3ヵ月・3,000km",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7037137272",
+    "goonet:700954013830251006001"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "カーセンサー",
+     "dealer": "ｂｏｎｄ　ｃａｒｓ　ＮＡＧＯＹＡ",
+     "price_man": 819.0,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7037137272/index.html"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "ｂｏｎｄ　ｃａｒｓ　ＮＡＧＯＹＡ　ボンドカーズ名古屋",
+     "price_man": 819.0,
+     "url": "https://www.webcg.net/feature/used/details/700954013830251006001"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 34,
+   "vehicle_id": "landrover_approved:123542",
+   "model_year": 2025,
+   "grade": "S",
+   "powertrain": "D350",
+   "mileage_km": 14000,
+   "color": "シリコンシルバー",
+   "prefecture": "静岡県",
+   "price_total_man": 794.0,
+   "fair_a4_man": 864.2,
+   "gap_pct": -8.1,
+   "first_seen": "2026-12-17",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "price_man": 812.0
+    },
+    {
+     "date": "2026-12-27",
+     "price_man": 794.0
+    },
+    {
+     "date": "2027-01-01",
+     "price_man": 793.5
+    }
+   ],
+   "warranty": "ディーラー保証 2年・無制限",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7605510180",
+    "goonet:700921022330261226002",
+    "kurumaerabi:40015988-9021139",
+    "landrover_approved:123542"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "公式認定",
+     "dealer": "ジャガー・ランドローバー三島 - JAGUAR LAND ROVER MISHIMA",
+     "price_man": 794.0,
+     "url": "https://osa.landrover.co.jp/showroom/approved-defender-110-2024-d350-at-123542"
+    },
+    {
+     "source": "カーセンサー",
+     "dealer": "ジャガー・ランドローバー三島",
+     "price_man": 794.0,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7605510180/index.html"
+    },
+    {
+     "source": "車選び",
+     "dealer": "ジャガー・ランドローバー三島",
+     "price_man": 794.0,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/40015988-9021139/"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "ジャガー・ランドローバー三島本店　（株）エー・エル・シー",
+     "price_man": 793.5,
+     "url": "https://www.webcg.net/feature/used/details/700921022330261226002"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 35,
+   "vehicle_id": "landrover_approved:103139",
+   "model_year": 2024,
+   "grade": "X-DYNAMIC HSE",
+   "powertrain": "D300",
+   "mileage_km": 12000,
+   "color": "シリコンシルバー",
+   "prefecture": "茨城県",
+   "price_total_man": 863.2,
+   "fair_a4_man": 938.1,
+   "gap_pct": -8.0,
+   "first_seen": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "price_man": 863.2
+    }
+   ],
+   "warranty": "ディーラー保証 2年・無制限",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7140257694",
+    "kurumaerabi:40029416-8522992",
+    "landrover_approved:103139"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "公式認定",
+     "dealer": "ジャガー・ランドローバー水戸 - JAGUAR LAND ROVER MITO",
+     "price_man": 863.2,
+     "url": "https://osa.landrover.co.jp/showroom/approved-defender-110-2023-d300-awd-at-at-103139"
+    },
+    {
+     "source": "カーセンサー",
+     "dealer": "ジャガー・ランドローバー水戸",
+     "price_man": 863.2,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7140257694/index.html"
+    },
+    {
+     "source": "車選び",
+     "dealer": "ジャガー・ランドローバー水戸",
+     "price_man": 863.2,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/40029416-8522992/"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 36,
+   "vehicle_id": "carsensor:AU7539388082",
+   "model_year": 2023,
+   "grade": "X-DYNAMIC HSE",
+   "powertrain": "D300",
+   "mileage_km": 27000,
+   "color": "黒Ｍ",
+   "prefecture": "山形県",
+   "price_total_man": 824.8,
+   "fair_a4_man": 893.7,
+   "gap_pct": -7.7,
+   "first_seen": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "price_man": 825.9
+    },
+    {
+     "date": "2026-12-24",
+     "price_man": 824.8
+    }
+   ],
+   "warranty": "販売店保証 1ヵ月・無制限",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7539388082",
+    "goonet:941026112000505991001",
+    "gulliver:55809848",
+    "kurumaerabi:40030018-1071041"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "カーセンサー",
+     "dealer": "ＬＩＢＥＲＡＬＡ リベラーラ山形",
+     "price_man": 824.8,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7539388082/index.html"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "ＬＩＢＥＲＡＬＡ　リベラーラ山形店",
+     "price_man": 824.8,
+     "url": "https://www.webcg.net/feature/used/details/941026112000505991001"
+    },
+    {
+     "source": "車選び",
+     "dealer": "LIBERALA山形",
+     "price_man": 824.8,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/40030018-1071041/"
+    },
+    {
+     "source": "ガリバー",
+     "dealer": "LIBERALA リベラーラ山形",
+     "price_man": 824.8,
+     "url": "https://221616.com/search/landrover/defender/detail_55809848/"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 37,
+   "vehicle_id": "landrover_approved:123074",
+   "model_year": 2026,
+   "grade": "S",
+   "powertrain": "D350",
+   "mileage_km": 20,
+   "color": "カルパチアングレイ",
+   "prefecture": "群馬県",
+   "price_total_man": 908.0,
+   "fair_a4_man": 981.0,
+   "gap_pct": -7.4,
+   "first_seen": "2026-12-10",
+   "history": [
+    {
+     "date": "2026-12-10",
+     "price_man": 908.0
+    }
+   ],
+   "warranty": "認定中古車保証 2年・距離無制限",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "landrover_approved:123074"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "公式認定",
+     "dealer": "ジャガー・ランドローバー前橋 - JAGUAR LAND ROVER MAEBASHI",
+     "price_man": 908.0,
+     "url": "https://osa.landrover.co.jp/showroom/approved-defender-110-2025-d350-at-123074"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 38,
+   "vehicle_id": "landrover_approved:115873",
+   "model_year": 2024,
+   "grade": "X-DYNAMIC HSE",
+   "powertrain": "D300",
+   "mileage_km": 23900,
+   "color": "サントリーニブラック",
+   "prefecture": "愛知県",
+   "price_total_man": 839.4,
+   "fair_a4_man": 905.6,
+   "gap_pct": -7.3,
+   "first_seen": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "price_man": 839.5
+    },
+    {
+     "date": "2026-12-06",
+     "price_man": 839.4
+    },
+    {
+     "date": "2026-12-23",
+     "price_man": 839.1
+    },
+    {
+     "date": "2027-01-01",
+     "price_man": 838.6
+    }
+   ],
+   "warranty": "販売店保証 24ヵ月・無制限",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7448589703",
+    "goonet:965026102600209120001",
+    "kurumaerabi:40032895-8858857",
+    "landrover_approved:115873",
+    "nextage:5361649"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "公式認定",
+     "dealer": "ランドローバー岡崎 - LAND ROVER OKAZAKI",
+     "price_man": 839.4,
+     "url": "https://osa.landrover.co.jp/showroom/approved-defender-110-2023-d300-awd-at-at-115873"
+    },
+    {
+     "source": "カーセンサー",
+     "dealer": "ランドローバー 岡崎",
+     "price_man": 839.1,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7448589703/index.html"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "ランドローバー　岡崎",
+     "price_man": 838.6,
+     "url": "https://www.webcg.net/feature/used/details/965026102600209120001"
+    },
+    {
+     "source": "車選び",
+     "dealer": "ランドローバー 岡崎",
+     "price_man": 839.1,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/40032895-8858857/"
+    },
+    {
+     "source": "ネクステージ",
+     "dealer": "ランドローバー 岡崎",
+     "price_man": 839.1,
+     "url": "https://www.nextage.jp/stockcar/land_rover/defender/3ca-le72wab/5361649/"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 39,
+   "vehicle_id": "carsensor:AU7327941192",
+   "model_year": 2023,
+   "grade": "イースナー エディション",
+   "powertrain": "D300",
+   "mileage_km": 10000,
+   "color": "黒濃",
+   "prefecture": "北海道",
+   "price_total_man": 865.0,
+   "fair_a4_man": 931.8,
+   "gap_pct": -7.2,
+   "first_seen": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "price_man": 865.0
+    }
+   ],
+   "warranty": "販売店保証 1ヵ月・無制限",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7327941192",
+    "goonet:700030183230260828001",
+    "kurumaerabi:40033845-9037605"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "カーセンサー",
+     "dealer": "ＭＩＤ．α　ＧＲＯＵＰ ＭＩＤ　Ｃａｒｓ　Ａｓａｈｉｋａｗａ／（株）ＭＩＤ北海道",
+     "price_man": 865.0,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7327941192/index.html"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "ＭＩＤ　ｃａｒｓ　ａｓａｈｉｋａｗａ",
+     "price_man": 865.0,
+     "url": "https://www.webcg.net/feature/used/details/700030183230260828001"
+    },
+    {
+     "source": "車選び",
+     "dealer": "MID.α GROUP MID Cars Asahikawa/(株)MID北海道",
+     "price_man": 865.0,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/40033845-9037605/"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 40,
+   "vehicle_id": "carsensor:AU7602763102",
+   "model_year": 2023,
+   "grade": "SE",
+   "powertrain": "P300",
+   "mileage_km": 9000,
+   "color": "灰Ｍ",
+   "prefecture": "神奈川県",
+   "price_total_man": 812.3,
+   "fair_a4_man": 874.4,
+   "gap_pct": -7.1,
+   "first_seen": "2026-12-15",
+   "history": [
+    {
+     "date": "2026-12-15",
+     "price_man": 841.3
+    },
+    {
+     "date": "2026-12-22",
+     "price_man": 846.3
+    },
+    {
+     "date": "2026-12-23",
+     "price_man": 822.3
+    },
+    {
+     "date": "2026-12-26",
+     "price_man": 812.3
+    }
+   ],
+   "warranty": "販売店保証 1ヵ月・1,000km",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7602763102"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "カーセンサー",
+     "dealer": "ガレーヂ伊太利屋　横浜綱島",
+     "price_man": 812.3,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7602763102/index.html"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 41,
+   "vehicle_id": "landrover_approved:116723",
+   "model_year": 2025,
+   "grade": "X-DYNAMIC SE",
+   "powertrain": "D350",
+   "mileage_km": 6040,
+   "color": "カルパチアングレイ",
+   "prefecture": "大阪府",
+   "price_total_man": 969.9,
+   "fair_a4_man": 1039.7,
+   "gap_pct": -6.7,
+   "first_seen": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "price_man": 1019.3
+    },
+    {
+     "date": "2026-12-11",
+     "price_man": 969.9
+    },
+    {
+     "date": "2026-12-23",
+     "price_man": 969.4
+    }
+   ],
+   "warranty": "販売店保証 24ヵ月・無制限",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7478750182",
+    "goonet:965026110409731098003",
+    "kurumaerabi:40032262-1512017",
+    "kurumaerabi:40032838-8888407",
+    "landrover_approved:116723",
+    "nextage:5408550"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "公式認定",
+     "dealer": "ジャガー・ランドローバー大阪東 - JAGUAR LAND ROVER OSAKA HIGASHI",
+     "price_man": 969.9,
+     "url": "https://osa.landrover.co.jp/showroom/approved-defender-110-2025-mhev-d350-at-116723"
+    },
+    {
+     "source": "カーセンサー",
+     "dealer": "ジャガー・ランドローバー 大阪東",
+     "price_man": 969.4,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7478750182/index.html"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "ジャガー・ランドローバー　大阪東",
+     "price_man": 969.4,
+     "url": "https://www.webcg.net/feature/used/details/965026110409731098003"
+    },
+    {
+     "source": "車選び",
+     "dealer": "ボルボ・カー香里園",
+     "price_man": 969.4,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/40032262-1512017/"
+    },
+    {
+     "source": "車選び",
+     "dealer": "ジャガー・ランドローバー 大阪東",
+     "price_man": 969.4,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/40032838-8888407/"
+    },
+    {
+     "source": "ネクステージ",
+     "dealer": "ジャガー・ランドローバー 大阪東",
+     "price_man": 969.4,
+     "url": "https://www.nextage.jp/stockcar/land_rover/defender/3ca-le72wcb/5408550/"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 42,
+   "vehicle_id": "landrover_approved:113351",
+   "model_year": 2025,
+   "grade": "その他の特別仕様車",
+   "powertrain": "D350",
+   "mileage_km": 33809,
+   "color": "シリコンシルバー",
+   "prefecture": "愛知県",
+   "price_total_man": 866.6,
+   "fair_a4_man": 928.8,
+   "gap_pct": -6.7,
+   "first_seen": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "price_man": 859.0
+    },
+    {
+     "date": "2026-12-18",
+     "price_man": 839.9
+    },
+    {
+     "date": "2026-12-23",
+     "price_man": 839.3
+    }
+   ],
+   "warranty": "販売店保証 24ヵ月・無制限",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7397378719",
+    "goonet:965026101000207980001",
+    "kurumaerabi:40032261-1495481",
+    "kurumaerabi:40032839-8810175",
+    "landrover_approved:113351",
+    "nextage:5387893"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "公式認定",
+     "dealer": "ジャガー・ランドローバー天白 - Jaguar Land Rover Tenpaku",
+     "price_man": 866.6,
+     "url": "https://osa.landrover.co.jp/showroom/approved-defender-110-2024-d350-at-113351"
+    },
+    {
+     "source": "カーセンサー",
+     "dealer": "ジャガー・ランドローバー 天白",
+     "price_man": 839.3,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7397378719/index.html"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "ジャガー・ランドローバー　天白",
+     "price_man": 839.3,
+     "url": "https://www.webcg.net/feature/used/details/965026101000207980001"
+    },
+    {
+     "source": "車選び",
+     "dealer": "ボルボ・カー鎌倉",
+     "price_man": 839.3,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/40032261-1495481/"
+    },
+    {
+     "source": "車選び",
+     "dealer": "ジャガー・ランドローバー 天白",
+     "price_man": 839.3,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/40032839-8810175/"
+    },
+    {
+     "source": "ネクステージ",
+     "dealer": "ジャガー・ランドローバー 天白",
+     "price_man": 839.3,
+     "url": "https://www.nextage.jp/stockcar/land_rover/defender/3ca-le72wab/5387893/"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 43,
+   "vehicle_id": "landrover_approved:112146",
+   "model_year": 2023,
+   "grade": "X-DYNAMIC HSE",
+   "powertrain": null,
+   "mileage_km": 30225,
+   "color": "Santorini Black",
+   "prefecture": "大阪府",
+   "price_total_man": 829.9,
+   "fair_a4_man": 889.9,
+   "gap_pct": -6.7,
+   "first_seen": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "price_man": 865.4
+    },
+    {
+     "date": "2026-12-11",
+     "price_man": 829.9
+    }
+   ],
+   "warranty": "認定中古車保証 2年・距離無制限",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "landrover_approved:112146"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "公式認定",
+     "dealer": "ジャガー・ランドローバー大阪東 - JAGUAR LAND ROVER OSAKA HIGASHI",
+     "price_man": 829.9,
+     "url": "https://osa.landrover.co.jp/showroom/approved-defender-110-2023-3-0-litre-i6d-at-santorini-black-112146"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 44,
+   "vehicle_id": "carsensor:AU7616062514",
+   "model_year": 2023,
+   "grade": "X-DYNAMIC HSE",
+   "powertrain": "D300",
+   "mileage_km": 42000,
+   "color": "黒Ｍ",
+   "prefecture": "兵庫県",
+   "price_total_man": 789.9,
+   "fair_a4_man": 846.4,
+   "gap_pct": -6.7,
+   "first_seen": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "price_man": 789.9
+    }
+   ],
+   "warranty": "販売店保証 1ヵ月・1,000km",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7616062514",
+    "goonet:700973100230261220004"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "カーセンサー",
+     "dealer": "買取専門店　株式会社エスエスオート",
+     "price_man": 789.9,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7616062514/index.html"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "買取専門店　株式会社エスエスオート",
+     "price_man": 789.9,
+     "url": "https://www.webcg.net/feature/used/details/700973100230261220004"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 45,
+   "vehicle_id": "carsensor:AU7619970215",
+   "model_year": 2024,
+   "grade": "X-DYNAMIC HSE",
+   "powertrain": "D300",
+   "mileage_km": 14000,
+   "color": "濃灰Ｍ",
+   "prefecture": "愛知県",
+   "price_total_man": 909.4,
+   "fair_a4_man": 974.4,
+   "gap_pct": -6.7,
+   "first_seen": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "price_man": 909.9
+    },
+    {
+     "date": "2026-12-23",
+     "price_man": 909.4
+    }
+   ],
+   "warranty": "24ヶ月・走行無制限",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7619970215",
+    "goonet:965026122300207980001",
+    "kurumaerabi:40032261-1545095",
+    "kurumaerabi:40032839-9048022",
+    "nextage:5482331"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "グーネット",
+     "dealer": "ジャガー・ランドローバー　天白",
+     "price_man": 909.4,
+     "url": "https://www.webcg.net/feature/used/details/965026122300207980001"
+    },
+    {
+     "source": "車選び",
+     "dealer": "ボルボ・カー鎌倉",
+     "price_man": 909.4,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/40032261-1545095/"
+    },
+    {
+     "source": "ネクステージ",
+     "dealer": "ジャガー・ランドローバー 天白",
+     "price_man": 909.4,
+     "url": "https://www.nextage.jp/stockcar/land_rover/defender/3ca-le72wcb/5482331/"
+    },
+    {
+     "source": "カーセンサー",
+     "dealer": "ジャガー・ランドローバー 天白",
+     "price_man": 909.4,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7619970215/index.html"
+    },
+    {
+     "source": "車選び",
+     "dealer": "ジャガー・ランドローバー 天白",
+     "price_man": 909.4,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/40032839-9048022/"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 46,
+   "vehicle_id": "carsensor:AU7466892736",
+   "model_year": 2025,
+   "grade": "S",
+   "powertrain": "D350",
+   "mileage_km": 13000,
+   "color": "深銀Ｍ",
+   "prefecture": "茨城県",
+   "price_total_man": 797.0,
+   "fair_a4_man": 852.5,
+   "gap_pct": -6.5,
+   "first_seen": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "price_man": 877.0
+    },
+    {
+     "date": "2026-12-29",
+     "price_man": 797.0
+    }
+   ],
+   "warranty": "ディーラー保証 2年・無制限",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7466892736",
+    "goonet:700057067730261102002",
+    "kurumaerabi:40029416-8877534"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "カーセンサー",
+     "dealer": "ジャガー・ランドローバー水戸",
+     "price_man": 797.0,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7466892736/index.html"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "ジャガー・ランドローバー水戸　ミッドランズ株式会社",
+     "price_man": 797.0,
+     "url": "https://www.webcg.net/feature/used/details/700057067730261102002"
+    },
+    {
+     "source": "車選び",
+     "dealer": "ジャガー・ランドローバー水戸",
+     "price_man": 797.0,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/40029416-8877534/"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 47,
+   "vehicle_id": "landrover_approved:110509",
+   "model_year": 2024,
+   "grade": "X-DYNAMIC HSE",
+   "powertrain": "D300",
+   "mileage_km": 9000,
+   "color": "サントリーニブラック",
+   "prefecture": "福岡県",
+   "price_total_man": 950.2,
+   "fair_a4_man": 1016.6,
+   "gap_pct": -6.5,
+   "first_seen": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "price_man": 950.2
+    }
+   ],
+   "warranty": "ディーラー保証 24ヵ月・無制限",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7566724806",
+    "goonet:700980035930260906001",
+    "landrover_approved:110509"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "公式認定",
+     "dealer": "ジャガー・ランドローバー北九州 - JAGUAR LAND ROVER KITA KYUSHU",
+     "price_man": 950.2,
+     "url": "https://osa.landrover.co.jp/showroom/approved-defender-110-2024-d300-awd-at-at-110509"
+    },
+    {
+     "source": "カーセンサー",
+     "dealer": "ウイルプラスエンハンス（株） ジャガー・ランドローバー北九州　アプルーブドカーセンター",
+     "price_man": 950.2,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7566724806/index.html"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "ジャガー・ランドローバー北九州",
+     "price_man": 950.2,
+     "url": "https://www.webcg.net/feature/used/details/700980035930260906001"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 48,
+   "vehicle_id": "carsensor:AU7619140217",
+   "model_year": 2023,
+   "grade": "X-DYNAMIC HSE",
+   "powertrain": "D300",
+   "mileage_km": 9000,
+   "color": "灰",
+   "prefecture": "奈良県",
+   "price_total_man": 889.0,
+   "fair_a4_man": 951.1,
+   "gap_pct": -6.5,
+   "first_seen": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "price_man": 968.0
+    },
+    {
+     "date": "2026-12-27",
+     "price_man": 889.0
+    }
+   ],
+   "warranty": "販売店保証 3年・無制限",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7619140217"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "カーセンサー",
+     "dealer": "クルマ買取ＬＡＢＯ 奈良本社",
+     "price_man": 889.0,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7619140217/index.html"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 49,
+   "vehicle_id": "landrover_approved:117293",
+   "model_year": 2025,
+   "grade": "X-DYNAMIC SE",
+   "powertrain": "P300",
+   "mileage_km": 26000,
+   "color": "サントリーニブラック",
+   "prefecture": "広島県",
+   "price_total_man": 894.9,
+   "fair_a4_man": 954.0,
+   "gap_pct": -6.2,
+   "first_seen": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "price_man": 874.6
+    },
+    {
+     "date": "2027-01-01",
+     "price_man": 874.3
+    }
+   ],
+   "warranty": "ディーラー保証 2年・無制限",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7492063875",
+    "goonet:700980034930261108001",
+    "kurumaerabi:40030621-8902734",
+    "landrover_approved:117293"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "公式認定",
+     "dealer": "ジャガー・ランドローバー広島 - JAGUAR LAND ROVER HIROSHIMA",
+     "price_man": 894.9,
+     "url": "https://osa.landrover.co.jp/showroom/approved-defender-110-2025-p300-at-117293"
+    },
+    {
+     "source": "カーセンサー",
+     "dealer": "ジャガー・ランドローバー広島",
+     "price_man": 874.6,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7492063875/index.html"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "ジャガー・ランドローバー広島",
+     "price_man": 874.3,
+     "url": "https://www.webcg.net/feature/used/details/700980034930261108001"
+    },
+    {
+     "source": "車選び",
+     "dealer": "ジャガー・ランドローバー広島",
+     "price_man": 874.6,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/40030621-8902734/"
+    }
+   ],
+   "introduced": false
+  },
+  {
+   "rank": 50,
+   "vehicle_id": "carsensor:AU7579909417",
+   "model_year": 2024,
+   "grade": "X-DYNAMIC HSE",
+   "powertrain": "D300",
+   "mileage_km": 23000,
+   "color": "灰Ｍ",
+   "prefecture": "静岡県",
+   "price_total_man": 885.0,
+   "fair_a4_man": 943.2,
+   "gap_pct": -6.2,
+   "first_seen": "2026-12-06",
+   "history": [
+    {
+     "date": "2026-12-06",
+     "price_man": 893.1
+    },
+    {
+     "date": "2026-12-23",
+     "price_man": 892.6
+    },
+    {
+     "date": "2026-12-24",
+     "price_man": 884.9
+    },
+    {
+     "date": "2026-12-29",
+     "price_man": 885.0
+    }
+   ],
+   "warranty": "販売店保証 24ヵ月・無制限",
+   "sold": false,
+   "introduced_dates": [],
+   "keys": [
+    "carsensor:AU7579909417",
+    "goonet:965026120609620022001",
+    "kurumaerabi:40032263-1533915",
+    "kurumaerabi:40032836-8990957",
+    "nextage:5460279"
+   ],
+   "is_today_pick": false,
+   "listings": [
+    {
+     "source": "カーセンサー",
+     "dealer": "ジャガー・ランドローバー 浜松",
+     "price_man": 885.0,
+     "url": "https://www.carsensor.net/usedcar/detail/AU7579909417/index.html"
+    },
+    {
+     "source": "グーネット",
+     "dealer": "ジャガー・ランドローバー　浜松",
+     "price_man": 885.0,
+     "url": "https://www.webcg.net/feature/used/details/965026120609620022001"
+    },
+    {
+     "source": "車選び",
+     "dealer": "ボルボ・カー富山",
+     "price_man": 885.0,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/40032263-1533915/"
+    },
+    {
+     "source": "車選び",
+     "dealer": "ジャガー・ランドローバー 浜松",
+     "price_man": 885.0,
+     "url": "https://www.kurumaerabi.com/usedcar/detail/40032836-8990957/"
+    },
+    {
+     "source": "ネクステージ",
+     "dealer": "ジャガー・ランドローバー 浜松",
+     "price_man": 885.0,
+     "url": "https://www.nextage.jp/stockcar/land_rover/defender/3ca-le72wab/5460279/"
+    }
+   ],
+   "introduced": false
   }
  ],
  "sold_matched": [
@@ -991,6 +2773,9 @@
    "warranty": "認定中古車保証 2年・距離無制限",
    "sold": true,
    "introduced_dates": [],
+   "keys": [
+    "landrover_approved:115673"
+   ],
    "is_today_pick": false,
    "listings": [
     {
@@ -1024,6 +2809,9 @@
    "warranty": "認定中古車保証 2年・距離無制限",
    "sold": true,
    "introduced_dates": [],
+   "keys": [
+    "landrover_approved:102373"
+   ],
    "is_today_pick": false,
    "listings": [
     {
@@ -1057,6 +2845,9 @@
    "warranty": "認定中古車保証 2年・距離無制限",
    "sold": true,
    "introduced_dates": [],
+   "keys": [
+    "landrover_approved:115892"
+   ],
    "is_today_pick": false,
    "listings": [
     {
@@ -1090,6 +2881,9 @@
    "warranty": "認定中古車保証 2年・距離無制限",
    "sold": true,
    "introduced_dates": [],
+   "keys": [
+    "landrover_approved:91193"
+   ],
    "is_today_pick": false,
    "listings": [
     {
@@ -1123,6 +2917,9 @@
    "warranty": "認定中古車保証 2年・距離無制限",
    "sold": true,
    "introduced_dates": [],
+   "keys": [
+    "landrover_approved:117006"
+   ],
    "is_today_pick": false,
    "listings": [
     {
@@ -1156,6 +2953,9 @@
    "warranty": "認定中古車保証 2年・距離無制限",
    "sold": true,
    "introduced_dates": [],
+   "keys": [
+    "landrover_approved:107025"
+   ],
    "is_today_pick": false,
    "listings": [
     {
@@ -1189,6 +2989,9 @@
    "warranty": "認定中古車保証 2年・距離無制限",
    "sold": true,
    "introduced_dates": [],
+   "keys": [
+    "landrover_approved:107061"
+   ],
    "is_today_pick": false,
    "listings": [
     {
@@ -1222,6 +3025,9 @@
    "warranty": "認定中古車保証 2年・距離無制限",
    "sold": true,
    "introduced_dates": [],
+   "keys": [
+    "landrover_approved:110538"
+   ],
    "is_today_pick": false,
    "listings": [
     {
@@ -1255,6 +3061,9 @@
    "warranty": "認定中古車保証 2年・距離無制限",
    "sold": true,
    "introduced_dates": [],
+   "keys": [
+    "landrover_approved:114206"
+   ],
    "is_today_pick": false,
    "listings": [
     {
@@ -1288,6 +3097,9 @@
    "warranty": "認定中古車保証 2年・距離無制限",
    "sold": true,
    "introduced_dates": [],
+   "keys": [
+    "landrover_approved:111782"
+   ],
    "is_today_pick": false,
    "listings": [
     {
@@ -1811,5 +3623,6 @@
   "live": 8,
   "sold": 2,
   "ended": 1
- }
+ },
+ "prev_date": null
 }
